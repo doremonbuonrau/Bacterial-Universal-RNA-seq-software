@@ -1,0 +1,305 @@
+{
+  "Kind": "FICTIONAL_PRACTICE_DATA",
+  "Files": [
+    {
+      "path": "DE/annotation.tsv",
+      "bytes": 15330,
+      "sha256": "339782f5c07f442057b91198ea87174579847c37fada8a1f13e105f36836d623"
+    },
+    {
+      "path": "DE/config.template.json",
+      "bytes": 832,
+      "sha256": "2c98110b992171e141d8bafc6b3aff9f3d9085206d56dc9b12408cfe0ace6e1b"
+    },
+    {
+      "path": "DE/raw counts.tsv",
+      "bytes": 11873,
+      "sha256": "8437d8beb9821f546e46328602dc3a19be44147ca90dceaa22e2f7416e7ffa06"
+    },
+    {
+      "path": "DE/sample metadata.tsv",
+      "bytes": 219,
+      "sha256": "c4091dcae4a6d4a5726d494c8b8bcd320ac68450741155e0cf1e664691441cb5"
+    },
+    {
+      "path": "Functional/config.template.json",
+      "bytes": 1386,
+      "sha256": "1061938196d9cadc648d0f8ca8067b86eefd46c98d85f20562c9117fa0e48091"
+    },
+    {
+      "path": "Functional/custom mapping.tsv",
+      "bytes": 19061,
+      "sha256": "5b410c83b3d168391ca0e108c469ae30fdecc82af7485c489f7f5d3d44dbe4ed"
+    },
+    {
+      "path": "Functional/custom universe.tsv",
+      "bytes": 1806,
+      "sha256": "bf09da62d47213233dff2e6129aafa9507670a545679a55bcb7b0b7b02902a06"
+    },
+    {
+      "path": "Functional/DrugA vs Control.tsv",
+      "bytes": 34373,
+      "sha256": "54bb80ffc8c13f8a9e83f73bb55a6c23f671422a29d948108246afc844ce0df2"
+    },
+    {
+      "path": "Functional/DrugB config.template.json",
+      "bytes": 1386,
+      "sha256": "e5e7159e94f3c934bff77a71a2235123bd8ff112498b891fbfb61e8e17b8708e"
+    },
+    {
+      "path": "Functional/DrugB vs Control.tsv",
+      "bytes": 34374,
+      "sha256": "932dd1bbfe8406c4f4c5117e12cf0034796b88e4876b89e94c4851ac6239e6fb"
+    },
+    {
+      "path": "Functional/EXPECTED DrugA mapped down genes.tsv",
+      "bytes": 499,
+      "sha256": "09db8246a6a678bec650bce511366f254edd11d35614ea0a386154ed2062913e"
+    },
+    {
+      "path": "Functional/EXPECTED DrugB mapped down genes.tsv",
+      "bytes": 471,
+      "sha256": "61c01b6cadb63044fb5898b796434b8f36a306a56cc5d409b96aaf452cfa0e81"
+    },
+    {
+      "path": "Functional/normalized counts.tsv",
+      "bytes": 47462,
+      "sha256": "ddf33907f71d290a4ba6143eb8fe12d0817527fd07eba3e8150007184a82bd1f"
+    },
+    {
+      "path": "Functional/sample metadata.tsv",
+      "bytes": 324,
+      "sha256": "4bda3f4777aed6e71a846d4680c3744785270426c5bc23e02a81e2208fea13f7"
+    },
+    {
+      "path": "Guide images/de.jpg",
+      "bytes": 875760,
+      "sha256": "fb2618b524d68ee66290be0233a7d9be6e2dc667db7e297f005b3b4cbd67160c"
+    },
+    {
+      "path": "Guide images/functional.jpg",
+      "bytes": 967069,
+      "sha256": "19ae0f7286b537f25a701c26671675a377079361a6ddf90bbac2a84826ccb851"
+    },
+    {
+      "path": "Guide images/opdetect.jpg",
+      "bytes": 946683,
+      "sha256": "ee60ada52ad54c72ae7b6341ea06dbcfa61d254cca4b6dac11064906d22d5d19"
+    },
+    {
+      "path": "Guide images/rseqtu.jpg",
+      "bytes": 873137,
+      "sha256": "4abec1cc57a628df725c13eb517bd5797b344cd1cede97c2357dd50fa2ee9363"
+    },
+    {
+      "path": "OpDetect/config.template.json",
+      "bytes": 700,
+      "sha256": "5dae9808fde0addbaf623f77221c796af93e952e9f7b69ed5c83cb918312d731"
+    },
+    {
+      "path": "OpDetect/fictional genes.gff3",
+      "bytes": 451,
+      "sha256": "be4a073c01685677192ade5a0c4b9716798c3864ae6e9d310f28e0b019ec477f"
+    },
+    {
+      "path": "OpDetect/fictional reference.fasta",
+      "bytes": 6169,
+      "sha256": "a2dfd50b92b766598689494fc8c4f0a7ef831b0d5295ef7d9d851615ada1ad1b"
+    },
+    {
+      "path": "OpDetect/replicate 1.fastq",
+      "bytes": 32210,
+      "sha256": "e179d3f186cdb7ac8929377ad8d4b32723648e3e7f87d243254084d61a3ec12a"
+    },
+    {
+      "path": "OpDetect/replicate 2.fastq",
+      "bytes": 30594,
+      "sha256": "bcad13b2b5fff4f2440152986fc70094663eb8bb10d6c417c1eacda45587c3f4"
+    },
+    {
+      "path": "OpDetect/replicate 3.fastq",
+      "bytes": 28978,
+      "sha256": "2385aa139e6e9726ccdcfe88262654fcf355e2cfb2e49f16a9eb1a562f370099"
+    },
+    {
+      "path": "OpDetect/Retained example results/Gene pair predictions.xlsx",
+      "bytes": 5043,
+      "sha256": "f17c16bd9f05305d5ff346e968bebc7068e886b7b25b52ca5dab1aa80864f786"
+    },
+    {
+      "path": "OpDetect/Retained example results/Predicted operons.xlsx",
+      "bytes": 3618,
+      "sha256": "1082ce9b30d2ca280f65aba809573496b59d368062d0469911b44c311b535a66"
+    },
+    {
+      "path": "POD5-format-only/Control_cDNA_1/synthetic-signal.pod5",
+      "bytes": 27176,
+      "sha256": "e9d4c0286ec2498cce9e57e43a0113282da1379ccbb3e9c5c7a920a39e2a98cf"
+    },
+    {
+      "path": "POD5-format-only/Control_cDNA_2/synthetic-signal.pod5",
+      "bytes": 27144,
+      "sha256": "0324b2ab21f834718cdd2e57944439add9e34ec77d8d2ce6f58f357d45390983"
+    },
+    {
+      "path": "POD5-format-only/Control_DirectRNA_3/synthetic-signal.pod5",
+      "bytes": 27176,
+      "sha256": "7c00e9ce3a8be2e7f7ecb22cce1fb8da9a0d49523f9004c2d189218b4c217ed4"
+    },
+    {
+      "path": "POD5-format-only/Control_DirectRNA_4/synthetic-signal.pod5",
+      "bytes": 27160,
+      "sha256": "eac6309b9e113da6934dd26c9d0e8c1010bca7a44ce31a3762a604d75f8120e0"
+    },
+    {
+      "path": "POD5-format-only/samples.template.csv",
+      "bytes": 643,
+      "sha256": "1eb8fc64766f65ef5ab3151ac9603cca09d5207ae0392ce5594304628fdb3237"
+    },
+    {
+      "path": "POD5-format-only/SIGNAL TRUTH.json",
+      "bytes": 4999,
+      "sha256": "7b30a231ce80f9c16d1dcae8425c192e5861e0899eb3bfa13cab6d4814b21146"
+    },
+    {
+      "path": "POD5-format-only/Treatment_cDNA_1/synthetic-signal.pod5",
+      "bytes": 27152,
+      "sha256": "b875b810de0750d249dccc474111796c40a0d72785edff71b62102a98b1a872a"
+    },
+    {
+      "path": "POD5-format-only/Treatment_cDNA_2/synthetic-signal.pod5",
+      "bytes": 27104,
+      "sha256": "f1ec4b4eecc5f92d624d5265099ff502d8ed6fe9c1549fada2d89e4f0e6accf8"
+    },
+    {
+      "path": "POD5-format-only/Treatment_DirectRNA_3/synthetic-signal.pod5",
+      "bytes": 27136,
+      "sha256": "2b8c9033161db7dc0b02310e938e2f5f47e4e0fa08567d2352d95b5d6d29b15e"
+    },
+    {
+      "path": "POD5-format-only/Treatment_DirectRNA_4/synthetic-signal.pod5",
+      "bytes": 27144,
+      "sha256": "735e50feb738038e25c1f0d506935c080184fad32bc291fbe5de1cd4aa022b69"
+    },
+    {
+      "path": "PRACTICE GUIDE.html",
+      "bytes": 13778,
+      "sha256": "cbbd48c6485011e5dd1e2bc32cc40b2910381d1802a4bdf8c2b9441fe09e696e"
+    },
+    {
+      "path": "Prepare practice inputs.cmd",
+      "bytes": 103,
+      "sha256": "053176712b1b8c86a591c29fa0f19afd99523ee69bf27333b9fc5298113e218e"
+    },
+    {
+      "path": "Prepare-Practice.ps1",
+      "bytes": 4673,
+      "sha256": "dd1a260406d46a30c9a57fa6c933a55e2817ce5cab80f0cdc998945a039f4c15"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 701,
+      "sha256": "c0aeadd145ac676eb627989b6a31a25b5a6e5b76bce7fbf640cd72a8ec2156a5"
+    },
+    {
+      "path": "RNA-FASTQ/annotation.gff3",
+      "bytes": 4369,
+      "sha256": "dd4e28c9900de1fe2415e7e304b79c75a7c443e53ac3bcd2064c4b6d73348a76"
+    },
+    {
+      "path": "RNA-FASTQ/Control_ont_cdna.fastq.gz",
+      "bytes": 15620,
+      "sha256": "a34372decefea886d59220b9a71826178bf969bdd081c81bebc5d36b66675bf4"
+    },
+    {
+      "path": "RNA-FASTQ/Control_ont_direct_rna.fastq.gz",
+      "bytes": 16586,
+      "sha256": "de8a305dad64044aacfb8329595cc6bd3a2af6422cf35576c6d0e8fb65d2ae53"
+    },
+    {
+      "path": "RNA-FASTQ/Control_pacbio_clr.fastq.gz",
+      "bytes": 15401,
+      "sha256": "c5a8186aadaf825da0cde5794d5dde0b5ac687b61c8db14ff8fbdad2ff97c26d"
+    },
+    {
+      "path": "RNA-FASTQ/Control_pacbio_hifi.fastq.gz",
+      "bytes": 15762,
+      "sha256": "d58d6faa9e432dfa50fd9b22ab21be29cca0d64ec943c47f58e4242034da66cb"
+    },
+    {
+      "path": "RNA-FASTQ/EXPECTED primary raw counts.tsv",
+      "bytes": 1218,
+      "sha256": "a4b0ad9b443b8aedbb3d5836b2f9d3dcc4c1810cb6b85d1b48e724ee68705390"
+    },
+    {
+      "path": "RNA-FASTQ/project.template.json",
+      "bytes": 4143,
+      "sha256": "a45e194604d24fd46ae77e092f1080ec9a60b7e6c8cfb70c76fc4b08dfb410a4"
+    },
+    {
+      "path": "RNA-FASTQ/reference.fasta",
+      "bytes": 36475,
+      "sha256": "dd7ec1d7c473ffe49ecf4c98ea0316521dc0b27ffb02e46690b1678910d022dd"
+    },
+    {
+      "path": "RNA-FASTQ/Treatment_ont_cdna.fastq.gz",
+      "bytes": 16125,
+      "sha256": "bc4051ab31d3e2ea5d0dc921d2c3667bbee6593cbb0bd213336104d728c86be4"
+    },
+    {
+      "path": "RNA-FASTQ/Treatment_ont_direct_rna.fastq.gz",
+      "bytes": 18309,
+      "sha256": "eff0684642300c2f57987721268f3d30c61844d6ef20b6fc1d8b79ef1ebdb26b"
+    },
+    {
+      "path": "RNA-FASTQ/Treatment_pacbio_clr.fastq.gz",
+      "bytes": 17759,
+      "sha256": "0b19d5e80a18ebfa4e4c41f23117d2a70ce994dee818fa1649a2cd42ff1fd185"
+    },
+    {
+      "path": "RNA-FASTQ/Treatment_pacbio_hifi.fastq.gz",
+      "bytes": 18337,
+      "sha256": "55c714a62b838b961cec01bc80935066b8170c2cb11acf87653555123cded001"
+    },
+    {
+      "path": "rSeqTU/config.template.json",
+      "bytes": 226,
+      "sha256": "a7d9e369424518afc0c55108ae42efe91a27083210fa33e4d0df63c84abdafdf"
+    },
+    {
+      "path": "rSeqTU/reference.fasta",
+      "bytes": 24614,
+      "sha256": "d24d2af147edd401d18803009b476e7d4078af7450c563f00a05c4deb739ddc7"
+    },
+    {
+      "path": "rSeqTU/Retained example results/Final TU Table.xlsx",
+      "bytes": 8211,
+      "sha256": "017e6b3406feacfd3b0db199c1600ae4782d32313f7ac3ab84a2ea0b6273a030"
+    },
+    {
+      "path": "rSeqTU/synthetic.bam",
+      "bytes": 7501,
+      "sha256": "e8a710b5181c27b9f207f69b101f840ddae8b5052601ba6018c1ea5a837c7f10"
+    },
+    {
+      "path": "rSeqTU/synthetic.bam.bai",
+      "bytes": 104,
+      "sha256": "d87735d38b60ade012c42d50618e7af776800445a760d6a1e6387074ebe7a6f4"
+    },
+    {
+      "path": "rSeqTU/two-strand.gff3",
+      "bytes": 5139,
+      "sha256": "b0f4a832e4f389208e3d673fe2c0485b78cb0e7009c4f78a6ccf45525eb2e983"
+    }
+  ],
+  "NoRealSampleData": true,
+  "SyntheticPod5AccuracyClaimed": false,
+  "Modules": [
+    "RNA processing",
+    "DE",
+    "Functional",
+    "rSeqTU",
+    "OpDetect"
+  ],
+  "RetainedResultsAreFormatExamplesNotBiologicalTruth": true
+}

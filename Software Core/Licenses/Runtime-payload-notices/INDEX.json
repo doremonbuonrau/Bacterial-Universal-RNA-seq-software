@@ -1,0 +1,119 @@
+{
+  "Status": "ORIGINAL_FROZEN_LIBRARY_NOTICE_SUPPLEMENT",
+  "Utc": "2026-10-29T00:53:24.806939+00:00",
+  "Records": [
+    {
+      "Name": "python",
+      "ArtifactSha256": "76a5d12e73542678b70a94570f7b0f7763f9a938f77f0e75d9ea615ef22aa84c",
+      "DeclaredLicense": "Python-2.0",
+      "OriginalBindings": [
+        {
+          "Environment": "opdetect-pipeline",
+          "Name": "python",
+          "Version": "3.10.14",
+          "Build": "hd12c33a_0_cpython",
+          "DeclaredLicense": "Python-2.0",
+          "ArtifactSha256": "76a5d12e73542678b70a94570f7b0f7763f9a938f77f0e75d9ea615ef22aa84c",
+          "ArtifactUrl": "https://conda.anaconda.org/conda-forge/linux-64/python-3.10.14-hd12c33a_0_cpython.conda",
+          "LicenseTextAndCorrespondingSourceReview": "UNVERIFIED"
+        }
+      ],
+      "Files": [
+        {
+          "Member": "lib/python3.10/LICENSE.txt",
+          "Bytes": 13936,
+          "Sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "File": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf.txt"
+        },
+        {
+          "Member": "info/licenses/LICENSE",
+          "Bytes": 13936,
+          "Sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "File": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf.txt"
+        }
+      ],
+      "NamedPayloadNotices": 2
+    },
+    {
+      "Name": "libaec",
+      "ArtifactSha256": "822e4ae421a7e9c04e841323526321185f6659222325e1a9aedec811c686e688",
+      "DeclaredLicense": "BSD-2-Clause",
+      "OriginalBindings": [
+        {
+          "Environment": "prok-rnaseq",
+          "Name": "libaec",
+          "Version": "1.1.5",
+          "Build": "h088129d_0",
+          "DeclaredLicense": "BSD-2-Clause",
+          "ArtifactSha256": "822e4ae421a7e9c04e841323526321185f6659222325e1a9aedec811c686e688",
+          "ArtifactUrl": "https://conda.anaconda.org/conda-forge/linux-64/libaec-1.1.5-h088129d_0.conda",
+          "LicenseTextAndCorrespondingSourceReview": "UNVERIFIED"
+        }
+      ],
+      "Files": [
+        {
+          "Member": "info/licenses/LICENSE.txt",
+          "Bytes": 1346,
+          "Sha256": "9fdabba96fbc46af0ca018f86329f1e06e873b25801732001128d5afca265e36",
+          "File": "9fdabba96fbc46af0ca018f86329f1e06e873b25801732001128d5afca265e36.txt"
+        }
+      ],
+      "NamedPayloadNotices": 1
+    },
+    {
+      "Name": "pbzip2",
+      "ArtifactSha256": "ac60def440634fc822c9279ce205527ed8d08d6776f5320c56ba78ec0919401e",
+      "DeclaredLicense": "pbzip2",
+      "OriginalBindings": [
+        {
+          "Environment": "prok-rnaseq",
+          "Name": "pbzip2",
+          "Version": "1.1.13",
+          "Build": "h1fcc475_2",
+          "DeclaredLicense": "pbzip2",
+          "ArtifactSha256": "ac60def440634fc822c9279ce205527ed8d08d6776f5320c56ba78ec0919401e",
+          "ArtifactUrl": "https://conda.anaconda.org/conda-forge/linux-64/pbzip2-1.1.13-h1fcc475_2.conda",
+          "LicenseTextAndCorrespondingSourceReview": "UNVERIFIED"
+        }
+      ],
+      "Files": [
+        {
+          "Member": "info/licenses/COPYING",
+          "Bytes": 1807,
+          "Sha256": "63034a2a48709c8dc7c7be9cd0034d2b25f7c7d104f24ab8cf981024c32be168",
+          "File": "63034a2a48709c8dc7c7be9cd0034d2b25f7c7d104f24ab8cf981024c32be168.txt"
+        }
+      ],
+      "NamedPayloadNotices": 1
+    },
+    {
+      "Name": "libthrift",
+      "ArtifactSha256": "af6025aa4a4fc3f4e71334000d2739d927e2f678607b109ec630cc17d716918a",
+      "DeclaredLicense": "Apache-2.0",
+      "OriginalBindings": [
+        {
+          "Environment": "prok-rnaseq",
+          "Name": "libthrift",
+          "Version": "0.22.0",
+          "Build": "h7d032f7_2",
+          "DeclaredLicense": "Apache-2.0",
+          "ArtifactSha256": "af6025aa4a4fc3f4e71334000d2739d927e2f678607b109ec630cc17d716918a",
+          "ArtifactUrl": "https://conda.anaconda.org/conda-forge/linux-64/libthrift-0.22.0-h7d032f7_2.conda",
+          "LicenseTextAndCorrespondingSourceReview": "UNVERIFIED"
+        }
+      ],
+      "Files": [
+        {
+          "Member": "info/licenses/LICENSE",
+          "Bytes": 15472,
+          "Sha256": "d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646",
+          "File": "d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646.txt"
+        }
+      ],
+      "NamedPayloadNotices": 1
+    }
+  ],
+  "OriginalCachedPayloadsOnly": true,
+  "FilesCopiedVerbatim": 4,
+  "Notes": "This supplement preserves actual Python3.10.14, libaec1.1.5, pbzip21.1.13 and libthrift0.22.0 notices. Their artifact hashes, original member paths and frozen bindings are recorded. Recipe/framework license text is not a substitute for a library notice. Other original notices, source companion and licenses remain supplied; no standalone blanket distribution-rights verdict is implied."
+}

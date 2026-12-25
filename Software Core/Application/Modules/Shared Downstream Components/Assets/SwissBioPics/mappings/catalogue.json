@@ -1,0 +1,104 @@
+[
+  {
+    "image_id": "bacteria-rod-one-membrane",
+    "source_url": "https://www.swissbiopics.org/api/224308/go/GO:0005737",
+    "inline_svg": "",
+    "taxids": [
+      "224308"
+    ],
+    "go_ids": [],
+    "sl_ids": [],
+    "name": "Rod-shaped bacteria: one membrane (Gram+)",
+    "page_id": "bacteria-rod-one-membrane",
+    "morphology": "rod",
+    "membrane_class": "one membrane",
+    "gram_class": "Gram+",
+    "organism": "Bacillus subtilis",
+    "category": ""
+  },
+  {
+    "image_id": "bacteria-rod-two-membranes",
+    "source_url": "https://www.swissbiopics.org/api/83333/go/GO:0005737",
+    "inline_svg": "",
+    "taxids": [
+      "83333"
+    ],
+    "go_ids": [],
+    "sl_ids": [],
+    "name": "Rod-shaped bacteria: two membranes (Gram-)",
+    "page_id": "bacteria-rod-two-membranes",
+    "morphology": "rod",
+    "membrane_class": "two membranes",
+    "gram_class": "Gram-",
+    "organism": "Escherichia coli",
+    "category": ""
+  },
+  {
+    "image_id": "bacteria-filamentous-one-membrane",
+    "source_url": "https://www.swissbiopics.org/api/100226/go/GO:0005737",
+    "inline_svg": "",
+    "taxids": [
+      "100226"
+    ],
+    "go_ids": [],
+    "sl_ids": [],
+    "name": "Filamentous bacteria: one membrane (Gram+)",
+    "page_id": "bacteria-filamentous-one-membrane",
+    "morphology": "filamentous",
+    "membrane_class": "one membrane",
+    "gram_class": "Gram+",
+    "organism": "Streptomyces coelicolor",
+    "category": ""
+  },
+  {
+    "image_id": "bacteria-coccus-one-membrane",
+    "source_url": "https://www.swissbiopics.org/api/1280/go/GO:0005737",
+    "inline_svg": "",
+    "taxids": [
+      "1280"
+    ],
+    "go_ids": [],
+    "sl_ids": [],
+    "name": "Coccus bacteria: one membrane (Gram+)",
+    "page_id": "bacteria-coccus-one-membrane",
+    "morphology": "coccus",
+    "membrane_class": "one membrane",
+    "gram_class": "Gram+",
+    "organism": "Staphylococcus aureus",
+    "category": ""
+  },
+  {
+    "image_id": "bacteria-coccus-two-membranes",
+    "source_url": "https://www.swissbiopics.org/api/813/go/GO:0005737",
+    "inline_svg": "",
+    "taxids": [
+      "813"
+    ],
+    "go_ids": [],
+    "sl_ids": [],
+    "name": "Coccus bacteria: two membranes (Gram-)",
+    "page_id": "bacteria-coccus-two-membranes",
+    "morphology": "coccus",
+    "membrane_class": "two membranes",
+    "gram_class": "Gram-",
+    "organism": "Chlamydia trachomatis",
+    "category": ""
+  },
+  {
+    "image_id": "bacteria-comma-two-membranes",
+    "source_url": "https://www.swissbiopics.org/api/666/go/GO:0005737",
+    "inline_svg": "",
+    "taxids": [
+      "666"
+    ],
+    "go_ids": [],
+    "sl_ids": [],
+    "name": "Comma-shaped bacteria: two membranes (Gram-)",
+    "page_id": "bacteria-comma-two-membranes",
+    "morphology": "comma shaped",
+    "membrane_class": "two membranes",
+    "gram_class": "Gram-",
+    "organism": "Vibrio cholerae",
+    "category": ""
+  }
+]

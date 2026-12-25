@@ -1,0 +1,1481 @@
+[
+  {
+    "Name": "opt_einsum",
+    "Version": "3.4.0",
+    "WheelSha256": "69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd",
+    "WheelSource": "https://files.pythonhosted.org/packages/23/cd/066e86230ae37ed0be70aae89aabf03ca8d9f39c8aea0dec8029455b5540/opt_einsum-3.4.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": "MIT",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/opt_einsum-0-7b26691a7c8ee48af425a53cbaeaabc9aa3a84ea2e93fe47a1ecc550c1de76db.txt",
+        "Sha256": "7b26691a7c8ee48af425a53cbaeaabc9aa3a84ea2e93fe47a1ecc550c1de76db",
+        "Bytes": 1080,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "opt_einsum-3.4.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "markdown-it-py",
+    "Version": "4.2.0",
+    "WheelSha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
+    "WheelSource": "https://files.pythonhosted.org/packages/b3/81/4da04ced5a082363ecfa159c010d200ecbd959ae410c10c0264a38cac0f5/markdown_it_py-4.2.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/markdown-it-py-0-4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484.txt",
+        "Sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484",
+        "Bytes": 1078,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/markdown-it-py-1-792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473.txt",
+        "Sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473",
+        "Bytes": 1073,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE.markdown-it"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "pycparser",
+    "Version": "3.0",
+    "WheelSha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+    "WheelSource": "https://files.pythonhosted.org/packages/0c/c3/44f3fbbfa403ea2a7c779186dc20772604442dde72947e7d01069cbe98e3/pycparser-3.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": "BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/pycparser-0-0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1.txt",
+        "Sha256": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1",
+        "Bytes": 1543,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pycparser-3.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "matplotlib",
+    "Version": "3.10.3",
+    "WheelSha256": "a49e39755580b08e30e3620efc659330eac5d6534ab7eae50fa5e31f53ee4e30",
+    "WheelSource": "https://files.pythonhosted.org/packages/85/c7/1866e972fed6d71ef136efbc980d4d1854ab7ef1ea8152bbd995ca231c81/matplotlib-3.10.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "License agreement for matplotlib versions 1.3.0 and later\n         =========================================================\n         \n         1. This LICENSE AGREEMENT is between the Matplotlib Development Team\n         (\"MDT\"), and the Individual or Organization (\"Licensee\") accessing and\n         otherwise using matplotlib software in source or binary form and its\n         associated documentation.\n         \n         2. Subject to the terms and conditions of this License Agreement, MDT\n         hereby grants Licensee a nonexclusive, royalty-free, world-wide license\n         to reproduce, analyze, test, perform and/or display publicly, prepare\n         derivative works, distribute, and otherwise use matplotlib\n         alone or in any derivative version, provided, however, that MDT's\n         License Agreement and MDT's notice of copyright, i.e., \"Copyright (c)\n         2012- Matplotlib Development Team; All Rights Reserved\" are retained in\n         matplotlib  alone or in any derivative version prepared by\n         Licensee.\n         \n         3. In the event Licensee prepares a derivative work that is based on or\n         incorporates matplotlib or any part thereof, and wants to\n         make the derivative work available to others as provided herein, then\n         Licensee hereby agrees to include in any such work a brief summary of\n         the changes made to matplotlib .\n         \n         4. MDT is making matplotlib available to Licensee on an \"AS\n         IS\" basis.  MDT MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR\n         IMPLIED.  BY WAY OF EXAMPLE, BUT ",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Python Software Foundation License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/matplotlib-0-5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc.txt",
+        "Sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc",
+        "Bytes": 4830,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "matplotlib-3.10.3.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "grpcio",
+    "Version": "1.83.0",
+    "WheelSha256": "4fcaa7c45c45b4a89e2867d1f1785d9481a788399d915e341ed2eb49aeef9dd4",
+    "WheelSource": "https://files.pythonhosted.org/packages/23/49/0c823a7627ff2e69a61e4a53c4edf215272892fc2c47c6431f033d46f4cc/grpcio-1.83.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "DeclaredLicenseExpression": "Apache-2.0",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/grpcio-0-58c86a3f2b5cca0ebdf9ed3e7f4e6dc38e3b38796d8c3dc92064c62a4e39d0dd.txt",
+        "Sha256": "58c86a3f2b5cca0ebdf9ed3e7f4e6dc38e3b38796d8c3dc92064c62a4e39d0dd",
+        "Bytes": 30191,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "grpcio-1.83.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "tensorflow-io-gcs-filesystem",
+    "Version": "0.37.1",
+    "WheelSha256": "9679b36e3a80921876f31685ab6f7270f3411a4cc51bc2847e80d0e4b5291e27",
+    "WheelSource": "https://files.pythonhosted.org/packages/f3/48/47b7d25572961a48b1de3729b7a11e835b888e41e0203cca82df95d23b91/tensorflow_io_gcs_filesystem-0.37.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/tensorflow-io-gcs-filesystem-0-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "Sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "Bytes": 11357,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "tensorflow_io_gcs_filesystem-0.37.1.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "tzdata",
+    "Version": "2026.3",
+    "WheelSha256": "dc096730c87af6cab1b171c9d532be840741ff5d459015e7f6947bd7d7e54931",
+    "WheelSource": "https://files.pythonhosted.org/packages/e5/6d/b53b99a9f2766d095985947a5782f1702cabb129a34f7a802d7197af832f/tzdata-2026.3-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache-2.0",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/tzdata-0-df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46.txt",
+        "Sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+        "Bytes": 625,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "tzdata-2026.3.dist-info/licenses/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/tzdata-1-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "Sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "Bytes": 11357,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "tzdata-2026.3.dist-info/licenses/licenses/LICENSE_APACHE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "Pillow",
+    "Version": "10.0.0",
+    "WheelSha256": "a74ba0c356aaa3bb8e3eb79606a87669e7ec6444be352870623025d75a14a2bf",
+    "WheelSource": "https://files.pythonhosted.org/packages/3d/36/e78f09d510354977e10102dd811e928666021d9c451e05df962d56477772/Pillow-10.0.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "HPND",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Historical Permission Notice and Disclaimer (HPND)"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/Pillow-0-2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1.txt",
+        "Sha256": "2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1",
+        "Bytes": 31127,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "Pillow-10.0.0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "contourpy",
+    "Version": "1.3.2",
+    "WheelSha256": "ad687a04bc802cbe8b9c399c07162a3c35e227e2daccf1668eb1f278cb698631",
+    "WheelSource": "https://files.pythonhosted.org/packages/32/5c/1ee32d1c7956923202f00cf8d2a14a62ed7517bdc0ee1e55301227fc273c/contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD 3-Clause License\n         \n         Copyright (c) 2021-2025, ContourPy Developers.\n         All rights reserved.\n         \n         Redistribution and use in source and binary forms, with or without\n         modification, are permitted provided that the following conditions are met:\n         \n         1. Redistributions of source code must retain the above copyright notice, this\n            list of conditions and the following disclaimer.\n         \n         2. Redistributions in binary form must reproduce the above copyright notice,\n            this list of conditions and the following disclaimer in the documentation\n            and/or other materials provided with the distribution.\n         \n         3. Neither the name of the copyright holder nor the names of its\n            contributors may be used to endorse or promote products derived from\n            this software without specific prior written permission.\n         \n         THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n         AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n         IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n         DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n         FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n         DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n         SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n         CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRAC",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/contourpy-0-34170979fc64f4f5e6dfa66ef27dec314ffffc5852000c60f4836ec1dfbf156e.txt",
+        "Sha256": "34170979fc64f4f5e6dfa66ef27dec314ffffc5852000c60f4836ec1dfbf156e",
+        "Bytes": 1534,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "contourpy-1.3.2.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "oauthlib",
+    "Version": "3.3.1",
+    "WheelSha256": "88119c938d2b8fb88561af5f6ee0eec8cc8d552b7bb1f712743136eb7523b7a1",
+    "WheelSource": "https://files.pythonhosted.org/packages/be/9c/92789c596b8df838baa98fa71844d84283302f7604ed565dafe5a6b5041a/oauthlib-3.3.1-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD-3-Clause",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/oauthlib-0-0028aa4763a8a0b09ca4c68d585263474cf9aaa6ec69ffbef3a31a9eccdd3b91.txt",
+        "Sha256": "0028aa4763a8a0b09ca4c68d585263474cf9aaa6ec69ffbef3a31a9eccdd3b91",
+        "Bytes": 1534,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "oauthlib-3.3.1.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "six",
+    "Version": "1.17.0",
+    "WheelSha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+    "WheelSource": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "MIT",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/six-0-4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0.txt",
+        "Sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
+        "Bytes": 1066,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "six-1.17.0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "keras",
+    "Version": "3.9.0",
+    "WheelSha256": "71078e833994384f45d5ea192d18f0969a12bd2572a5d15968c755945ad91d1c",
+    "WheelSource": "https://files.pythonhosted.org/packages/2b/98/e81c6b2cb522f0eadcc8e16f3cabaccd5462bff6cf52194acfed4a031d3f/keras-3.9.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache License 2.0",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/keras-3.9.0-UPSTREAM-LICENSE.txt",
+        "Sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+        "Bytes": 11356,
+        "Origin": "Exact upstream release LICENSE",
+        "Url": "https://github.com/keras-team/keras/blob/v3.9.0/LICENSE",
+        "ReleaseRef": "v3.9.0",
+        "GitBlob": "f49a4e16e68b128803cc2dcea614603632b04eac",
+        "RootTreeSha": "eb1f844472e1018d4db3ca6a9b0b9eab6abcedfd"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "joblib",
+    "Version": "1.5.3",
+    "WheelSha256": "5fc3c5039fc5ca8c0276333a188bbd59d6b7ab37fe6632daa76bc7f9ec18e713",
+    "WheelSource": "https://files.pythonhosted.org/packages/7b/91/984aca2ec129e2757d1e4e3c81c3fcda9d0f85b74670a094cc443d9ee949/joblib-1.5.3-py3-none-any.whl",
+    "DeclaredLicenseExpression": "BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/joblib-0-42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a.txt",
+        "Sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a",
+        "Bytes": 1527,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "joblib-1.5.3.dist-info/licenses/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "urllib3",
+    "Version": "2.7.0",
+    "WheelSha256": "9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897",
+    "WheelSource": "https://files.pythonhosted.org/packages/7f/3e/5db95bcf282c52709639744ca2a8b149baccf648e39c8cc87553df9eae0c/urllib3-2.7.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": "MIT",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/urllib3-0-130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686.txt",
+        "Sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686",
+        "Bytes": 1093,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "urllib3-2.7.0.dist-info/licenses/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "python-dateutil",
+    "Version": "2.9.0.post0",
+    "WheelSha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+    "WheelSource": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Dual License",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License",
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/python-dateutil-0-ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e.txt",
+        "Sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+        "Bytes": 2889,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "python_dateutil-2.9.0.post0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "packaging",
+    "Version": "24.2",
+    "WheelSha256": "09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759",
+    "WheelSource": "https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License",
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/packaging-0-cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48.txt",
+        "Sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "Bytes": 197,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "packaging-24.2.dist-info/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/packaging-1-0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594.txt",
+        "Sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "Bytes": 10174,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "packaging-24.2.dist-info/LICENSE.APACHE"
+      },
+      {
+        "File": "Python-wheel-notices/packaging-2-b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5.txt",
+        "Sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "Bytes": 1344,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "packaging-24.2.dist-info/LICENSE.BSD"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "ml_dtypes",
+    "Version": "0.5.4",
+    "WheelSha256": "388d399a2152dd79a3f0456a952284a99ee5c93d3e2f8dfe25977511e0515270",
+    "WheelSource": "https://files.pythonhosted.org/packages/10/b1/8938e8830b0ee2e167fc75a094dea766a1152bde46752cd9bfc57ee78a82/ml_dtypes-0.5.4-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "DeclaredLicenseExpression": "Apache-2.0",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/ml_dtypes-0-cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+        "Sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "Bytes": 11358,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "ml_dtypes-0.5.4.dist-info/licenses/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/ml_dtypes-1-3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04.txt",
+        "Sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "Bytes": 16726,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "ml_dtypes-0.5.4.dist-info/licenses/LICENSE.eigen"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "libclang",
+    "Version": "18.1.1",
+    "WheelSha256": "c533091d8a3bbf7460a00cb6c1a71da93bffe148f172c7d03b1c31fbf8aa2a0b",
+    "WheelSource": "https://files.pythonhosted.org/packages/1d/fc/716c1e62e512ef1c160e7984a73a5fc7df45166f2ff3f254e71c58076f7c/libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache License 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/libclang-0-ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47.txt",
+        "Sha256": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47",
+        "Bytes": 15140,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "libclang-18.1.1.dist-info/LICENSE.TXT"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "absl-py",
+    "Version": "2.5.0",
+    "WheelSha256": "0f17b89f2a4eaaedc4f28c622998aa690564b3012a396a4ffad0821007fe03ba",
+    "WheelSource": "https://files.pythonhosted.org/packages/58/0a/a10b45aab35b175aded078a462dc8d0c698f5b13946e7cb0869097b78bb6/absl_py-2.5.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": "Apache-2.0",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/absl-py-0-6282ee76cca569083b5b998b9f816ba1032e127b8dc7c46942b86477fc6fbfa5.txt",
+        "Sha256": "6282ee76cca569083b5b998b9f816ba1032e127b8dc7c46942b86477fc6fbfa5",
+        "Bytes": 296,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "absl_py-2.5.0.dist-info/licenses/AUTHORS"
+      },
+      {
+        "File": "Python-wheel-notices/absl-py-1-cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+        "Sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "Bytes": 11358,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "absl_py-2.5.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "mdurl",
+    "Version": "0.1.2",
+    "WheelSha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "WheelSource": "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/mdurl-0-7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955.txt",
+        "Sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955",
+        "Bytes": 2338,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "mdurl-0.1.2.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "lxml",
+    "Version": "6.1.1",
+    "WheelSha256": "98fc784c2c1440667aeedf8465bdfe10208acf0ead656a2c68627299f546b315",
+    "WheelSource": "https://files.pythonhosted.org/packages/7a/16/cb391ee4b90186fa16d9ebcbe3ea96c71b8da3b0686386c8dcbcc3c67d44/lxml-6.1.1-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD-3-Clause",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/lxml-0-8fc2b568133516e46845d2147917adeee1648e70ae9ab5ed6c5417afef4ce855.txt",
+        "Sha256": "8fc2b568133516e46845d2147917adeee1648e70ae9ab5ed6c5417afef4ce855",
+        "Bytes": 1507,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "lxml-6.1.1.dist-info/licenses/LICENSE.txt"
+      },
+      {
+        "File": "Python-wheel-notices/lxml-1-41d49dd406aa0e1548a6d5f21a30d6bf638b3cd96eb7289dd348d83ed2e40392.txt",
+        "Sha256": "41d49dd406aa0e1548a6d5f21a30d6bf638b3cd96eb7289dd348d83ed2e40392",
+        "Bytes": 1514,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "lxml-6.1.1.dist-info/licenses/LICENSES.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "google-auth-oauthlib",
+    "Version": "1.0.0",
+    "WheelSha256": "95880ca704928c300f48194d1770cf5b1462835b6e49db61445a520f793fd5fb",
+    "WheelSource": "https://files.pythonhosted.org/packages/4a/07/8d9a8186e6768b55dfffeb57c719bc03770cf8a970a074616ae6f9e26a57/google_auth_oauthlib-1.0.0-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/google-auth-oauthlib-0-cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+        "Sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "Bytes": 11358,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "google_auth_oauthlib-1.0.0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "scikit-learn",
+    "Version": "1.4.2",
+    "WheelSha256": "36f0ea5d0f693cb247a073d21a4123bdf4172e470e6d163c12b74cbb1536cf38",
+    "WheelSource": "https://files.pythonhosted.org/packages/8f/38/420ee614359d8f453ffe2bb5c2e963bf50459d9bbd3f5a92aa9059658955/scikit_learn-1.4.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "new BSD",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/scikit-learn-0-d81e7339cfef557debf6d8214e4a31acd01b3144d2b39e42513c3c7e5c29e5c2.txt",
+        "Sha256": "d81e7339cfef557debf6d8214e4a31acd01b3144d2b39e42513c3c7e5c29e5c2",
+        "Bytes": 1532,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "scikit_learn-1.4.2.dist-info/COPYING"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "fonttools",
+    "Version": "4.63.0",
+    "WheelSha256": "d7e5c9973aa04c95650c96e5f5ad865fbf42d62079163ecfab1e01cbc2504c22",
+    "WheelSource": "https://files.pythonhosted.org/packages/04/59/a639c0e136441ee91a65b56fdf89e5d075927e7a09c559d1b0f5276577db/fonttools-4.63.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "MIT",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/fonttools-0-6787208f83f659ccbc2223b2fde952ffa6f7e8aca62f1a8a2bf5bc51bb1b2383.txt",
+        "Sha256": "6787208f83f659ccbc2223b2fde952ffa6f7e8aca62f1a8a2bf5bc51bb1b2383",
+        "Bytes": 1072,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "fonttools-4.63.0.dist-info/licenses/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/fonttools-1-94a83aaee0729a0f302d34acc4acecbd9d58366f262429075fe557e4a54b2e69.txt",
+        "Sha256": "94a83aaee0729a0f302d34acc4acecbd9d58366f262429075fe557e4a54b2e69",
+        "Bytes": 20022,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "fonttools-4.63.0.dist-info/licenses/LICENSE.external"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "Werkzeug",
+    "Version": "3.1.8",
+    "WheelSha256": "63a77fb8892bf28ebc3178683445222aa500e48ebad5ec77b0ad80f8726b1f50",
+    "WheelSource": "https://files.pythonhosted.org/packages/93/8c/2e650f2afeb7ee576912636c23ddb621c91ac6a98e66dc8d29c3c69446e1/werkzeug-3.1.8-py3-none-any.whl",
+    "DeclaredLicenseExpression": "BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/Werkzeug-0-3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b.txt",
+        "Sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b",
+        "Bytes": 1475,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "werkzeug-3.1.8.dist-info/licenses/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "gast",
+    "Version": "0.7.0",
+    "WheelSha256": "99cbf1365633a74099f69c59bd650476b96baa5ef196fec88032b00b31ba36f7",
+    "WheelSource": "https://files.pythonhosted.org/packages/1d/33/f1c6a276de27b7d7339a34749cc33fa87f077f921969c47185d34a887ae2/gast-0.7.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD 3-Clause",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/gast-0-6a04bbabd9b48bea6bf7c0bd3f3a062e1476b3c403a746448fd69b0d902e148f.txt",
+        "Sha256": "6a04bbabd9b48bea6bf7c0bd3f3a062e1476b3c403a746448fd69b0d902e148f",
+        "Bytes": 1490,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "gast-0.7.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "pytz",
+    "Version": "2026.3.post1",
+    "WheelSha256": "dd95840dd199baea12d9cc096a1d452caa6596a1c1e4b5f3dbd1541855d5e815",
+    "WheelSource": "https://files.pythonhosted.org/packages/0f/7b/39c34ca613b0b198cb866466651b26b045e2009864c5183c979a3b83f383/pytz-2026.3.post1-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "MIT",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/pytz-0-be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8.txt",
+        "Sha256": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8",
+        "Bytes": 1088,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pytz-2026.3.post1.dist-info/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "requests",
+    "Version": "2.34.2",
+    "WheelSha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "WheelSource": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache-2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/requests-0-09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b.txt",
+        "Sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+        "Bytes": 10142,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "requests-2.34.2.dist-info/licenses/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/requests-1-f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc.txt",
+        "Sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc",
+        "Bytes": 38,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "requests-2.34.2.dist-info/licenses/NOTICE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "cffi",
+    "Version": "2.1.0",
+    "WheelSha256": "4d433a51f1870e43a13b6732f92aaf540ff77c2015097c78556f75a2d6c030e0",
+    "WheelSource": "https://files.pythonhosted.org/packages/38/66/04781a77b411f0bb5b234d62c1814754ab75ebe455ccff1b08e8d7aae98f/cffi-2.1.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "DeclaredLicenseExpression": "MIT-0",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/cffi-0-5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63.txt",
+        "Sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+        "Bytes": 1123,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "cffi-2.1.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "scipy",
+    "Version": "1.11.2",
+    "WheelSha256": "d690e1ca993c8f7ede6d22e5637541217fc6a4d3f78b3672a6fe454dbb7eb9a7",
+    "WheelSource": "https://files.pythonhosted.org/packages/a8/cc/c36f3439f5d47c3b13833ce6687b43a040cc7638c502ac46b41e2d4f3d6f/scipy-1.11.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Copyright (c) 2001-2002 Enthought, Inc. 2003-2023, SciPy Developers.\n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions\n        are met:\n        \n        1. Redistributions of source code must retain the above copyright\n           notice, this list of conditions and the following disclaimer.\n        \n        2. Redistributions in binary form must reproduce the above\n           copyright notice, this list of conditions and the following\n           disclaimer in the documentation and/or other materials provided\n           with the distribution.\n        \n        3. Neither the name of the copyright holder nor the names of its\n           contributors may be used to endorse or promote products derived\n           from this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n        \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n        LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n        A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\n        OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n        SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n        LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n        DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n        THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABIL",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/scipy-0-fd83bc1363802241840f07de5ae9bd8b48e7da6bae0312cac9b88929db563cc9.txt",
+        "Sha256": "fd83bc1363802241840f07de5ae9bd8b48e7da6bae0312cac9b88929db563cc9",
+        "Bytes": 45722,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "scipy-1.11.2.dist-info/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "threadpoolctl",
+    "Version": "3.6.0",
+    "WheelSha256": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb",
+    "WheelSource": "https://files.pythonhosted.org/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD-3-Clause",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/threadpoolctl-0-81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b.txt",
+        "Sha256": "81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b",
+        "Bytes": 1507,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "threadpoolctl-3.6.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "kiwisolver",
+    "Version": "1.5.0",
+    "WheelSha256": "62f59da443c4f4849f73a51a193b1d9d258dcad0c41bc4d1b8fb2bcc04bfeb22",
+    "WheelSource": "https://files.pythonhosted.org/packages/f1/0e/ba4ae25d03722f64de8b2c13e80d82ab537a06b30fc7065183c6439357e3/kiwisolver-1.5.0-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "=========================\n         The Kiwi licensing terms\n        =========================\n        Kiwi is licensed under the terms of the Modified BSD License (also known as\n        New or Revised BSD), as follows:\n        \n        Copyright (c) 2013-2026, Nucleic Development Team\n        \n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:\n        \n        Redistributions of source code must retain the above copyright notice, this\n        list of conditions and the following disclaimer.\n        \n        Redistributions in binary form must reproduce the above copyright notice, this\n        list of conditions and the following disclaimer in the documentation and/or\n        other materials provided with the distribution.\n        \n        Neither the name of the Nucleic Development Team nor the names of its\n        contributors may be used to endorse or promote products derived from this\n        software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\n        ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\n        WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF ",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/kiwisolver-0-529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61.txt",
+        "Sha256": "529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61",
+        "Bytes": 3289,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "kiwisolver-1.5.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "astunparse",
+    "Version": "1.6.3",
+    "WheelSha256": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8",
+    "WheelSource": "https://files.pythonhosted.org/packages/2b/03/13dde6512ad7b4557eb792fbcf0c653af6076b81e5941d36ec61f7ce6028/astunparse-1.6.3-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/astunparse-0-92fc0e4f4fa9460558eedf3412b988d433a2dcbb3a9c45402a145a4fab8a6ac6.txt",
+        "Sha256": "92fc0e4f4fa9460558eedf3412b988d433a2dcbb3a9c45402a145a4fab8a6ac6",
+        "Bytes": 3936,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "astunparse-1.6.3.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "h5py",
+    "Version": "3.16.0",
+    "WheelSha256": "8975273c2c5921c25700193b408e28d6bdd0111c37468b2d4e25dcec4cd1d84d",
+    "WheelSource": "https://files.pythonhosted.org/packages/cb/92/a8851d936547efe30cc0ce5245feac01f3ec6171f7899bc3f775c72030b3/h5py-3.16.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "DeclaredLicenseExpression": "BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/h5py-0-e574b296655cfb0ca5180ec6eee3c95d122b0906736d3ca7e3ce19e0f297f0c9.txt",
+        "Sha256": "e574b296655cfb0ca5180ec6eee3c95d122b0906736d3ca7e3ce19e0f297f0c9",
+        "Bytes": 1520,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "h5py-3.16.0.dist-info/licenses/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/h5py-1-2b82fef8ed8a020ba656ce2db2505ed858939cb7c3b6f7df084bd83032d77bc7.txt",
+        "Sha256": "2b82fef8ed8a020ba656ce2db2505ed858939cb7c3b6f7df084bd83032d77bc7",
+        "Bytes": 3766,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "h5py-3.16.0.dist-info/licenses/licenses/hdf5.txt"
+      },
+      {
+        "File": "Python-wheel-notices/h5py-2-facf43e03193cf4cf8d8bcdd67ce04fc61ef6948dd06672a4e5da579e64a3948.txt",
+        "Sha256": "facf43e03193cf4cf8d8bcdd67ce04fc61ef6948dd06672a4e5da579e64a3948",
+        "Bytes": 1739,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "h5py-3.16.0.dist-info/licenses/licenses/license.txt"
+      },
+      {
+        "File": "Python-wheel-notices/h5py-3-9a2d5d6e815638c6a3c1130f66be7ccff09e84c0e821e573f2add69d44622414.txt",
+        "Sha256": "9a2d5d6e815638c6a3c1130f66be7ccff09e84c0e821e573f2add69d44622414",
+        "Bytes": 1640,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "h5py-3.16.0.dist-info/licenses/licenses/pytables.txt"
+      },
+      {
+        "File": "Python-wheel-notices/h5py-4-8484e705c99c7f5dbf157723b4e3cd1daff9cfe41c740b572555878f05858984.txt",
+        "Sha256": "8484e705c99c7f5dbf157723b4e3cd1daff9cfe41c740b572555878f05858984",
+        "Bytes": 2503,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "h5py-3.16.0.dist-info/licenses/licenses/python.txt"
+      },
+      {
+        "File": "Python-wheel-notices/h5py-5-1d4c0ba65d4daa23ef8d6c0571ebe96b30abaebda29c26d66ce13540d4f12b28.txt",
+        "Sha256": "1d4c0ba65d4daa23ef8d6c0571ebe96b30abaebda29c26d66ce13540d4f12b28",
+        "Bytes": 1394,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "h5py-3.16.0.dist-info/licenses/licenses/stdint.txt"
+      },
+      {
+        "File": "Python-wheel-notices/h5py-6-a8f8c54abc00d1acd157401557b3ec6f500ac76a5efd17a0eaa644e2d32e6beb.txt",
+        "Sha256": "a8f8c54abc00d1acd157401557b3ec6f500ac76a5efd17a0eaa644e2d32e6beb",
+        "Bytes": 1556,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "h5py-3.16.0.dist-info/licenses/lzf/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "cycler",
+    "Version": "0.12.1",
+    "WheelSha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+    "WheelSource": "https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Copyright (c) 2015, matplotlib project\n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:\n        \n        * Redistributions of source code must retain the above copyright notice, this\n          list of conditions and the following disclaimer.\n        \n        * Redistributions in binary form must reproduce the above copyright notice,\n          this list of conditions and the following disclaimer in the documentation\n          and/or other materials provided with the distribution.\n        \n        * Neither the name of the matplotlib project nor the names of its\n          contributors may be used to endorse or promote products derived from\n          this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n        AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n        IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n        CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n        OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISI",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/cycler-0-f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408.txt",
+        "Sha256": "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408",
+        "Bytes": 1497,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "cycler-0.12.1.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "termcolor",
+    "Version": "3.3.0",
+    "WheelSha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5",
+    "WheelSource": "https://files.pythonhosted.org/packages/33/d1/8bb87d21e9aeb323cc03034f5eaf2c8f69841e40e4853c2627edf8111ed3/termcolor-3.3.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": "MIT",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/termcolor-0-e79b6bd82962c1330caaa7c42278567b08667777673f8e2371a624d5715d4c0e.txt",
+        "Sha256": "e79b6bd82962c1330caaa7c42278567b08667777673f8e2371a624d5715d4c0e",
+        "Bytes": 1072,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "termcolor-3.3.0.dist-info/licenses/COPYING.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "charset-normalizer",
+    "Version": "3.4.9",
+    "WheelSha256": "9bb41182d93ea91f60b4bc8fbf4c820c69ef8a12ab2d917f3f1834f1acad07e8",
+    "WheelSource": "https://files.pythonhosted.org/packages/e8/5f/b98b8da398637b551e427e7be922bdec19177dc54d6811dcdaa503f23aac/charset_normalizer-3.4.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "MIT",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/charset-normalizer-0-6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887.txt",
+        "Sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887",
+        "Bytes": 1071,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "charset_normalizer-3.4.9.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "cryptography",
+    "Version": "49.0.0",
+    "WheelSha256": "2400ef9c9e2299a25614eb1dea3db54a69b1349efd043bfac9c67630d136df36",
+    "WheelSource": "https://files.pythonhosted.org/packages/a0/84/84fe36f19caf857d61cb7fc9c63035a47ffabd84ea12d1d393148efa3615/cryptography-49.0.0-cp39-abi3-manylinux_2_34_x86_64.whl",
+    "DeclaredLicenseExpression": "Apache-2.0 OR BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/cryptography-0-3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb.txt",
+        "Sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+        "Bytes": 197,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "cryptography-49.0.0.dist-info/licenses/LICENSE"
+      },
+      {
+        "File": "Python-wheel-notices/cryptography-1-aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe.txt",
+        "Sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+        "Bytes": 11360,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "cryptography-49.0.0.dist-info/licenses/LICENSE.APACHE"
+      },
+      {
+        "File": "Python-wheel-notices/cryptography-2-602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb.txt",
+        "Sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+        "Bytes": 1532,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "cryptography-49.0.0.dist-info/licenses/LICENSE.BSD"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "google-pasta",
+    "Version": "0.2.0",
+    "WheelSha256": "b32482794a366b5366a32c92a9a9201b107821889935a02b3e51f6b432ea84ed",
+    "WheelSource": "https://files.pythonhosted.org/packages/a3/de/c648ef6835192e6e2cc03f40b19eeda4382c49b5bafb43d88b931c4c74ac/google_pasta-0.2.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/google-pasta-0-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "Sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "Bytes": 11357,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "google_pasta-0.2.0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "idna",
+    "Version": "3.18",
+    "WheelSha256": "7f952cbe720b688055e3f87de14f5c3e5fdaa8bc3928985c4077ca689de849a2",
+    "WheelSource": "https://files.pythonhosted.org/packages/1e/5e/d4e9f1a599fb8e573b7b87160658329fbf28d19eac2718f51fc3def3aa5a/idna-3.18-py3-none-any.whl",
+    "DeclaredLicenseExpression": "BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/idna-0-1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04.txt",
+        "Sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+        "Bytes": 1541,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "idna-3.18.dist-info/licenses/LICENSE.md"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "pandas",
+    "Version": "2.1.0",
+    "WheelSha256": "9d81e1813191070440d4c7a413cb673052b3b4a984ffd86b8dd468c45742d3cc",
+    "WheelSource": "https://files.pythonhosted.org/packages/fb/4f/4a4372b2e24439f559b73318683486831d75e59544ae02bf8dec8dd6f48b/pandas-2.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD 3-Clause License\n        \n        Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team\n        All rights reserved.\n        \n        Copyright (c) 2011-2023, Open source contributors.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:\n        \n        * Redistributions of source code must retain the above copyright notice, this\n          list of conditions and the following disclaimer.\n        \n        * Redistributions in binary form must reproduce the above copyright notice,\n          this list of conditions and the following disclaimer in the documentation\n          and/or other materials provided with the distribution.\n        \n        * Neither the name of the copyright holder nor the names of its\n          contributors may be used to endorse or promote products derived from\n          this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n        AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n        IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINE",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/pandas-0-533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26.txt",
+        "Sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26",
+        "Bytes": 1634,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pandas-2.1.0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "pyasn1_modules",
+    "Version": "0.4.2",
+    "WheelSha256": "29253a9207ce32b64c3ac6600edc75368f98473906e8fd1043bd6b5b1de2c14a",
+    "WheelSource": "https://files.pythonhosted.org/packages/47/8d/d529b5d697919ba8c11ad626e835d4039be708a35b0d22de83a269a6682c/pyasn1_modules-0.4.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/pyasn1_modules-0-2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd.txt",
+        "Sha256": "2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd",
+        "Bytes": 1334,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pyasn1_modules-0.4.2.dist-info/licenses/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "Pygments",
+    "Version": "2.20.0",
+    "WheelSha256": "81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176",
+    "WheelSource": "https://files.pythonhosted.org/packages/f4/7e/a72dd26f3b0f4f2bf1dd8923c85f7ceb43172af56d63c7383eb62b332364/pygments-2.20.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": "BSD-2-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/Pygments-0-0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0.txt",
+        "Sha256": "0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0",
+        "Bytes": 10873,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pygments-2.20.0.dist-info/licenses/AUTHORS"
+      },
+      {
+        "File": "Python-wheel-notices/Pygments-1-a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17.txt",
+        "Sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17",
+        "Bytes": 1331,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pygments-2.20.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "tensorboard-data-server",
+    "Version": "0.7.2",
+    "WheelSha256": "ef687163c24185ae9754ed5650eb5bc4d84ff257aabdc33f0cc6f74d8ba54530",
+    "WheelSource": "https://files.pythonhosted.org/packages/73/c6/825dab04195756cf8ff2e12698f22513b3db2f64925bdd41671bfb33aaa5/tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/tensorboard-data-server-0.7.2-UPSTREAM-LICENSE.txt",
+        "Sha256": "d7c9068d896188264b60827b8cd1e25fdb9f5b5cad0b1589e90b96c87729c404",
+        "Bytes": 11416,
+        "Origin": "Publisher-declared Apache2.0;canonical upstream TensorBoard license text",
+        "Url": "https://github.com/tensorflow/tensorboard/blob/2.16.0/LICENSE",
+        "ReleaseRef": "2.16.0",
+        "GitBlob": "15ae42140452d32ccf929f59f7eca01a3c7b555f",
+        "ExactBinaryBuildSourceAttestation": false
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false,
+    "DeclaredAuthor": "Google Inc.",
+    "RemainingSourceScope": "Exact Rust binary build/dependency source and assembled distribution obligations remain unqualified;the canonical license text is not a binary-source proof"
+  },
+  {
+    "Name": "numpy",
+    "Version": "1.26.4",
+    "WheelSha256": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f",
+    "WheelSource": "https://files.pythonhosted.org/packages/4b/d7/ecf66c1cd12dc28b4040b15ab4d17b773b87fa9d29ca16125de01adb36cd/numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Copyright (c) 2005-2023, NumPy Developers.\n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are\n        met:\n        \n            * Redistributions of source code must retain the above copyright\n               notice, this list of conditions and the following disclaimer.\n        \n            * Redistributions in binary form must reproduce the above\n               copyright notice, this list of conditions and the following\n               disclaimer in the documentation and/or other materials provided\n               with the distribution.\n        \n            * Neither the name of the NumPy Developers nor the names of any\n               contributors may be used to endorse or promote products derived\n               from this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n        \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n        LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n        A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\n        OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n        SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n        LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n        DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n        THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/numpy-0-1107b0c831e918d4f1dbc28a33190c77215ef278d4a4c4009572088770d4334a.txt",
+        "Sha256": "1107b0c831e918d4f1dbc28a33190c77215ef278d4a4c4009572088770d4334a",
+        "Bytes": 47721,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "numpy-1.26.4.dist-info/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "certifi",
+    "Version": "2026.7.22",
+    "WheelSha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775",
+    "WheelSource": "https://files.pythonhosted.org/packages/0b/a7/71ac2cff56fec219ed242bb11b8efb69fcc4bec75db06fb7bfe35de520e6/certifi-2026.7.22-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "MPL-2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/certifi-0-e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7.txt",
+        "Sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+        "Bytes": 989,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "certifi-2026.7.22.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "python-docx",
+    "Version": "1.1.2",
+    "WheelSha256": "08c20d6058916fb19853fcf080f7f42b6270d89eac9fa5f8c15f691c0017fabe",
+    "WheelSource": "https://files.pythonhosted.org/packages/3e/3d/330d9efbdb816d3f60bf2ad92f05e1708e4a1b9abe80461ac3444c83f749/python_docx-1.1.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "MIT",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/python-docx-0-7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132.txt",
+        "Sha256": "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132",
+        "Bytes": 1104,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "python_docx-1.1.2.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "protobuf",
+    "Version": "4.25.9",
+    "WheelSha256": "438c636de8fb706a0de94a12a268ef1ae8f5ba5ae655a7671fcda5968ba3c9be",
+    "WheelSource": "https://files.pythonhosted.org/packages/a8/5c/53f18822017b8bda6bd8bb4e02048e911fdc79a3dafdc83ab994fe922a84/protobuf-4.25.9-cp37-abi3-manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "3-Clause BSD License",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/protobuf-0-6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d.txt",
+        "Sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+        "Bytes": 1732,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "protobuf-4.25.9.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "requests-oauthlib",
+    "Version": "2.0.0",
+    "WheelSha256": "7dd8a5c40426b779b0868c404bdef9768deccf22749cde15852df527e6269b36",
+    "WheelSource": "https://files.pythonhosted.org/packages/3b/5d/63d4ae3b9daea098d5d6f5da83984853c1bbacd5dc826764b249fe119d24/requests_oauthlib-2.0.0-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "ISC",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/requests-oauthlib-0-ae01846afad8a8291fe6a08966f3015af9a8ff675d84b981f9793c122f7876e8.txt",
+        "Sha256": "ae01846afad8a8291fe6a08966f3015af9a8ff675d84b981f9793c122f7876e8",
+        "Bytes": 745,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "requests_oauthlib-2.0.0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "pyparsing",
+    "Version": "3.3.2",
+    "WheelSha256": "850ba148bd908d7e2411587e247a1e4f0327839c40e2e5e6d05a007ecc69911d",
+    "WheelSource": "https://files.pythonhosted.org/packages/10/bd/c038d7cc38edc1aa5bf91ab8068b63d4308c66c4c8bb3cbba7dfbc049f9c/pyparsing-3.3.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": "MIT",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/pyparsing-0-a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e.txt",
+        "Sha256": "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e",
+        "Bytes": 1062,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pyparsing-3.3.2.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "namex",
+    "Version": "0.1.0",
+    "WheelSha256": "e2012a474502f1e2251267062aae3114611f07df4224b6e06334c57b0f2ce87c",
+    "WheelSource": "https://files.pythonhosted.org/packages/b2/bc/465daf1de06409cdd4532082806770ee0d8d7df434da79c76564d0f69741/namex-0.1.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/namex-0-29aea94ee8d7f78b22d2f7ea626fa513dce47feb17f86c1430ec0d56e3e40a7f.txt",
+        "Sha256": "29aea94ee8d7f78b22d2f7ea626fa513dce47feb17f86c1430ec0d56e3e40a7f",
+        "Bytes": 548,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "namex-0.1.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "MarkupSafe",
+    "Version": "3.0.3",
+    "WheelSha256": "f42d0984e947b8adf7dd6dde396e720934d12c506ce84eea8476409563607591",
+    "WheelSource": "https://files.pythonhosted.org/packages/af/cd/ce6e848bbf2c32314c9b237839119c5a564a59725b53157c856e90937b7a/markupsafe-3.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "DeclaredLicenseExpression": "BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/MarkupSafe-0-489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea.txt",
+        "Sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "Bytes": 1475,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "markupsafe-3.0.3.dist-info/licenses/LICENSE.txt"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "tensorflow-estimator",
+    "Version": "2.14.0",
+    "WheelSha256": "820bf57c24aa631abb1bbe4371739ed77edb11361d61381fd8e790115ac0fd57",
+    "WheelSource": "https://files.pythonhosted.org/packages/d1/da/4f264c196325bb6e37a6285caec5b12a03def489b57cc1fdac02bb6272cd/tensorflow_estimator-2.14.0-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/tensorflow-estimator-2.14.0-UPSTREAM-LICENSE.txt",
+        "Sha256": "9dc6ae3884ee868d517aa040c43b68cf08a9481cb8540a672b4703dccd592747",
+        "Bytes": 11416,
+        "Origin": "Exact upstream release LICENSE",
+        "Url": "https://github.com/tensorflow/estimator/blob/v2.14.0/LICENSE",
+        "ReleaseRef": "v2.14.0",
+        "GitBlob": "4862420c0234f7542d4fe8f3520516b484a64aed",
+        "RootTreeSha": "4462afbe682f6bc4bf607a9f5f140dd8f521be70"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "typing_extensions",
+    "Version": "4.16.0",
+    "WheelSha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "WheelSource": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": "PSF-2.0",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/typing_extensions-0-3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf.txt",
+        "Sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+        "Bytes": 13936,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "google-auth",
+    "Version": "2.56.2",
+    "WheelSha256": "c8270ea95b2697b74e3d8438ae9c5b898e38b623b915c7b5c5635921e7de68a6",
+    "WheelSource": "https://files.pythonhosted.org/packages/88/63/50636aae68c9bf17c891c7eb18b49baa9bd6b31d2a97b8de4813a9fc8d1c/google_auth-2.56.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/google-auth-0-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+        "Sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "Bytes": 11357,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "google_auth-2.56.2.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "flatbuffers",
+    "Version": "25.12.19",
+    "WheelSha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+    "WheelSource": "https://files.pythonhosted.org/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/flatbuffers-25.12.19-UPSTREAM-LICENSE.txt",
+        "Sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "Bytes": 11358,
+        "Origin": "Exact upstream release LICENSE",
+        "Url": "https://github.com/google/flatbuffers/blob/v25.12.19/LICENSE",
+        "ReleaseRef": "v25.12.19",
+        "GitBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "RootTreeSha": "7e163021e59cca4f8e1e35a7c828b5c6b7915953"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "rich",
+    "Version": "15.0.0",
+    "WheelSha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+    "WheelSource": "https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "MIT",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/rich-0-deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15.txt",
+        "Sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15",
+        "Bytes": 1056,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "rich-15.0.0.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "optree",
+    "Version": "0.19.1",
+    "WheelSha256": "fff5fd89a9b333d91a05a7ca2e66c8e6632d0bdbc94c1725a341b77001f09511",
+    "WheelSource": "https://files.pythonhosted.org/packages/90/09/1f0bc2b584a51702407592bbccfe2b404187f6f5ee5b4b0c112a73e1a7ec/optree-0.19.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "DeclaredLicenseExpression": "Apache-2.0",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/optree-0-c5788f5b708eedb082744bfb9d31345a029c16e83ea12be485bda54c8fe8a807.txt",
+        "Sha256": "c5788f5b708eedb082744bfb9d31345a029c16e83ea12be485bda54c8fe8a807",
+        "Bytes": 11370,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "optree-0.19.1.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "tensorboard",
+    "Version": "2.19.0",
+    "WheelSha256": "5e71b98663a641a7ce8a6e70b0be8e1a4c0c45d48760b076383ac4755c35b9a0",
+    "WheelSource": "https://files.pythonhosted.org/packages/5d/12/4f70e8e2ba0dbe72ea978429d8530b0333f0ed2140cc571a48802878ef99/tensorboard-2.19.0-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/tensorboard-0-9ae2277443f1fd1a948bbc562b2d3331956e5320a1cc43a11cdd33e13d2c9279.txt",
+        "Sha256": "9ae2277443f1fd1a948bbc562b2d3331956e5320a1cc43a11cdd33e13d2c9279",
+        "Bytes": 29236,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "tensorboard-2.19.0.dist-info/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "pyasn1",
+    "Version": "0.6.4",
+    "WheelSha256": "deda9277cfd454080ec40b207fb6df82206a3a2688735233cdcd8d3d565f088b",
+    "WheelSource": "https://files.pythonhosted.org/packages/9a/3b/6163796d69c3977d1e4287bea4a6979161cbbdd170ebb430511e8e1999ce/pyasn1-0.6.4-py3-none-any.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD-2-Clause",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/pyasn1-0-2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd.txt",
+        "Sha256": "2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd",
+        "Bytes": 1334,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "pyasn1-0.6.4.dist-info/licenses/LICENSE.rst"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "Markdown",
+    "Version": "3.10.2",
+    "WheelSha256": "e91464b71ae3ee7afd3017d9f358ef0baf158fd9a298db92f1d4761133824c36",
+    "WheelSource": "https://files.pythonhosted.org/packages/de/1f/77fa3081e4f66ca3576c896ae5d31c3002ac6607f9747d2e3aa49227e464/markdown-3.10.2-py3-none-any.whl",
+    "DeclaredLicenseExpression": "BSD-3-Clause",
+    "DeclaredLicenseField": "",
+    "DeclaredLicenseClassifiers": [],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/Markdown-0-7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca.txt",
+        "Sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca",
+        "Bytes": 1650,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "markdown-3.10.2.dist-info/licenses/LICENSE.md"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "wrapt",
+    "Version": "1.14.2",
+    "WheelSha256": "851ded3662733bab093297a0adb844c71e7754b8c144f76bb569ac6544a7c27a",
+    "WheelSource": "https://files.pythonhosted.org/packages/f1/95/5e261ed720bdddf9bbfea2b9bbd30bd03e298b02267333a231592a0cef7b/wrapt-1.14.2-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "BSD",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/wrapt-0-77d2a9159cffe12473f539a71a3e741f35117e61bfd005ebd60c3a1778e2c1f1.txt",
+        "Sha256": "77d2a9159cffe12473f539a71a3e741f35117e61bfd005ebd60c3a1778e2c1f1",
+        "Bytes": 1304,
+        "Origin": "Original wheel notice",
+        "OriginalMember": "wrapt-1.14.2.dist-info/licenses/LICENSE"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  },
+  {
+    "Name": "tensorflow",
+    "Version": "2.19.0",
+    "WheelSha256": "83e2d6c748105488205d30e43093f28fc90e8da0176db9ddee12e2784cf435e8",
+    "WheelSource": "https://files.pythonhosted.org/packages/2b/b6/86f99528b3edca3c31cad43e79b15debc9124c7cbc772a8f8e82667fd427/tensorflow-2.19.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "DeclaredLicenseExpression": null,
+    "DeclaredLicenseField": "Apache 2.0",
+    "DeclaredLicenseClassifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "NoticeFiles": [
+      {
+        "File": "Python-wheel-notices/tensorflow-2.19.0-UPSTREAM-LICENSE.txt",
+        "Sha256": "71c6915d04265772a0339bed47276942c678b45cc01534210ebe6984fd1aec65",
+        "Bytes": 13575,
+        "Origin": "Exact upstream release LICENSE",
+        "Url": "https://github.com/tensorflow/tensorflow/blob/v2.19.0/LICENSE",
+        "ReleaseRef": "v2.19.0",
+        "GitBlob": "12d255f8e0f049d3c3127e71788e219b86cdf55b",
+        "RootTreeSha": "e36baa302922ea3c7131b302c2996bd2051ee5c4"
+      }
+    ],
+    "NoticeEvidenceAvailable": true,
+    "AssembledDistributionApproved": false
+  }
+]

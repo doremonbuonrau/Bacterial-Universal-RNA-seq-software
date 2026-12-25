@@ -1,0 +1,9 @@
+sample_id,condition,replicate,include,long_platform,pod5_dir,long_reads,short_r1,short_r2
+Control_cDNA_1,Control,1,true,ont_cdna,Control_cDNA_1,,,
+Control_cDNA_2,Control,2,true,ont_cdna,Control_cDNA_2,,,
+Control_DirectRNA_3,Control,3,true,ont_direct_rna,Control_DirectRNA_3,,,
+Control_DirectRNA_4,Control,4,true,ont_direct_rna,Control_DirectRNA_4,,,
+Treatment_cDNA_1,Treatment,1,true,ont_cdna,Treatment_cDNA_1,,,
+Treatment_cDNA_2,Treatment,2,true,ont_cdna,Treatment_cDNA_2,,,
+Treatment_DirectRNA_3,Treatment,3,true,ont_direct_rna,Treatment_DirectRNA_3,,,
+Treatment_DirectRNA_4,Treatment,4,true,ont_direct_rna,Treatment_DirectRNA_4,,,

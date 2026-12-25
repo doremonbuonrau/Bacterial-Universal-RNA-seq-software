@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>POD5 GPU preparation</title><style>body{font:17px/1.65 system-ui;max-width:940px;margin:40px auto;padding:0 24px;color:#172b3b;background:#f6f9fc}h1,h2{color:#164a72}pre{background:#172b3b;color:#fff;padding:18px;overflow:auto;border-radius:8px}aside{padding:18px;background:#e3eef8;border-left:4px solid #2474a5}code{overflow-wrap:anywhere}</style>
+<h1>POD5 → GPU basecalling → RNA processing</h1>
+<p>This optional Windows preparation step produces a BAM that the existing RNA processing screen accepts.
+It does not run alignment, counts, DE, enrichment, or any virtual machine. It does not edit saved settings.</p>
+<aside><strong>Qualified route:</strong> Dorado 2.1.2, NVIDIA CUDA device 0, ONT R10.4.1/E8.2/400bps at 5kHz,
+with the exact HAC6.0.0 or SUP5.2.0 model below. Windows/WSL basecalls and quality scores match exactly
+on four genuine vendor regression reads. This establishes execution parity, not biological accuracy on every sample.
+The additional RNA004 direct-RNA route uses the exact HAC6.0.0/SUP6.0.0 models below; its separate Unit480 evidence uses 100 genuine ONT control reads.
+Other chemistries/models, modified-base calls, other GPUs and another computer remain outside this qualification.</aside>
+<p><strong>Choose the correct chemistry:</strong> cDNA and direct RNA are different routes. RNA004 at 4kHz requires an RNA004 model and <strong>Oxford Nanopore direct RNA</strong> in the RNA processing sample row. Never use a DNA model for RNA004.</p>
+<h2>1. Acquire the separate vendor component</h2>
+<p>Download the <a href="https://cdn.oxfordnanoportal.com/software/analysis/dorado-2.1.2-win64.zip">official Windows 2.1.2 ZIP</a>
+and extract it outside the application and results folders. Review the vendor's
+<a href="https://github.com/nanoporetech/dorado/blob/release-v2.1/LICENCE.txt">ONT Public License</a>
+and its research-use terms before use. Dorado and its models are separately acquired and are not included in this application distribution.</p>
+<p>The ZIP SHA256 must be <code>1d79df4405ab33e0fd6b728711eb2638fa6c6af637e99c31b86ac65e9d8eb887</code>.
+The script verifies every extracted vendor file and every model file against the qualified contract.</p>
+<h2>2. Download the matching model</h2><p>In PowerShell, replace the example paths with your actual paths.
+Use genuine POD5 files from one biological sample per input folder. Do not pool different samples.
+The chemistry must match the qualified route above; never edit POD5 metadata to make a model fit.</p>
+<pre>&amp; 'D:\Dorado\dorado-2.1.2-win64\bin\dorado.exe' download --model hac --data 'D:\Reads\Sample1' --models-directory 'D:\Dorado\Models'</pre>
+<p>The qualified model directories are <code>dna_r10.4.1_e8.2_400bps_hac@v6.0.0</code>
+and <code>dna_r10.4.1_e8.2_400bps_sup@v5.2.0</code> for the qualified cDNA route.
+For RNA004, use <code>rna004_hac@v6.0.0</code> or <code>rna004_sup@v6.0.0</code>.
+Use <code>sup</code> in the download command for SUP. Automatic selection must identify the correct model from unchanged POD5 metadata.
+If automatic selection downloads a different model, this script refuses it. Do not substitute or rename model files.</p>
+<h2>3. Prepare one sample</h2><p>Open PowerShell in this tool's folder and run:</p>
+<pre>powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\Prepare-POD5-GPU.ps1' -DoradoExe 'D:\Dorado\dorado-2.1.2-win64\bin\dorado.exe' -ModelDirectory 'D:\Dorado\Models\dna_r10.4.1_e8.2_400bps_hac@v6.0.0' -Pod5Directory 'D:\Reads\Sample1' -OutputDirectory 'D:\Results\Sample1 GPU'</pre>
+<p>The results parent must exist; the final output folder must be new. Add <code>-Recursive</code> only when
+the same sample's POD5 files occupy subfolders. Ctrl+C stops the owned Dorado process.
+No CPU fallback is selected: an unavailable CUDA device fails instead of silently changing the route.</p>
+<h2>4. Use the existing RNA screen</h2><ol><li>Select <strong>basecalls.bam</strong> as the sample's <strong>Long reads</strong> input.</li>
+<li>Clear the <strong>POD5 folder</strong> field for that row.</li><li>Select the exact <strong>long-read platform printed in NEXT STEP.txt</strong>
+and <strong>Already basecalled</strong>. Keep the reference, annotation and other analysis options you intend to use.</li>
+<li>For multiple samples, prepare a separate BAM for each sample and retain the sample/condition/replicate labels.
+The usual existing RNA workflow converts BAM to FASTQ and performs your selected downstream calculation.</li></ol>
+<h2>Metadata check before basecalling</h2><p>The preparation tool first asks the pinned vendor resolver to check
+the input chemistry against the exact chosen model version. Only the chosen model's verified configuration is made
+available to this check. Downloads and proxy use are blocked in the check's child process. Mixed chemistry,
+unreadable POD5 metadata, an unavailable model, or a vendor error/warning stops preparation before GPU inference.
+The model weights, basecalling arguments and saved settings stay unchanged. Keep the new
+<code>Model compatibility check/Model compatibility log.txt</code> with your results.</p><h2>Files and safe failure</h2><p>A successful output contains <code>basecalls.bam</code>, <code>Dorado log.txt</code>,
+<code>POD5 preparation.json</code> and <code>NEXT STEP.txt</code>. Keep the JSON and log with your results.
+Inputs, caller files and model files are rechecked before publication. Existing results are never overwritten.
+On failure, private files remain in a <code>.bra-pod5-...</code> folder identified by the error; they are not completion evidence.</p>
+<p>The synthetic POD5 files in Practice samples remain format-only teaching fixtures. Their invented signals
+must not be used to assess basecalling accuracy. This tool does not unblock the direct POD5 field in the bundled GUI.</p>
+<h2>Direct-RNA control qualification</h2>
+<p>Unit480 compares Windows and WSL Dorado 2.1.2 CUDA output on the first 100 unchanged reads from ONT’s unmodified RNA004 control, using both pinned v6.0.0 models. It checks sequences, qualities, read identities, the original BAM-to-FASTQ handoff and reference alignment separately. The control contains short synthetic oligos measured by a real sequencer; it does not establish accuracy on every biological sample.</p>
+<p><a href="https://epi2me.nanoporetech.com/rna-mod-validation-all5mer-2026.07/">ONT dataset, references and methods</a>. Engineering retains source hashes, original run metadata and the selected signals. No raw control data, Dorado executable or model weights are bundled here.</p>
+<p>The preparation receipt records <code>long_platform</code>. For RNA004 choose <strong>Oxford Nanopore direct RNA</strong>; for the qualified DNA/cDNA models choose <strong>Oxford Nanopore cDNA</strong>. Clear the POD5 field, choose the produced BAM as Long reads and select <strong>Already basecalled</strong>. Leave all other analysis settings as appropriate to your experiment. The bundled raw-POD5 GUI route remains disabled.</p>
+</html>

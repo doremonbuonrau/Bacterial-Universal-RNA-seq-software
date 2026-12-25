@@ -1,0 +1,747 @@
+<div id="de-evidence" hidden>
+  <label id="de-evidence-heatmap-label" hidden>Heatmap view
+    <select id="de-evidence-heatmap">
+      <option value="de-heat">Significant DE genes</option>
+      <option value="top-heat">Top variable genes</option>
+      <option value="region-heat">Regional expression</option>
+      <option value="correlation-heat">Sample correlation</option>
+    </select>
+  </label>
+  <label id="de-evidence-contrast-label">Contrast <select id="de-evidence-contrast"></select></label>
+  <label id="de-evidence-correlation-label" hidden>Correlation stage
+    <select id="de-evidence-correlation"></select>
+  </label>
+  <p class="hint" id="de-evidence-note" role="status"></p>
+</div>
+<script>
+async function setupDeEvidence(showFigure,selectTable,currentView,highlightRegion,transformFold,foldLabel,geneArrow,thresholdVolcano) {
+  const panel = document.getElementById('de-evidence');
+  const store = window.__OFFLINE_STUDIO_DATA__;
+  if (!panel || !store) return;
+  const extra=document.getElementById('braPairAnomData');if(extra)store.de_evidence.pair_anom_statistics=JSON.parse(extra.textContent);
+  for(const key of ['multigroup_statistics','pair_anom_statistics']){
+  const packed=store.de_evidence?.[key];
+  if(packed?.encoding==='gzip-base64'){
+    try{const bytes=Uint8Array.from(atob(packed.data),value=>value.charCodeAt(0));store.de_evidence[key]=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();}
+    catch(error){store.de_evidence[key]={};panel.dataset.statisticsWarning='Additional statistics could not be decoded: '+String(error);}
+  }
+  }
+  Object.assign(store.de_evidence.multigroup_statistics||={},store.de_evidence.pair_anom_statistics||{});
+  const get = name => document.getElementById('de-evidence-' + name);
+  const view = document.getElementById('analysisSelect'), contrast = get('contrast');
+  let gene = '', comparisonConditions=null, explicitGenes=[];
+  const groupColors=new Map();
+  const {summary = {}, qc = [], expression = {}, regional_statistics:regionalStats = {}, multigroup_statistics:multiStats = {}} = store.de_evidence || {};
+  const tables = Object.values(store.tables);
+  function table(...names) {
+    return tables.find(t => names.includes((t.sheet_name || t.filename).toLowerCase())) || {rows:[]};
+  }
+  const primary = table('differential expression', 'differential expression.tsv', 'differential_expression.tsv');
+  const all = table('all contrast rows', 'differential expression long.tsv', 'differential_expression_long.tsv');
+  const counts = table('normalized counts', 'normalized counts.tsv', 'normalized_counts.tsv');
+  const meta = table('sample metadata', 'analysis metadata.tsv', 'analysis_metadata.tsv');
+  const dispersion = table('edger tagwise dispersion', 'edger tagwise dispersion.tsv', 'edger_tagwise_dispersion.tsv');
+  const variable = table('top variable expression','top variable gene expression.tsv','top_variable_gene_expression.tsv');
+  const correlation = table('sample correlations','sample correlation matrix.tsv','sample_correlation_matrix.tsv');
+  const correlationStage = get('correlation');
+  for(const stage of new Set(correlation.rows.map(row=>row.stage))) correlationStage.add(new Option(stage,stage));
+  const thresholdTests = table('effect threshold tests', 'de effect threshold.tsv', 'de_effect_threshold.tsv');
+  const byGene = new Map(counts.rows.map(row => [String(row.gene_id), row]));
+  const samples = counts.columns ? counts.columns.map(c => c.name).filter(c => c !== 'gene_id') : [];
+  const groups = new Map(meta.rows.map(r => [r.sample_id, r['.condition'] || r.condition || '']));
+  const options = Array.isArray(summary.contrasts) && summary.contrasts.length ? summary.contrasts :
+    [{contrast: summary.contrast || 'Primary contrast'}];
+  for (const row of options) contrast.add(new Option(row.contrast, row.contrast));
+  const number = value => value === '' || value == null ? NaN : Number(value);
+  const finite = value => Number.isFinite(number(value));
+  const colours = ['#286d9e','#c45919','#658242','#815b9b','#976f35','#127f85'];
+  const conditionNames=[...new Set(samples.map(sample=>groups.get(sample)||'Samples'))];
+  function configureGroupColors(names){const list=get('group-colors');list.replaceChildren();const heading=document.createElement('h3');heading.textContent='Sample group colors';list.append(heading);for(const name of names){const index=conditionNames.indexOf(name),label=document.createElement('label'),span=document.createElement('span'),input=document.createElement('input');span.textContent=name;input.type='color';input.value=groupColors.get(name)||colours[Math.max(0,index)%colours.length];input.setAttribute('aria-label',name+' expression color');input.addEventListener('input',()=>{groupColors.set(name,input.value);render();});label.append(span,input);list.append(label);}}
+  const deColours = (index,group='') => {
+    if(group&&groupColors.has(group))return groupColors.get(group);
+    if(group)return colours[Math.max(0,conditionNames.indexOf(group))%colours.length];
+    const i=index % colours.length;
+    return i<2 ? get(i===0?'primary-color':'secondary-color').value : colours[i];
+  };
+  const unitsByGene = new Map((expression.values || []).map(([id,fpkm,tpm,raw])=>[String(id),{fpkm,tpm,raw}]));
+  const sampleIndex = new Map((expression.samples || []).map((sample,i)=>[sample,i]));
+  const expressionUnits = {
+    cpm:'Counts per million',
+    fpkm:'Fragments per kilobase per million',
+    tpm:'Transcripts per million',
+    raw:'Raw counts'
+  };
+  function replicateValue(id,sample,metric) {
+    const index=sampleIndex.get(sample), data=unitsByGene.get(id);
+    const value=number(data?.[metric==='cpm'?'raw':metric]?.[index]);
+    if(metric!=='cpm')return value;
+    const library=number(expression.library_sizes?.[index]);
+    return library>0 ? 1e6*value/library : NaN;
+  }
+  const palette = ()=>get('palette').value;
+  const abundanceScale = value=>({raw:x=>x,log2:Math.log2,log10:Math.log10,ln:Math.log}[get('abundance-scale').value])(value);
+  const scaleLabel = ()=>({raw:'',log2:'log₂',log10:'log₁₀',ln:'ln'}[get('abundance-scale').value]);
+  const downstreamLabel = 'Distance downstream from selected gene (kb)';
+  const axes = (x,y)=>({xaxis:{title:{text:x}},yaxis:{title:{text:y}}});
+  const escapeText = value => String(value ?? '').replace(/[&<>]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[char]));
+  const unit = /edgeR|limma/i.test(summary.engine || '') ? 'Normalized CPM' :
+    /deseq2/i.test(summary.engine || '') ? 'Size-factor normalized count' : 'Normalized expression';
+  const guides = {
+    'correlation-heat': ['Pairwise sample correlations retained from the analysis. Choose the stage when more than one is available.', 'Check whether replicates cluster together and look for unexpected sample similarities.'],
+    'region-expression': ['Raw data points show one point per biological replicate. Bars and boxes summarize expression by condition and offer an optional effect-size panel.', 'Compare expression and replicate variability by condition for the selected gene and nearby downstream genes.'],
+    'top-heat': ['The report’s retained top-variable genes across samples. Color is a gene-wise z-score.', 'Look for sample blocks, outliers and shared expression patterns.'],
+    qc: ['Alignment and assignment percentages for each sample. In combined bars, assignment is the bottom segment; assignment plus the aligned remainder reaches the alignment percentage. Each original metric keeps its own counting unit.', 'Check for unusually low rates or systematic differences between groups. Hover for the numerator, denominator and counting unit.'],
+    dispersion: ['Fitted per-gene edgeR tagwise dispersion versus mean expression. This is one model-wide diagnostic shared by all tested pairwise comparisons, including treatment versus treatment; changing a contrast does not require a new dispersion plot. Logarithmic dispersion starts above zero because log(0) is undefined. Use Linear to include zero.', 'See how variability changes with abundance and identify unusually variable genes.'],
+    gene: ['Normalized expression for each replicate of the selected gene.', 'Check whether the group difference is consistent across replicates or driven by one sample.'],
+    'de-heat': ['Row-standardized normalized expression for the leading significant DE genes in the selected contrast.', 'Compare expression patterns across replicates. Color indicates expression relative to the same gene across samples.'],
+    region: ['Signed fold changes downstream of the selected gene. Symbols encode relative strand. Point and arrow colors encode whether the fitted DE adjusted p-value passes the original cutoff.', 'Look for nearby genes with coordinated changes and compare their effects with the tested-gene median.'],
+    'region-heat': ['Row-standardized replicate expression for the requested number of genes, including the selected gene, in transcriptional order.', 'Check whether nearby genes share a pattern and whether it is consistent across replicates.'],
+    effect: ['Fold changes versus FDR from the optional test against a specified minimum absolute effect.', 'Identify genes with statistical support for exceeding the threshold used by the fitted test. Dashed lines mark the tested effect-size threshold; the horizontal guide marks its adjusted p-value cutoff.'],
+  };
+  function message(value) { get('note').textContent = value; }
+  function draw(traces, layout, showAnchor=true) {
+    if(gene&&showAnchor){
+      layout.annotations=[...(layout.annotations||[]),{name:'BRA_SELECTED_GENE',xref:'paper',yref:'paper',x:0,y:1,yshift:currentView()==='region'?92:66,
+        text:'Selected gene · <b>'+escapeText(gene)+'</b>',showarrow:false,xanchor:'left',yanchor:'bottom'}];
+      layout.margin={...layout.margin,t:Math.max(108,layout.margin?.t||0)};
+      layout.legend={orientation:'h',x:0,y:1.015,xanchor:'left',yanchor:'bottom',entrywidth:.25,entrywidthmode:'fraction',...layout.legend};
+    }
+    return showFigure({traces,layout,message:get('note').textContent});
+  }
+  function empty(reason) { showFigure({message:reason}); }
+  function promptFigure(key,text) {
+    const titles = {
+      gene:['Sample',get('gene-unit').value==='normalized'?unit:get('gene-unit').value.toUpperCase()],
+      region:[downstreamLabel,foldLabel(get('fold').value)],
+      'region-heat':['Sample','Gene'],
+      'region-expression':['Gene',expressionUnits[get('region-unit').value]],
+    }[key];
+    const layout = axes(...titles);
+    for (const axis of [layout.xaxis,layout.yaxis]) Object.assign(axis,{range:[0,1],showticklabels:false,showgrid:false,ticks:''});
+    layout.annotations=[{xref:'paper',yref:'paper',x:.5,y:.5,text:escapeText(text),showarrow:false}];
+    showFigure({traces:[],layout,placeholder:true});
+  }
+  function significant(row) {
+    return finite(row.padj) && finite(row.log2FoldChange) && finite(summary.padj_cutoff) &&
+      finite(summary.lfc_cutoff) && number(row.padj) <= summary.padj_cutoff &&
+      Math.abs(number(row.log2FoldChange)) >= summary.lfc_cutoff;
+  }
+  function selectedRows() {
+    return all.rows.length ? all.rows.filter(r => r.contrast === contrast.value) :
+      contrast.selectedIndex === 0 ? primary.rows : [];
+  }
+  function track(row) {
+    const contig = row.chromosome || row.contig || row.seqid || row.chrom || row.Chr;
+    const start = number(row.start ?? row.Start), end = number(row.end ?? row.End);
+    const strand = row.strand || row.Strand;
+    return contig && Number.isInteger(start) && Number.isInteger(end) && start > 0 && end >= start &&
+      (strand === '+' || strand === '-') ? {contig,start,end,strand} : null;
+  }
+  function heat(rows,source=byGene,transformed=false,anchor='',count=0) {
+    const valid = [];
+    for (const row of rows) {
+      const record = source.get(String(row.gene_id));
+      if (!record) continue;
+      const raw = samples.map(sample => number(record[sample]));
+      if (raw.length < 2 || raw.some(x => !Number.isFinite(x) || (!transformed && x < 0))) continue;
+      const values = transformed ? raw : raw.map(x => Math.log2(x + 1));
+      const mean = values.reduce((sum,x) => sum + x, 0) / values.length;
+      const sd = Math.sqrt(values.reduce((sum,x) => sum + (x - mean)**2, 0) / (transformed ? values.length : values.length - 1));
+      valid.push({gene: row.gene_id, z: values.map(x => sd ? (x-mean)/sd : 0), raw});
+    }
+    if (!valid.length && !anchor) return empty('No matching genes have a complete normalized replicate profile.');
+    if(anchor){
+      const index=valid.findIndex(row=>String(row.gene)===anchor);
+      if(index<0){highlightRegion([], '');return promptFigure('region-heat','The selected gene has no complete normalized replicate profile.');}
+      const start=Math.max(0,Math.min(index-Math.floor((count-1)/2),valid.length-count));
+      valid.splice(start+count);
+      valid.splice(0,start);
+      highlightRegion(valid.map(row=>row.gene),anchor,true);
+    }
+    const rowIds=valid.map(row=>escapeText(row.gene));
+    const ticks=anchor?{tickmode:'array',tickvals:rowIds,ticktext:valid.map((row,i)=>String(row.gene)===anchor?'<b>'+rowIds[i]+'</b>':rowIds[i])}:{};
+    return draw([{type:'heatmap',x:samples.map(escapeText),y:rowIds,
+      __deEvidenceIds:valid.map(r=>r.gene),z:valid.map(r => r.z),customdata:valid.map(r => r.raw),colorscale:palette(),hoverongaps:false,
+      zmid:0,colorbar:{title:{text:'Row z-score'}},hovertemplate:'%{y} · %{x}<br>z=%{z:.3f}<br>Expression: %{customdata:.3f}<extra></extra>'}],
+      {margin:{t:24},yaxis:{...ticks,autorange:'reversed',automargin:true,title:{text:''}},xaxis:{automargin:true,title:{text:''}}},false);
+  }
+  function expressionError(values,critical,kind){
+    const mean=values.reduce((a,b)=>a+b,0)/values.length,sd=values.length>1?Math.sqrt(values.reduce((sum,value)=>sum+(value-mean)**2,0)/(values.length-1)):null,sem=sd==null?null:sd/Math.sqrt(values.length);
+    if(kind==='none')return [null,null];
+    if(kind==='range')return [Math.max(...values)-mean,mean-Math.min(...values)];
+    const half=kind==='sem'?sem:kind==='ci'?sem*number(critical):sd;return [half,half];
+  }
+  function plotAnalysisOfMeans(region,conditions,metric,scale,method){
+    const scope=multiStats[JSON.stringify([...conditions].sort())],units=scope?.units?.[metric+':'+scale];
+    const profileFor=id=>{const retained=units?.grand_mean?.[id];if(retained)return retained;const pair=units?.grand_mean_pair?.[id];if(!pair)return null;
+      const sample=scope.conditions.map(condition=>{const values=samples.filter(name=>groups.get(name)===condition).map(name=>replicateValue(id,name,metric)).filter(Number.isFinite).map(value=>scale==='log2'?Math.log2(value+1):value),mean=values.reduce((a,b)=>a+b,0)/values.length,sd=Math.sqrt(values.reduce((sum,value)=>sum+(value-mean)**2,0)/(values.length-1));return [mean,sd,Math.min(...values),Math.max(...values)];});
+      const n=scope.conditions.map(condition=>scope.sample_sizes[condition]),pooled=Math.sqrt(sample.reduce((sum,row,i)=>sum+(n[i]-1)*row[1]**2,0)/(n[0]+n[1]-2));return [(sample[0][0]+sample[1][0])/2,pooled,sample,[pair.slice(0,4),pair.slice(0,4)],[pair.slice(4),pair.slice(4)]];};
+    const profiles=region.map(row=>({id:String(row.gene_id),profile:profileFor(String(row.gene_id))})).filter(row=>row.profile);
+    if(!profiles.length)return promptFigure('region-expression','Grand-mean comparisons require retained independent-condition expression with at least three replicates per group.');
+    const selected=get('region-grand-method').value,deltaView=get('region-type').value==='grand-ci',standardized=get('region-grand-effect').value==='standardized',showLimits=get('region-decision-limits').checked,showErrors=get('region-error').value!=='none';
+    const label=scale==='log2'?'log₂('+metric.toUpperCase()+' + 1)':expressionUnits[metric],cutoff=number(get('region-alpha').value),stars=get('region-stars').checked;
+    const traces=[],annotations=[],grandX=[],grandY=[],upperX=[],upperY=[],lowerX=[],lowerY=[],limitHover=[],meansByCondition=conditions.map(()=>[]);
+    const offset=index=>(index-(conditions.length-1)/2)*.72/conditions.length,valuesFor=(id,condition)=>samples.filter(sample=>(groups.get(sample)||'Samples')===condition).map(sample=>replicateValue(id,sample,metric)).filter(Number.isFinite).map(value=>scale==='log2'?Math.log2(value+1):value);
+    const numberText=value=>finite(value)?Number(value).toPrecision(4):'unavailable';
+    profiles.forEach(({id,profile},geneIndex)=>{
+      const grand=number(profile[0]),contrasts=profile[selected==='pooled'?3:4],upper=[],lower=[];
+      conditions.forEach((condition,index)=>{
+        const source=scope.conditions.indexOf(condition),sample=profile[2][source],test=contrasts[source],mean=number(sample[0]),delta=mean-grand,half=number(test[0]),p=number(test[1]),q=number(test[2]),values=valuesFor(id,condition),errors=expressionError(values,scope.mean_ci_critical[condition],get('region-error').value);
+        const omnibus=units[method]?.[id],text='<b>'+escapeText(id)+'</b> · '+escapeText(condition)+(conditions.length>2?'<br>'+(method==='anova'?'Equal-variance one-way ANOVA':'Welch one-way ANOVA')+' F: '+numberText(omnibus?.[0]):'<br>Two-condition grand-mean contrast')+(conditions.length>2?'<br>Omnibus BH FDR: '+numberText(omnibus?.[2]):'')+'<br>Grand mean (equal condition weights): '+numberText(grand)+'<br>Mean deviation: '+numberText(delta)+'<br>Raw grand-mean contrast p: '+numberText(p)+'<br>Within-gene Bonferroni p: '+numberText(finite(p)?Math.min(1,p*conditions.length):null)+'<br>Gene-group BH FDR: '+numberText(q)+'<br>UDL: '+numberText(grand+half)+'<br>LDL: '+numberText(grand-half)+'<br>95% simultaneous contrast interval: ['+numberText(delta-half)+', '+numberText(delta+half)+']';
+        meansByCondition[index].push({id,x:geneIndex+offset(index),mean,delta,half,q,errors,values,text,sd:number(profile[1])});upper.push(grand+half);lower.push(grand-half);
+        if(stars&&finite(q)&&q<=cutoff)annotations.push({x:geneIndex+offset(index),y:deltaView?delta+half:Math.max(mean+(errors[0]||0),showLimits?grand+half:mean),text:'<b>*</b>',showarrow:false,yshift:12,font:{size:20},hovertext:escapeText(id)+' · Gene-group BH FDR: '+numberText(q)});
+      });
+      grandX.push(geneIndex-.4,geneIndex+.4,null);grandY.push(deltaView?0:grand,deltaView?0:grand,null);
+      const xs=[geneIndex-.4,...conditions.map((_condition,index)=>geneIndex+offset(index)),geneIndex+.4,null],us=[upper[0],...upper,upper.at(-1),null],ls=[lower[0],...lower,lower.at(-1),null];
+      upperX.push(...xs);upperY.push(...us);lowerX.push(...xs);lowerY.push(...ls);limitHover.push(...xs.map(()=>escapeText(id)));
+    });
+    conditions.forEach((condition,index)=>{
+      const rows=meansByCondition[index],color=deColours(index,condition);
+      traces.push({type:'scatter',mode:'markers',name:escapeText(condition),x:rows.map(row=>row.x),y:rows.map(row=>deltaView?row.delta:row.mean),marker:{size:9,color},error_y:{visible:deltaView||showErrors,type:'data',symmetric:false,array:rows.map(row=>deltaView?row.half:row.errors[0]),arrayminus:rows.map(row=>deltaView?row.half:row.errors[1]),color},customdata:rows.map(row=>[row.text]),__deEvidenceIds:rows.map(row=>row.id),hovertemplate:'%{customdata[0]}<extra></extra>'});
+      if(!deltaView&&get('region-replicates').checked)traces.push({type:'scatter',mode:'markers',name:escapeText(condition)+' replicates',showlegend:false,x:rows.flatMap(row=>row.values.map((_value,i)=>row.x+(row.values.length>1?(i/(row.values.length-1)-.5)*.08:0))),y:rows.flatMap(row=>row.values),marker:{size:5,color,opacity:.5},hovertemplate:'Biological replicate: %{y:.4g}<extra></extra>'});
+      if(!deltaView)traces.push({type:'scatter',mode:'markers',name:escapeText(condition)+' deviation',showlegend:false,x:rows.map(row=>row.x),y:rows.map(row=>standardized?(row.sd>0?row.delta/row.sd:null):row.delta),yaxis:'y2',marker:{size:7,color},error_y:standardized?{visible:false}:{visible:showErrors,type:'data',array:rows.map(row=>row.half),color},customdata:rows.map(row=>[row.text]),__deEvidenceIds:rows.map(row=>row.id),hovertemplate:'%{customdata[0]}<extra></extra>'});
+    });
+    traces.push({type:'scatter',mode:'lines',name:deltaView?'Zero deviation':'Grand mean',showlegend:false,x:grandX,y:grandY,line:{color:'#536c60',dash:'dash'},hoverinfo:'skip'});
+    if(!deltaView&&showLimits)for(const [name,x,y,color] of [['UDL',upperX,upperY,'#b84f49'],['LDL',lowerX,lowerY,'#347aa7']])traces.push({type:'scatter',mode:'lines',name:name+' (95%)',x,y,line:{color,dash:'dot',shape:'hv',width:1.8},text:limitHover,hovertemplate:'%{text}<br>'+name+': %{y:.4g}<extra></extra>'});
+    const layout=axes(profiles.length===1?'Condition':'Gene',deltaView?'Mean deviation ('+label+')':label);
+    if(profiles.length===1){layout.xaxis={...layout.xaxis,tickmode:'array',tickvals:conditions.map((_c,i)=>offset(i)),ticktext:conditions.map(escapeText),range:[-.55,.55],anchor:deltaView?'y':'y2'};}
+    else layout.xaxis={...layout.xaxis,tickmode:'array',tickvals:profiles.map((_p,i)=>i),ticktext:profiles.map(row=>row.id===gene?'<b>'+escapeText(row.id)+'</b>':escapeText(row.id)),tickangle:-45,range:[-.55,profiles.length-.45],anchor:deltaView?'y':'y2'};
+    const heading=(profiles.length===1?escapeText(profiles[0].id):profiles.length+' genes')+' · '+(deltaView?'Simultaneous grand-mean contrast intervals':'Analysis of means');
+    layout.annotations=annotations.concat([{name:'BRA_MEAN_HEADER',xref:'paper',yref:'paper',x:0,y:1,yshift:78,xanchor:'left',yanchor:'bottom',showarrow:false,font:{size:17},text:'<b>'+heading+'</b>'}]);
+    if(!deltaView&&showLimits)for(const [name,values,color] of [['UDL',upperY,'#b84f49'],['LDL',lowerY,'#347aa7']])layout.annotations.push({name:'BRA_MEAN_'+name,x:profiles.length-1+.4,y:values.at(-2),text:'<b>'+name+'</b>',showarrow:false,xanchor:'left',xshift:5,font:{size:11,color}});
+    layout.margin={l:75,t:110+(document.getElementById('plotTitle')?.value?35:0),b:profiles.length>1?135:70,r:62};layout.legend={orientation:'h',x:0,y:1.01,xanchor:'left',yanchor:'bottom',entrywidth:.25,entrywidthmode:'fraction',font:{size:11},tracegroupgap:8};
+    if(!deltaView){layout.yaxis.domain=[.36,1];layout.yaxis2={domain:[0,.24],title:{text:standardized?'Standardized deviation':'Mean deviation'},zeroline:true,automargin:true};layout.annotations.push({name:'BRA_MEAN_EFFECT_TITLE',xref:'paper',yref:'paper',x:0,y:.28,xanchor:'left',yanchor:'bottom',showarrow:false,font:{size:11},text:standardized?'Deviation / pooled within-group SD (descriptive)':'Deviation from each gene’s grand mean ('+label+')'});}
+    layout.meta={anom_genes:profiles.map(row=>row.id),anom_method:selected,anom_conditions:conditions,decision_limits:'95% Bonferroni simultaneous within each gene'};
+    highlightRegion(profiles.map(row=>row.id),gene,true);message(profiles.length+' gene'+(profiles.length===1?'':'s')+'. '+(selected==='pooled'?'Pooled ANOM assumes equal variances.':'Welch grand-mean comparisons use approximate degrees of freedom.'));
+    return draw(traces,layout,false);
+  }
+
+  let expressionTestMode='pair';
+  function plotRegionalExpression(region) {
+    if(explicitGenes.length){const wanted=new Set(explicitGenes);region=selectedRows().filter(row=>wanted.has(String(row.gene_id)));}
+    const metric=get('region-unit').value, scale=get('region-scale').value;
+    const label=scale==='log2'?'log₂('+metric.toUpperCase()+' + 1)':expressionUnits[metric];
+    const result=regionalStats[contrast.value]||{};
+    const choice=options[contrast.selectedIndex]||{};
+    const test=choice.test_level||result.test, ref=choice.reference_level||result.reference;
+    const conditions=comparisonConditions|| (test&&ref&&test!==ref?[ref,test]:conditionNames),pair=conditions.length===2&&test&&ref&&conditions.includes(test)&&conditions.includes(ref);
+    const mode=pair?'pair':'multi';
+    if(expressionTestMode!==mode){get('region-test').value=pair?'de':'welch_anova';get('region-effect').value=pair?'wald':'omnibus';expressionTestMode=mode;}
+    const multiMethods=['welch_anova','anova','kruskal','permutation_anova'];for(const option of get('region-test').options)option.hidden=pair?multiMethods.includes(option.value):!multiMethods.includes(option.value);
+    for(const option of get('region-effect').options)option.hidden=option.value!=='none'&&(pair?option.value==='omnibus':option.value!=='omnibus');
+    const omnibus=multiStats[JSON.stringify([...conditions].sort())]?.units?.[metric+':'+scale]||{};
+    const method=get('region-test').value, methodIndex={welch:4,mann:6,permutation:8}[method];
+    const cutoff=number(get('region-alpha').value);
+    const markStars=get('region-stars').checked&&cutoff>0&&cutoff<=1;
+    const stats=result.units?.[metric+':'+scale]||{};
+    for(const option of get('region-type').options)if(['anom','grand-ci'].includes(option.value))option.hidden=metric==='raw';
+    if(metric==='raw'&&['anom','grand-ci'].includes(get('region-type').value))get('region-type').value='bar';
+    const kind=get('region-type').value, rawPoints=kind==='points',grandView=['anom','grand-ci'].includes(kind);
+    get('region-grand-controls').hidden=!grandView;get('region-error-control').hidden=kind==='grand-ci'||kind==='box'||rawPoints;
+    get('region-comparisons').hidden=rawPoints;get('region-pair-effect-control').hidden=grandView;get('region-test').disabled=!pair&&metric==='raw';get('region-grand-effect').closest('label').hidden=kind==='grand-ci';
+    get('region-test').closest('label').hidden=grandView;
+    if(grandView)return plotAnalysisOfMeans(region,conditions,metric,scale,get('region-grand-method').value==='pooled'?'anova':'welch_anova');
+
+    const effectKind=rawPoints?'none':get('region-effect').value;
+
+    const engine=String(summary.engine||'DE package'), edge=/^edger/i.test(engine);
+    const adjustment=summary.de_p_adjustment;
+    const nativeLabel=!adjustment||/^(bh|by|fdr)$/i.test(adjustment)?
+      'DE package FDR-adjusted p-value':'DE package adjusted p-value ('+String(adjustment)+')';
+    get('region-test').querySelector('option[value=de]').textContent=nativeLabel;
+    const comparison=pair?escapeText(test)+' vs '+escapeText(ref):conditions.map(escapeText).join(' · ');
+    const hasUnshrunk=edge&&region.some(row=>finite(row.wald_log2fc));
+    const effectTitle={omnibus:{welch_anova:'Welch Cohen’s f²',anova:'One-way ANOVA ω²',kruskal:'Rank epsilon squared (H / (N − 1))',permutation_anova:'Eta squared (permutation ANOVA)'}[method],wald:hasUnshrunk?'DE log₂FC (edgeR, unshrunk)':'DE log₂FC',
+      d:'Cohen’s d',g:'Hedges’ g',mean:'Mean difference ('+label+')'}[effectKind];
+    if(!pair&&effectKind==='omnibus')get('region-effect').selectedOptions[0].textContent=effectTitle;
+    const intervalLabel={wald:edge?'Approximate edgeR 95% Wald CI (unshrunk)':'Ordinary 95% Wald CI',
+      d:'95% CI (pooled SD)',g:'95% CI (pooled SD, bias corrected)',mean:'Welch 95% CI',omnibus:method==='kruskal'?'Exploratory 95% stratified percentile bootstrap CI':method==='welch_anova'?'Approximate 95% noncentral-F CI (Welch df; correction removed for f²)':'95% noncentral-F CI (normal, equal-variance model)'}[effectKind];
+    const statsIndex={d:9,g:12,mean:0}[effectKind];
+    const numericText=value=>finite(value)?number(value).toPrecision(4):'unavailable';
+    const rows=region.map(row=>{
+      const id=String(row.gene_id), stat=stats[id],omni=omnibus[method]?.[id];
+      let [estimate,low,high]=(effectKind==='wald'?
+        [row.wald_log2fc,row.wald_95_low,row.wald_95_high]:[stat?.[statsIndex],stat?.[statsIndex+1],stat?.[statsIndex+2]]).map(number);
+      if(effectKind==='omnibus'){estimate=number(omni?.[{welch_anova:5,anova:7,kruskal:5,permutation_anova:6}[method]]);low=number(omni?.[8]);high=number(omni?.[9]);}
+      if(effectKind==='wald'&&!hasUnshrunk&&!Number.isFinite(estimate))estimate=number(row.log2FoldChange);
+      if(![estimate,low,high].every(Number.isFinite)||low>high)low=high=null;
+      const q=!pair?number(omni?.[2]):method==='de'?number(row.padj):number(stat?.[methodIndex]);
+      const extra=method==='de'?'':'<br>Plot-test p: '+numericText(stat?.[methodIndex-1])+
+        '<br>Plot-test BH-adjusted p: '+numericText(q);
+      const interval=intervalLabel?(low==null?'unavailable':'['+numericText(low)+', '+numericText(high)+']'):'';
+      const info=comparison+'<br>'+escapeText(engine)+' log₂FC: '+numericText(row.log2FoldChange)+
+        '<br>'+escapeText(nativeLabel)+': '+numericText(row.padj)+
+        (effectTitle?'<br>'+escapeText(effectTitle)+': '+numericText(estimate)+'<br>'+intervalLabel+': '+interval:'')+extra;
+      return {id,estimate,low,high,q,info:pair?info:comparison+'<br>'+escapeText(get('region-test').selectedOptions[0].textContent)+' (exploratory)'+ '<br>'+(method==='kruskal'?'H':'F')+': '+numericText(omni?.[0])+'<br>df: '+numericText(omni?.[3])+', '+numericText(omni?.[4])+'<br>p: '+numericText(omni?.[1])+'<br>BH-adjusted p: '+numericText(q)+'<br>'+escapeText(effectTitle||'Effect size')+': '+numericText(estimate)+'<br>'+intervalLabel+': '+(low==null?'unavailable':'['+numericText(low)+', '+numericText(high)+']')+'<br>BH family: all retained tested genes with complete expression; separate from DE model tests.',top:[]};
+    });
+    const offset=index=>(index-(conditions.length-1)/2)*.72/conditions.length;
+    const traces=[];
+    conditions.forEach((condition,index)=>{
+      const color=deColours(index,condition), name=escapeText(condition);
+      const members=samples.filter(sample=>(groups.get(sample)||'Samples')===condition);
+      const x=[], y=[], customdata=[], links=[], errors=[];
+      rows.forEach((row,position)=>{
+        const values=members.map(sample=>({sample,value:replicateValue(row.id,sample,metric)}))
+          .filter(item=>Number.isFinite(item.value)).map(item=>({...item,value:scale==='log2'?Math.log2(item.value+1):item.value}));
+        if(!values.length)return;
+        const center=position+offset(index);
+        if(kind==='bar'||kind==='mean'){
+          const mean=values.reduce((sum,item)=>sum+item.value,0)/values.length;
+          const sd=values.length>1?Math.sqrt(values.reduce((sum,item)=>sum+(item.value-mean)**2,0)/(values.length-1)):null;
+          const scope=Object.values(multiStats).find(scope=>scope.mean_ci_critical?.[condition]),error=expressionError(values.map(item=>item.value),scope?.mean_ci_critical?.[condition],get('region-error').value);
+          row.top[index]=mean+(error[0]||0);
+          x.push(center);y.push(mean);links.push(row.id);errors.push(error);
+          customdata.push([escapeText(row.id),numericText(sd),values.length,row.info]);
+        }else{
+          if(!rawPoints)row.top[index]=values.reduce((top,item)=>Math.max(top,item.value),-Infinity);
+          values.forEach(({sample,value},i)=>{
+            const spread=rawPoints&&values.length>1?(i/(values.length-1)-.5)*.56/conditions.length:0;
+            x.push(center+spread);y.push(value);links.push(row.id);
+            customdata.push([escapeText(row.id),rawPoints?escapeText(sample):row.info]);
+          });
+        }
+      });
+      if(!x.length)return;
+      const trace={name,type:rawPoints||kind==='mean'?'scatter':kind,x,y,marker:{color},customdata,__deEvidenceIds:links};
+      if(!rawPoints)Object.assign(trace,{width:.64/conditions.length,line:{color}});
+      if(kind==='bar'||kind==='mean'){
+        if(kind==='mean'){trace.mode='markers';trace.marker.size=8;}
+        trace.error_y={type:'data',symmetric:false,array:errors.map(error=>error[0]),arrayminus:errors.map(error=>error[1]),color:'#38453d'};
+        trace.hovertemplate='%{customdata[0]}<br>Mean: %{y:.4g}<br>Sample SD: %{customdata[1]}<br>Replicates: %{customdata[2]}<br>%{customdata[3]}<extra>%{fullData.name}</extra>';
+      }else if(rawPoints){
+        trace.mode='markers';
+        trace.marker.size=7;
+        trace.hovertemplate='%{customdata[0]}<br>%{customdata[1]}: %{y:.4g}<extra>%{fullData.name}</extra>';
+      }else{
+        trace.boxpoints='outliers';
+        trace.quartilemethod='linear';
+        trace.hovertemplate='%{customdata[0]}<br>%{customdata[1]}<extra>%{fullData.name}</extra>';
+      }
+      traces.push(trace);
+    });
+    if(!traces.length){
+      highlightRegion([], '');
+      return promptFigure('region-expression','No replicate values are available for '+label+'.');
+    }
+    const ids=rows.map(row=>row.id);
+    highlightRegion(ids,gene,true);
+    const layout=axes('Gene',label);
+    Object.assign(layout.xaxis,{range:[-.6,ids.length-.4],tickmode:'array',tickvals:ids.map((_,i)=>i),
+      ticktext:ids.map(id=>id===gene?'<b>'+escapeText(id)+'</b>':escapeText(id)),tickangle:-45});
+    layout.legend={orientation:'h',x:1,y:1.04,xanchor:'right',yanchor:'bottom'};
+    layout.margin={t:86};
+    const significant=rows.flatMap((row,i)=>!rawPoints&&markStars&&Number.isFinite(row.top[0])&&Number.isFinite(row.top[1])&&
+      Number.isFinite(row.q)&&row.q>=0&&row.q<=cutoff?[i]:[]);
+    if(significant.length){
+      const maximum=Math.max(0,...rows.flatMap(row=>row.top.filter(Number.isFinite)));
+      const gap=maximum>0?maximum*.045:1;
+      layout.yaxis.range=[Math.min(0,...traces.flatMap(trace=>trace.error_y?
+        trace.y.map((mean,i)=>mean-(trace.error_y.arrayminus?.[i]||trace.error_y.array[i]||0)):trace.y)),maximum+gap*4];
+      layout.shapes=[];
+      layout.annotations=[];
+      for(const x of significant){
+        const left=x+offset(0)-.27/conditions.length, right=x+offset(pair?1:conditions.length-1)+.27/conditions.length;
+        const y=Math.max(...rows[x].top)+gap;
+        layout.shapes.push({type:'path',xref:'x',yref:'y',path:
+          'M '+left+','+(y-gap*.33)+' L '+left+','+y+' L '+right+','+y+' L '+right+','+(y-gap*.33),line:{color:'#526057',width:1.5}});
+        layout.annotations.push({xref:'x',yref:'y',x,y:y+gap*.18,text:'<b>*</b>',yanchor:'bottom',
+          showarrow:false,font:{size:28},hovertext:escapeText(get('region-test').selectedOptions[0].textContent)+': '+numericText(rows[x].q)});
+      }
+    }
+    if(effectKind!=='none'&&rows.some(row=>Number.isFinite(row.estimate))){
+      layout.yaxis.domain=[.34,1];
+      layout.yaxis2={domain:[0,.25],title:{text:effectTitle},automargin:true,zeroline:true};
+      layout.xaxis.anchor='y2';
+      traces.push({type:'scatter',mode:'markers',showlegend:false,x:ids.map((_,i)=>i),
+        y:rows.map(row=>Number.isFinite(row.estimate)?row.estimate:null),yaxis:'y2',__deEvidenceIds:ids,
+        error_y:{type:'data',symmetric:false,visible:effectKind!=='omnibus'&&rows.some(row=>row.low!=null),
+          array:rows.map(row=>row.high==null?null:Math.max(0,row.high-row.estimate)),
+          arrayminus:rows.map(row=>row.low==null?null:Math.max(0,row.estimate-row.low))},
+        marker:{color:'#607167',size:8},customdata:rows.map(row=>[escapeText(row.id),row.info]),
+        hovertemplate:'%{customdata[0]}<br>%{customdata[1]}<extra></extra>'});
+    }
+    if(effectKind==='omnibus')traces.push({type:'scatter',mode:'lines',showlegend:false,yaxis:'y2',x:rows.flatMap((row,i)=>row.low==null?[]:[i,i,null]),y:rows.flatMap(row=>row.low==null?[]:[row.low,row.high,null]),line:{color:'#607167',width:1.5},hoverinfo:'skip'});
+    message(!pair&&metric==='raw'?'Raw counts are displayed descriptively. Choose CPM, FPKM or TPM for these exploratory tests; count-model omnibus inference requires retained native tests.':!pair&&!Object.keys(omnibus).length?'Multi-group tests require an independent condition-only design and at least three replicates per included condition.':effectKind!=='none'&&!layout.yaxis2?'This effect size is unavailable for the selected contrast and expression scale.':!pair&&method==='permutation_anova'?'Independent-label ANOVA permutation: exact up to 1,999 partitions; otherwise 1,999 resamples, seed 42, with the +1 p-value correction. Exchangeability is required.':!pair&&method==='kruskal'?'Kruskal–Wallis compares rank distributions. Groups below five replicates use independent-label permutation calibration (exact up to 1,999 partitions; otherwise 1,999 resamples, seed 42).':panel.dataset.statisticsWarning||'');
+    return draw(traces,{...layout,barmode:'overlay',boxmode:'overlay'},!rawPoints);
+  }
+
+  function render() {
+    const key = currentView();
+    if (!key) return;
+    const sidebar=document.getElementById('contrastSelect'),value=sidebar?.value||'',caption=text=>String(text||'').replace(/\bversus\b/gi,'vs').trim();
+    const chosen=options.find(row=>caption(row.contrast)===caption(sidebar?.selectedOptions[0]?.textContent));
+    if(['qc','dispersion','top-heat','correlation-heat'].includes(key))comparisonConditions=null;
+    else if(chosen){contrast.value=chosen.contrast;const stats=regionalStats[chosen.contrast]||{};comparisonConditions=[chosen.test_level||stats.test,chosen.reference_level||stats.reference].filter(Boolean);if(comparisonConditions.length!==2)comparisonConditions=null;}
+    else if(value==='__treatments__'){const reference=summary.reference_level||options[0]?.reference_level;comparisonConditions=conditionNames.filter(condition=>condition!==reference);}
+    else if(['__all__','__control__'].includes(value))comparisonConditions=conditionNames;
+    const [shows,learn] = guides[key];
+    const guide = document.getElementById('plotGuide');
+    guide.innerHTML = '<p><strong>What it shows</strong><span></span></p><p><strong>What to learn</strong><span></span></p>';
+    const labels = guide.querySelectorAll('span');
+    labels[0].textContent = shows;
+    labels[1].textContent = learn;
+    const regional = key.startsWith('region');
+    const prompt = regional ? 'Click a gene in the linked spreadsheet to set the anchor.' :
+      'Click a gene in the linked spreadsheet to display its biological replicates.';
+    get('fold-controls').hidden=key!=='region';
+    get('heat-count-controls').hidden=key!=='region-heat';
+    const heatmap=key.endsWith('-heat');
+    get('palette-controls').hidden=!heatmap;
+    get('colors').hidden=key==='effect';
+    const grouped=['gene','region-expression','qc'].includes(key);get('color-controls').hidden=heatmap||grouped;get('group-colors').hidden=!grouped;if(grouped)configureGroupColors(comparisonConditions||conditionNames);
+    get('qc-controls').hidden=key!=='qc';get('qc-point-controls').hidden=get('qc-display').value!=='points';get('qc-remainder-color').closest('label').hidden=get('qc-display').value!=='stack';
+    get('region-controls').hidden=key!=='region-expression';
+    const regionScale=get('region-scale');
+    if(get('region-unit').value==='raw'&&regionScale.value==='log2')regionScale.value='raw';
+    regionScale.disabled=get('region-unit').value==='raw';
+    get('primary-label').textContent=key==='region'?'DE adjusted p passes cutoff':'Primary data color';
+    get('secondary-label').textContent=key==='region'?'DE adjusted p does not pass / unavailable':'Secondary data color';
+    get('correlation-label').hidden=key!=='correlation-heat'||correlationStage.options.length<2;
+    get('contrast-label').hidden = true;
+    get('heatmap-label').hidden = !view.value.endsWith(':heatmap');
+    for (const [control,show] of Object.entries({
+      'abundance-controls':key==='dispersion','gene-unit-controls':key==='gene'
+    })) get(control).hidden=!show;
+    if(!regional || !gene) highlightRegion([], '');
+    const metric = get('abundance-unit').value;
+    const lengthUnit = metric!=='cpm';
+    const expressionLabel = expressionUnits[metric].toLowerCase();
+    const abundanceLabel = [scaleLabel(),expressionLabel].filter(Boolean).join(' ');
+    if(key==='dispersion')labels[0].textContent += lengthUnit ?
+      ' The mean uses all biological samples. A logarithm omits genes with zero mean expression.' :
+      ' Counts per million uses the edgeR model estimate. Changing between logarithm bases rescales the axis and preserves the shape.';
+    get('secondary-color').closest('label').hidden=key==='dispersion';
+    if ((key==='gene'||regional)&&!gene) return promptFigure(key,prompt);
+    if(key==='correlation-heat'){
+      const rows=correlation.rows.filter(row=>row.stage===correlationStage.value);
+      if(!rows.length)return empty('No sample correlation matrix was retained for this run.');
+      const ids=[...new Set(rows.flatMap(row=>[String(row.sample_a),String(row.sample_b)]))];
+      const pair=new Map(rows.map(row=>[JSON.stringify([String(row.sample_a),String(row.sample_b)]),number(row.correlation)]));
+      const labels=ids.map(escapeText);
+      return draw([{type:'heatmap',x:labels,y:labels,z:ids.map(a=>ids.map(b=>pair.get(JSON.stringify([a,b]))??null)),
+        zmin:-1,zmax:1,colorscale:palette(),hoverongaps:false,colorbar:{title:{text:(rows[0].method||'Correlation')+' r'}},
+        hovertemplate:'%{y} × %{x}<br>Correlation: %{z:.4f}<extra></extra>'}],
+        {xaxis:{title:{text:'Sample'}},yaxis:{title:{text:'Sample'},autorange:'reversed'}});
+    }
+    if(key==='top-heat'){
+      if(!variable.rows.length) return empty('The top-variable expression table was not retained for this run.');
+      return heat(variable.rows,new Map(variable.rows.map(row=>[String(row.gene_id),row])),true);
+    }
+    if (key === 'qc') {
+      const matchedQc = qc.filter(row => samples.includes(String(row.sample_id)));
+      if (!matchedQc.length) return empty('No matching RNA-processing QC was found. Use the original RNA-processing raw counts and sample metadata, or a byte-identical copy of the counts with the original metadata.');
+      if(get('qc-display').value==='stack'){
+        const valid=row=>row&&finite(row.numerator)&&finite(row.denominator)&&number(row.denominator)>0&&number(row.numerator)>=0&&number(row.numerator)<=number(row.denominator);
+        const pairs=samples.map(sample=>{
+          const alignment=matchedQc.find(r=>String(r.sample_id)===sample&&r.metric==='Alignment'),assignment=matchedQc.find(r=>String(r.sample_id)===sample&&r.metric==='Feature assignment');
+          if(!valid(alignment)||!valid(assignment))return {sample};
+          const aligned=100*alignment.numerator/alignment.denominator,assigned=100*assignment.numerator/assignment.denominator;
+          return assigned<=aligned+1e-8?{sample,alignment,assignment,aligned,assigned}: {sample};
+        }),usable=pairs.filter(row=>row.alignment),missing=pairs.filter(row=>!row.alignment).map(row=>row.sample);
+        if(!usable.length)return empty('Combined bars need valid alignment and assignment percentages, with assignment no higher than alignment. Choose Points to inspect the original metrics.');
+        const names=[...new Set(usable.map(row=>groups.get(row.sample)||'Samples'))],traces=[],restColor=get('qc-remainder-color').value;
+        for(const [gi,group] of names.entries()){
+          const rows=usable.filter(row=>(groups.get(row.sample)||'Samples')===group),color=deColours(gi,group),light='#'+[1,3,5].map(i=>Math.round(parseInt(color.slice(i,i+2),16)*.35+255*.65).toString(16).padStart(2,'0')).join('');
+          const base={type:'bar',x:rows.map(row=>escapeText(row.sample)),legendgroup:group,customdata:rows.map(row=>[row.aligned,row.assigned,row.alignment.numerator,row.alignment.denominator,escapeText(row.alignment.unit),row.assignment.numerator,row.assignment.denominator,escapeText(row.assignment.unit)]),meta:{bra_qc_group:group}};
+          const hover='%{x}<br>Alignment: %{customdata[0]:.2f}%<br>Assignment: %{customdata[1]:.2f}%<br>Alignment: %{customdata[2]} / %{customdata[3]} %{customdata[4]}<br>Assignment: %{customdata[5]} / %{customdata[6]} %{customdata[7]}';
+          traces.push({...base,name:escapeText(group),showlegend:false,marker:{color},y:rows.map(row=>row.assigned),meta:{...base.meta,bra_qc_segment:'assigned'},hovertemplate:hover+'<br>Assigned segment: %{y:.2f}%<extra>%{fullData.name}</extra>'});
+          traces.push({...base,name:escapeText(group)+' · Aligned Remainder',showlegend:false,marker:{color:light},y:rows.map(row=>Math.max(0,row.aligned-row.assigned)),meta:{...base.meta,bra_qc_segment:'aligned-remainder'},hovertemplate:hover+'<br>Aligned remainder: %{y:.2f} percentage points<extra></extra>'});
+          traces.push({...base,name:'Unaligned',showlegend:false,marker:{color:restColor},y:rows.map(row=>100-row.aligned),meta:{...base.meta,bra_qc_segment:'unaligned'},hovertemplate:hover+'<br>Unaligned: %{y:.2f}%<extra></extra>'});
+        }
+        for(const [name,color] of [['Assigned','#4b5e55'],['Aligned Remainder','#bdc7c1'],['Unaligned',restColor]])traces.push({type:'bar',x:[null],y:[null],name,marker:{color},showlegend:true,hoverinfo:'skip',meta:{bra_qc_legend:true}});
+        message(missing.length?'Combined bars unavailable for '+missing.join(', ')+': missing or incompatible percentages. Choose Points to inspect the original metrics.':'');
+        return draw(traces,{barmode:'stack',bargap:.24,margin:{t:48,b:85},xaxis:{categoryorder:'array',categoryarray:usable.map(row=>escapeText(row.sample)),automargin:true,title:{text:'Sample'}},yaxis:{title:{text:'Percent Of Input'},range:[0,100]},legend:{orientation:'h',x:0,yref:'container',y:.995,xanchor:'left',yanchor:'top',traceorder:'normal',itemclick:false,itemdoubleclick:false}},false);
+      }
+      const traces = [];
+      const groupNames = Array.from(new Set(matchedQc.map(r => groups.get(r.sample_id) || 'Samples')));
+      groupNames.forEach((group,index) => {
+        for (const metric of ['Alignment','Feature assignment']) {
+          const rows = matchedQc.filter(r => r.metric === metric && (groups.get(r.sample_id) || 'Samples') === group);
+          if (!rows.length) continue;
+          traces.push({type:'scatter',mode:'markers',name:escapeText(group),legend:metric==='Alignment'?'legend':'legend2',legendgroup:group+' · '+metric,
+            x:rows.map(r => escapeText(r.sample_id)),y:rows.map(r => 100*r.numerator/r.denominator),
+            customdata:rows.map(r => [r.numerator,r.denominator,escapeText(r.unit)]),
+            marker:{size:10,color:deColours(index,group),symbol:get(metric==='Alignment'?'qc-alignment-symbol':'qc-assignment-symbol').value},
+            hovertemplate:'%{x}<br>%{y:.2f}%<br>%{customdata[0]} / %{customdata[1]} %{customdata[2]}<extra>%{fullData.name} · '+metric+'</extra>'});
+        }
+      });
+      message('');
+      return draw(traces,{xaxis:{categoryorder:'array',categoryarray:samples.map(escapeText),automargin:true},
+        yaxis:{title:{text:'Percent'},range:[0,103]},margin:{t:145+(document.getElementById('plotTitle')?.value?30:0)},
+        legend:{title:{text:'<b>Alignment</b>'},x:0,y:1.02,xanchor:'left',yanchor:'bottom',orientation:'v',font:{size:11}},
+        legend2:{title:{text:'<b>Feature assignment</b>'},x:.52,y:1.02,xanchor:'left',yanchor:'bottom',orientation:'v',font:{size:11}}});
+    }
+    if (key === 'dispersion') {
+      function abundance(row){
+        if(!lengthUnit){
+          const logCpm=number(row.mean_log2_cpm);
+          return get('abundance-scale').value==='raw'?2**logCpm:logCpm*abundanceScale(2);
+        }
+        const values = unitsByGene.get(String(row.gene_id))?.[metric];
+        if (!values?.length || values.some(value=>!finite(value))) return NaN;
+        return abundanceScale(values.reduce((sum,value)=>sum+value,0)/values.length);
+      }
+      const linear = get('dispersion-scale').value==='linear';
+      const rows = dispersion.rows.map(row=>({row,x:abundance(row),y:number(row.tagwise_dispersion)}))
+        .filter(item=>Number.isFinite(item.x)&&Number.isFinite(item.y)&&(linear?item.y>=0:item.y>0));
+      if (!rows.length) return empty(lengthUnit?'This run has no valid '+expressionLabel+' values for the retained dispersion estimates.':'Gene-level tagwise dispersions were not saved by this fit.');
+      message('');
+      const layout=axes('Mean expression ('+abundanceLabel+')','Tagwise dispersion');
+      if(layout.xaxis?.type==='log')Object.assign(layout.xaxis,{dtick:1,exponentformat:'power',showexponent:'all',minexponent:0});
+      Object.assign(layout.yaxis,linear?{rangemode:'tozero'}:{type:'log',dtick:1,exponentformat:'power',showexponent:'all',minexponent:0});
+      return draw([{type:'scattergl',mode:'markers',x:rows.map(item=>item.x),y:rows.map(item=>item.y),
+        __deEvidenceIds:rows.map(({row})=>row.gene_id),text:rows.map(({row})=>escapeText(row.gene_id)),marker:{size:5,opacity:.45,color:deColours(0)},
+        hovertemplate:'%{text}<br>'+abundanceLabel+': %{x:.4g}<br>Dispersion: %{y:.4g}<extra></extra>'}],layout);
+    }
+    if (key === 'effect') {
+      const rows = thresholdTests.rows.filter(r => r.contrast === contrast.value && finite(r.log2FoldChange) &&
+        finite(r.padj) && number(r.padj) >= 0 && number(r.padj) <= 1);
+      if (!rows.length) return empty('This run has no retained effect-size threshold test for the selected contrast.');
+      const threshold=number(rows[0].absolute_log2_threshold), alpha=number(summary.padj_cutoff);
+      const figure=thresholdVolcano(rows,threshold,alpha);
+      message('');
+      return draw(figure.traces,figure.layout,false);
+    }
+    if (key === 'gene') {
+      const selected = get('gene-unit').value;
+      const record = byGene.get(gene);
+      const label = selected==='normalized'?unit:selected.toUpperCase();
+      const values = selected==='normalized' ?
+        samples.map(sample=>number(record?.[sample])) : samples.map(sample=>replicateValue(gene,sample,selected));
+      if (!values.some(Number.isFinite)) return promptFigure(key,label+' is unavailable for the selected gene. '+
+        (selected==='tpm'&&expression.tpm_available===false?'TPM needs lengths for every expressed input gene.':
+          selected==='normalized'?'The report has no retained normalized replicate values for this gene.':'Length-based units require matching feature lengths.'));
+      message('');
+      const traces = (comparisonConditions||conditionNames).map((group,index)=>{
+        const members=samples.map((sample,i)=>({sample,value:values[i]}))
+          .filter(({sample,value})=>(groups.get(sample)||'Samples')===group&&(!comparisonConditions||comparisonConditions.includes(group))&&Number.isFinite(value));
+        return {type:'bar',name:escapeText(group),x:members.map(({sample})=>escapeText(sample)),y:members.map(({value})=>value),
+          __deEvidenceIds:members.map(()=>gene),marker:{color:deColours(index,group)},hovertemplate:'%{x}<br>'+label+': %{y:.4g}<extra>%{fullData.name}</extra>'};
+      });
+      return draw(traces,{...axes('Sample',label),barmode:'group',xaxis:{title:{text:'Sample'},categoryorder:'array',categoryarray:samples.filter(sample=>!comparisonConditions||comparisonConditions.includes(groups.get(sample)||'Samples')).map(escapeText),range:null,autorange:true},yaxis:{title:{text:label},rangemode:'tozero'}});
+    }
+    const rows = selectedRows();
+    if (key === 'de-heat') {
+      if (!finite(summary.padj_cutoff) || !finite(summary.lfc_cutoff)) return empty('The original FDR and fold-change thresholds were not retained.');
+      const selected = rows.filter(r=>significant(r) && byGene.has(String(r.gene_id)))
+        .sort((a,b)=>number(a.padj)-number(b.padj) || Math.abs(number(b.log2FoldChange))-Math.abs(number(a.log2FoldChange)));
+      message('Showing up to 60 DE genes with normalized expression, ordered by FDR then absolute fold change. Rows are z-scores of log2(' + unit.toLowerCase() + ' + 1).');
+      return heat(selected.slice(0,60));
+    }
+    if (!gene) return empty('');
+    const anchors = primary.rows.filter(r=>String(r.gene_id)===gene);
+    const anchor = anchors.length === 1 && track(anchors[0]);
+    if (!anchor) {highlightRegion([], '');return promptFigure(key,'The selected gene needs retained contig, coordinates and strand.');}
+    const boundary = anchor.strand === '+' ? anchor.start : anchor.end;
+    const expressionPlot=key==='region-expression';
+    const downstreamCount=number(get('downstream-genes').value);
+    if(expressionPlot&&(!Number.isInteger(downstreamCount)||downstreamCount<0||downstreamCount>100)){
+      highlightRegion([], '');
+      return promptFigure(key,'Enter an integer from 0 to 100 downstream genes.');
+    }
+    const centered=key==='region-heat';
+    const count=number(get('heat-count').value);
+    if(centered&&(!Number.isInteger(count)||count<1||count>120)){
+      highlightRegion([], '');
+      return promptFigure(key,'Enter an integer from 1 to 120 genes.');
+    }
+    const limit=expressionPlot||centered?Infinity:number(get('kb').value)*1000;
+    if (!expressionPlot && !centered && (!Number.isFinite(limit) || limit < 1000 || limit > 500000)) {highlightRegion([], '');return promptFigure(key,'Enter a downstream window between 1 and 500 kb.');}
+    const coordinates = new Map(primary.rows.map(r => [String(r.gene_id),track(r)]));
+    const region = [];
+    const midpoint=(anchor.start+anchor.end)/2;
+    for (const row of rows) {
+      const coord = track(row) || coordinates.get(String(row.gene_id));
+      if (!coord || coord.contig !== anchor.contig || (!centered&&!expressionPlot&&!finite(row.log2FoldChange))) continue;
+      const selected = String(row.gene_id) === gene;
+      const direction=anchor.strand==='+'?1:-1, center=(coord.start+coord.end)/2;
+      const relative=direction*(center-midpoint);
+      const distance=selected?0:(centered||expressionPlot?relative:direction*(center-boundary));
+      if ((selected||(centered?distance>=-limit:relative>0))&&distance<=limit) region.push({...row,coord,distance,selected,same:coord.strand===anchor.strand});
+    }
+    region.sort((a,b)=>a.distance-b.distance||Number(a.selected)-Number(b.selected));
+    if (!region.length) return promptFigure(key,'No matching genes with retained coordinates were found in this window.');
+    if(centered){
+      message('');
+      return heat(region,byGene,false,gene,count);
+    }
+    if(expressionPlot)return plotRegionalExpression(region.slice(0,downstreamCount+1));
+    highlightRegion(region.map(row=>row.gene_id),gene,true);
+    const scale=get('fold').value, label=foldLabel(scale);
+    const effects=rows.map(row=>number(row.log2FoldChange)).filter(Number.isFinite).sort((a,b)=>a-b);
+    const mid=Math.floor(effects.length/2);
+    const median=effects.length%2?effects[mid]:(effects[mid-1]+effects[mid])/2;
+    const cutoff=number(summary.padj_cutoff);
+    message('');
+    const significantPoint=row=>finite(row.padj)&&finite(summary.padj_cutoff)&&number(row.padj)<=summary.padj_cutoff;
+    const status=row=>significantPoint(row)?'DE adjusted p passes cutoff':'DE adjusted p does not pass / unavailable';
+    const traces=[true,false].map(same=>{
+      const points=region.filter(row=>row.same===same);
+      return {type:'scatter',mode:'markers',name:same?'Same strand':'Opposite strand',x:points.map(row=>row.distance/1000),
+        __deEvidenceIds:points.map(row=>row.gene_id),y:points.map(row=>transformFold(row.log2FoldChange,scale)),text:points.map(row=>escapeText(row.gene_id)),
+        marker:{size:8,symbol:get(same?'same-symbol':'opposite-symbol').value,color:points.map(row=>significantPoint(row)?deColours(0):deColours(1))},
+        showlegend:false,customdata:points.map(status),
+        hovertemplate:'%{text}<br>%{x:.3f} kb<br>'+label+': %{y:.4g}<br>%{customdata}<extra>%{fullData.name}</extra>'};
+    });
+    traces.push({type:'scatter',mode:'lines',name:'Median tested '+label,x:[0,limit/1000],
+      y:[transformFold(median,scale),transformFold(median,scale)],line:{dash:'dash',color:'#666'}});
+    const direction=anchor.strand==='+'?1:-1;
+    const trackGroups=new Map();
+    for(const row of region){
+      const coord=row.coord,from=direction*(coord.start-boundary)/1000,to=direction*(coord.end-boundary)/1000;
+      const left=Math.min(from,to),right=Math.max(left+.001,Math.max(from,to));
+      const orient=row.same?'+':'-', lane=coord.strand==='+'?.52:-.52;
+      const arrow=geneArrow(left,right,orient,lane,Math.min((right-left)*.4,limit/1000*.006));
+      const color=significantPoint(row)?deColours(0):deColours(1);
+      if(!trackGroups.has(color))trackGroups.set(color,{type:'scatter',mode:'lines',x:[],y:[],text:[],__deEvidenceIds:[],
+        yaxis:'y2',name:'Gene position',showlegend:false,fill:'toself',fillcolor:color,
+        line:{width:1,color:'#344239'},hoveron:'points+fills',hovertemplate:'%{text}<extra></extra>'});
+      const trace=trackGroups.get(color);
+      trace.x.push(...arrow.x,null);
+      trace.y.push(...arrow.y,null);
+      trace.text.push(...arrow.x.map(()=>escapeText(row.gene_id)+'<br>'+escapeText(coord.contig)+': '+coord.start+'–'+coord.end+' ('+coord.strand+')'),null);
+      trace.__deEvidenceIds.push(...arrow.x.map(()=>row.gene_id),null);
+    }
+    traces.push(...trackGroups.values());
+    for(const [i,name] of ['Same strand','Opposite strand','DE adjusted p passes cutoff','DE adjusted p does not pass / unavailable'].entries()){
+      const symbol=i<2?get(i===0?'same-symbol':'opposite-symbol').value:'square';
+      traces.push({type:'scatter',mode:'markers',x:[null],y:[null],name,showlegend:true,hoverinfo:'skip',
+        marker:{size:8,symbol,color:i<2?'#555555':deColours(i-2)}});
+    }
+    const layout=axes(downstreamLabel,label);
+    layout.margin={t:170};
+    layout.legend={orientation:'v',x:1,y:1.02,xanchor:'right',yanchor:'bottom',bgcolor:'rgba(255,255,255,.90)',
+      font:{color:'#173426'},itemclick:false,itemdoubleclick:false};
+    Object.assign(layout.xaxis,{anchor:'y2',range:[0,limit/1000],zeroline:false});
+    Object.assign(layout.yaxis,{domain:[.2,1]});
+    layout.yaxis2={domain:[0,.14],range:[-1,1],tickmode:'array',tickvals:[-.52,.52],ticktext:['− strand','+ strand'],showgrid:false,automargin:true};
+    return draw(traces,layout);
+  }
+  panel.addEventListener('viewchange',event=>{
+    const detail=typeof event.detail==='string'?{contrast:event.detail}:event.detail||{};if(!detail.preserveGene){gene='';explicitGenes=[];}
+    if(options.some(row=>row.contrast===detail.contrast))contrast.value=detail.contrast;
+    comparisonConditions=detail.conditions||(detail.scope?conditionNames:null);
+    render();
+  });
+  panel.addEventListener('genechange',event=>{const detail=typeof event.detail==='string'?{gene:event.detail}:event.detail||{};gene=detail.gene||'';explicitGenes=Array.isArray(detail.genes)&&detail.genes.length>1?detail.genes:[];render();});
+  contrast.addEventListener('change',async ()=>{
+    const key = view.value, chosen = contrast.value;
+    if (await selectTable(chosen)) gene = '';
+    if (view.value === key && contrast.value === chosen) render();
+  });
+  get('controls').addEventListener('change',render);
+  get('colors').addEventListener('change',render);
+  get('qc-controls').addEventListener('change',render);
+  panel.addEventListener('refresh',render);
+  correlationStage.addEventListener('change',render);
+  get('heatmap').addEventListener('change',()=>{
+    gene='';
+    highlightRegion([], '');
+    view.dispatchEvent(new Event('change'));
+  });
+}
+</script>
+
+<!-- DE APPEARANCE -->
+<div id="de-evidence-colors" class="special-options" hidden>
+  <div id="de-evidence-group-colors" hidden></div>
+  <div id="de-evidence-palette-controls" hidden>
+    <h3>Heatmap colors</h3>
+    <label>Gradient palette <select id="de-evidence-palette">
+      <option>RdBu</option><option>Viridis</option><option>Plasma</option><option>Cividis</option><option>Blues</option><option>Greens</option>
+    </select></label>
+  </div>
+  <div id="de-evidence-color-controls">
+    <h3>Specialized plot colors</h3>
+    <label><span id="de-evidence-primary-label">Primary data color</span><input id="de-evidence-primary-color" type="color" value="#286d9e"></label>
+  <label><span id="de-evidence-secondary-label">Secondary data color</span><input id="de-evidence-secondary-color" type="color" value="#c45919"></label>
+  </div>
+
+</div>
+
+<div id="de-evidence-qc-controls" class="special-options" hidden><h3>QC display</h3><label>Plot type<select id="de-evidence-qc-display"><option value="stack" selected>Combined stacked bars</option><option value="points">Points</option></select></label><label>Unaligned color<input type="color" id="de-evidence-qc-remainder-color" value="#dce3df"></label><div id="de-evidence-qc-point-controls"><h3>QC point shapes</h3><label>Alignment<select id="de-evidence-qc-alignment-symbol"><option value="circle">Circle</option><option value="square">Square</option><option value="diamond">Diamond</option><option value="triangle-up">Triangle up</option><option value="triangle-down">Triangle down</option><option value="cross">Cross</option><option value="x">X</option><option value="star">Star</option></select></label><label>Feature assignment<select id="de-evidence-qc-assignment-symbol"><option value="circle">Circle</option><option value="square" selected>Square</option><option value="diamond">Diamond</option><option value="triangle-up">Triangle up</option><option value="triangle-down">Triangle down</option><option value="cross">Cross</option><option value="x">X</option><option value="star">Star</option></select></label></div></div>
+
+<!-- DE APPEARANCE -->
+<div id="de-evidence-controls" hidden>
+  <div id="de-evidence-abundance-controls" class="special-options" hidden>
+    <h3>Expression and dispersion scales</h3>
+    <label>Expression unit <select id="de-evidence-abundance-unit">
+      <option value="cpm">Counts per million</option><option value="fpkm">Fragments per kilobase per million (FPKM)</option><option value="tpm">Transcripts per million (TPM)</option>
+    </select></label>
+    <label>Expression scale <select id="de-evidence-abundance-scale">
+      <option value="log2">Log base 2</option><option value="log10">Log base 10</option><option value="ln">Natural log</option><option value="raw">Raw value</option>
+    </select></label>
+    <label>Dispersion axis <select id="de-evidence-dispersion-scale">
+      <option value="log">Logarithmic</option><option value="linear">Linear from zero</option>
+    </select></label>
+  </div>
+  <div id="de-evidence-gene-unit-controls" class="special-options" hidden>
+    <h3>Expression unit</h3>
+    <select id="de-evidence-gene-unit" aria-label="Expression unit">
+      <option value="normalized">Normalized expression</option><option value="fpkm">FPKM</option><option value="tpm">TPM</option>
+    </select>
+  </div>
+  <div id="de-evidence-heat-count-controls" class="special-options" hidden>
+    <h3>Regional heatmap options</h3>
+    <label>Number of genes (including selected gene) <input id="de-evidence-heat-count" type="number" value="20" min="1" max="120"></label>
+  </div>
+
+  <div id="de-evidence-region-controls" class="special-options" hidden>
+    <h3>Genes expression</h3>
+    <label>Downstream genes <input id="de-evidence-downstream-genes" type="number" min="0" max="100" value="10"></label>
+    <label>Expression unit <select id="de-evidence-region-unit">
+      <option value="cpm">Counts per million (CPM)</option>
+      <option value="fpkm">Fragments per kilobase per million (FPKM)</option>
+      <option value="tpm">Transcripts per million (TPM)</option>
+      <option value="raw">Raw counts</option>
+    </select></label>
+    <label>Expression scale <select id="de-evidence-region-scale">
+      <option value="log2">Log₂(value + 1)</option><option value="raw">Untransformed</option>
+    </select></label>
+    <label>Graph type <select id="de-evidence-region-type">
+      <option value="bar">Bar</option><option value="box">Box plot</option><option value="mean">Mean with error bars</option><option value="points">Raw data points</option><option value="anom">ANOM: groups vs grand mean</option><option value="grand-ci">Grand-mean simultaneous intervals</option>
+    </select></label>
+    <label id="de-evidence-region-error-control">Error bars <select id="de-evidence-region-error"><option value="none">None</option><option value="sd" selected>SD (replicate variability)</option><option value="sem">SEM</option><option value="ci">Ordinary 95% group-mean CI</option><option value="range">Observed minimum–maximum</option></select></label>
+    <div id="de-evidence-region-grand-controls" hidden>
+      <label>Grand-mean comparisons <select id="de-evidence-region-grand-method"><option value="welch">Welch (unequal variances; approximate)</option><option value="pooled">Pooled normal model (equal variances)</option></select></label>
+      <label>Grand-mean effect <select id="de-evidence-region-grand-effect"><option value="difference">Mean deviation with simultaneous 95% CI</option><option value="standardized">Deviation / pooled within-group SD (descriptive)</option></select></label>
+      <label class="check"><input id="de-evidence-region-decision-limits" type="checkbox" checked> Show 95% simultaneous decision limits</label>
+      <label class="check"><input id="de-evidence-region-replicates" type="checkbox"> Show biological replicates</label>
+    </div>
+    <div id="de-evidence-region-comparisons">
+    <label id="de-evidence-region-pair-effect-control">Effect size <select id="de-evidence-region-effect">
+      <option value="omnibus" hidden>Multi-group effect size</option>
+      <option value="wald" selected>DE log₂ fold change (95% Wald CI)</option>
+      <option value="d">Cohen’s d (pooled SD)</option><option value="g">Hedges’ g (small-sample correction)</option>
+      <option value="mean">Mean difference (Welch 95% CI)</option><option value="none">Hide effect size</option>
+    </select></label>
+    <label class="check"><input type="checkbox" id="de-evidence-region-stars" checked> Mark significance with *</label>
+    <label>Significance source <select id="de-evidence-region-test">
+      <option value="welch_anova" hidden>Welch one-way ANOVA (unequal variances)</option>
+      <option value="anova" hidden>One-way ANOVA (equal variances)</option>
+      <option value="kruskal" hidden>Kruskal–Wallis (permutation for small groups)</option>
+      <option value="permutation_anova" hidden>Permutation ANOVA (independent labels)</option>
+      <option value="de" selected>DE package FDR-adjusted p-value</option>
+      <option value="welch">Welch’s t-test</option>
+      <option value="mann">Mann–Whitney U</option>
+      <option value="permutation">Exact permutation of means (small groups)</option>
+    </select></label>
+    <label>Adjusted p-value cutoff <input id="de-evidence-region-alpha" type="number" min="0" max="1" step="any" value="0.05"></label>
+    </div>
+  </div>
+  <div id="de-evidence-fold-controls" class="special-options" hidden>
+    <h3>Regional fold-change options</h3>
+    <label>Downstream window (kb) <input id="de-evidence-kb" type="number" value="50" min="1" max="500"></label>
+    <label>Fold-change display scale <select id="de-evidence-fold">
+      <option value="log2">Log base 2</option><option value="raw">Raw ratio</option><option value="log10">Log base 10</option><option value="ln">Natural log</option>
+    </select></label>
+    <div class="two-col">
+      <label>Same-strand symbol <select id="de-evidence-same-symbol">
+        <option value="circle">Circle</option><option value="square">Square</option><option value="diamond">Diamond</option><option value="triangle-up">Triangle</option>
+      </select></label>
+      <label>Opposite-strand symbol <select id="de-evidence-opposite-symbol">
+        <option value="triangle-up">Triangle</option><option value="circle">Circle</option><option value="square">Square</option><option value="diamond">Diamond</option>
+      </select></label>
+    </div>
+  </div>
+</div>

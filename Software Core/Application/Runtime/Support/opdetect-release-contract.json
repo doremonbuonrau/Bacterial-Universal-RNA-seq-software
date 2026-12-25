@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "commit": "af2c0881552cf9df959a8cac67495284b7c7cec7",
+  "development_only": false,
+  "redistribution_approved": true,
+  "files": [
+    {
+      "path": "5_train/model.py",
+      "sha256": "93428ce0952b96b52c8ccbbc6f852b22c1758b6bad91dfc2356ea69d0bd235d8",
+      "bytes": 7898
+    },
+    {
+      "path": "5_train/attention_layer.py",
+      "sha256": "a08c061f611824552253c76ed44fb357368ebdc01c3058fbeee2503452105da3",
+      "bytes": 21715
+    },
+    {
+      "path": "5_train/hyp.json",
+      "sha256": "b90a3c1b94e4775f0877ff0126ddeaafeec1b58c8215fc3adaa5cb2b133d654c",
+      "bytes": 332
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_0.keras",
+      "sha256": "615948ca62bd291e52ca00a6594f1a4be34ec06c891b67c69133f758ea090015",
+      "bytes": 561640
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_1.keras",
+      "sha256": "88f14d4ee92663eeb63b954e9395d17368b41013044840bd1b9c1594a0d24f08",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_2.keras",
+      "sha256": "fe208c5a6b9d8540be898f7b967f8b13489b2b0f0df95cccd50049618455446a",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_3.keras",
+      "sha256": "3d06521699b01a666f1b1b0f72e7167f194a6fdef59a2b53a2d7f00c72b395df",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_4.keras",
+      "sha256": "d2f87f2fa7f954169086508639c58565c7840a43d88363782844f842aef47b5f",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_5.keras",
+      "sha256": "d4eba5a2939bd2edd8a64aa1d4115aa048a8a74e5e4f85e45d5568786dfb7642",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_6.keras",
+      "sha256": "be049f9650ffbfc50821cb0aa7e98ac1306b95968a0dba4278a8e047487fe019",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_7.keras",
+      "sha256": "f4c936a1275e17079f2639bc48ba22a4d89ab9a2a416a9754d8d0a68e21942e1",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_8.keras",
+      "sha256": "99deae9189a110c92eb8b84aab8114bd250761766e054f6f43e078578ae66425",
+      "bytes": 561674
+    },
+    {
+      "path": "0_data/models/versions/OpDetect_best_model__fold_9.keras",
+      "sha256": "f3604ab2896d91f699e490d03ece2e44af6792788598145a12df91ca758f3675",
+      "bytes": 561674
+    },
+    {
+      "path": "4_data_process/integrate.py",
+      "bytes": 8873,
+      "sha256": "38ba9903b6e6a10a784f77c6490f9ff844e95d717c8c9269ca7da3429be03735"
+    }
+  ],
+  "native_pipeline_sha256": "3ba403f993900db299282c3345ebf281d25e79953c7af8195b27d31b2d4c3125",
+  "reference_pipeline_sha256": "ec7702933ac342286294c9878f0d6f73f59cbec34acb942bb1653f9bcaeb8426",
+  "execution_approved": true,
+  "contract_kind": "qualified-release-execution",
+  "distribution_approval": "PROJECT_SCOPED_RELEASE_INTAKE_ACCEPTED_SOURCE_AND_NOTICES_SUPPLIED",
+  "upstream_license": "GPL-3.0 as declared by pinned upstream README; full upstream source retained",
+  "release_id": "v30.0-portable",
+  "release_acceptance_sha256": "0a4930c0825e26f7b9a2be4aea354404f352db4ed43474cbc85cd05077778214"
+}

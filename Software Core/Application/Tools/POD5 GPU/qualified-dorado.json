@@ -1,0 +1,2543 @@
+{
+  "schema": 1,
+  "version": "2.1.2",
+  "vendor_files": [
+    {
+      "path": "bin/c10.dll",
+      "bytes": 994816,
+      "sha256": "8d8418796cd14d49d81cdbe65c62badabec67badf644deb09d19ef5397ecca3c"
+    },
+    {
+      "path": "bin/c10_cuda.dll",
+      "bytes": 594944,
+      "sha256": "5217bc0962a0f3201e57c23fc735ac76c7d9fd399adca5ff2dffab63f076211f"
+    },
+    {
+      "path": "bin/caffe2_nvrtc.dll",
+      "bytes": 16896,
+      "sha256": "977adfb9e134e6d5aa483a01f36d63df3fbeec6138c479ca2477b73e3957b28b"
+    },
+    {
+      "path": "bin/cublas64_12.dll",
+      "bytes": 113716224,
+      "sha256": "9513540e4ec4c51ee9e7304138c2cc255c29a8c181f9e80c38efa25738becd99"
+    },
+    {
+      "path": "bin/cublasLt64_12.dll",
+      "bytes": 674667520,
+      "sha256": "b199d1ff892a81b7fd3d57ba1781549609b41500b36008fef326038393ad46c7"
+    },
+    {
+      "path": "bin/cudart64_12.dll",
+      "bytes": 573952,
+      "sha256": "c2c9a9c22a9bcba90e261825968836787b331038047a26770cffb7a583c28344"
+    },
+    {
+      "path": "bin/cudnn64_9.dll",
+      "bytes": 265760,
+      "sha256": "0edb24306db36121137a3150ac55015aee174d4582d5b807bd3220180a7a57db"
+    },
+    {
+      "path": "bin/cudnn_adv64_9.dll",
+      "bytes": 253583928,
+      "sha256": "631af1130b27b4d14683c7da690dddec8e25ffe3097d498fbba7129faba1601c"
+    },
+    {
+      "path": "bin/cudnn_cnn64_9.dll",
+      "bytes": 4262456,
+      "sha256": "68c9f6bf98a5620a0bb0519c3997800ef2c7cb8979f17a60afcf82d341629c73"
+    },
+    {
+      "path": "bin/cudnn_engines_precompiled64_9.dll",
+      "bytes": 548927544,
+      "sha256": "59e71b3adae62186d3336ccbda6d0c8b14a3a0ef21694757e2b32e84fa840152"
+    },
+    {
+      "path": "bin/cudnn_engines_runtime_compiled64_9.dll",
+      "bytes": 25217568,
+      "sha256": "8671c24fc0debbd99c3dca57bfdf657f4c9490e2a009f641cfc2fcf7a1256180"
+    },
+    {
+      "path": "bin/cudnn_graph64_9.dll",
+      "bytes": 2239520,
+      "sha256": "22c21907fb2108259cb25738156f4459c12c0a001715bbb6d5aafac150060e85"
+    },
+    {
+      "path": "bin/cudnn_heuristic64_9.dll",
+      "bytes": 55919648,
+      "sha256": "5378e50729665245fa5abe89c729b782de686675e9bd6319cda1a3165d9492e6"
+    },
+    {
+      "path": "bin/cudnn_ops64_9.dll",
+      "bytes": 116958752,
+      "sha256": "080c2bb37e9d1fdd585cdd53fdbb23c0478b99610a19f8bba512b596b1e302fe"
+    },
+    {
+      "path": "bin/cufft64_11.dll",
+      "bytes": 276121600,
+      "sha256": "f4fea9227b14843894ad5436725f9638b172171142c95291fc6ae7a493248221"
+    },
+    {
+      "path": "bin/cusolver64_11.dll",
+      "bytes": 225683456,
+      "sha256": "3d4f7a66b5f352db56d4bb5962bb453a42d5feb2d831779f4a0bebc9971c36fb"
+    },
+    {
+      "path": "bin/cusparse64_12.dll",
+      "bytes": 379535872,
+      "sha256": "f4688daa6163c47a0b5293926ec7ae367de6b4af54ea201638b308831b322a0e"
+    },
+    {
+      "path": "bin/dorado.exe",
+      "bytes": 364791296,
+      "sha256": "c3fed431c08210bb363df6d248217fc02c896927bb386f35e4c6a87141d6e153"
+    },
+    {
+      "path": "bin/hts-3.dll",
+      "bytes": 5791352,
+      "sha256": "3093ce92259049a1206953ba61f5da123981c97ed97d4fe7edd61ef3a40a271b"
+    },
+    {
+      "path": "bin/libbrotlicommon.dll",
+      "bytes": 143429,
+      "sha256": "276a12fc7249af3fdd604609d4a46386082f760324afbd83008f72edf304880a"
+    },
+    {
+      "path": "bin/libbrotlidec.dll",
+      "bytes": 60413,
+      "sha256": "368fa8da7478a441e07ff1c6ab2d20adc8e16b2dfe4dc9231c51f600e914ed92"
+    },
+    {
+      "path": "bin/libbrotlienc.dll",
+      "bytes": 756620,
+      "sha256": "505730ac0a25745bb822205d1e8f40205b99f2b97899a8582f393b57b1a6ae81"
+    },
+    {
+      "path": "bin/libbz2-1.dll",
+      "bytes": 100964,
+      "sha256": "b79cd3a7102e359ef6324e98966a67939e58ec2b651ae2847cae84a4dfa453f7"
+    },
+    {
+      "path": "bin/libcrypto-3-x64.dll",
+      "bytes": 5793378,
+      "sha256": "60904c0255240c0e1fdb054375ddeeddd4b58e22bbd4197584d23dea560993c1"
+    },
+    {
+      "path": "bin/libcurl-4.dll",
+      "bytes": 1208323,
+      "sha256": "7c54e8810f72fbcbad030354dc79b87c31f0e3c1d5dad224fe74eac25b3e7453"
+    },
+    {
+      "path": "bin/libdeflate.dll",
+      "bytes": 99228,
+      "sha256": "d8029a5604bba71ff37f487e7a61f16e7b5c32113f941ccd43c9b4e955ee697e"
+    },
+    {
+      "path": "bin/libiconv-2.dll",
+      "bytes": 1136529,
+      "sha256": "ff31fa811f9c07cc7fdaa68c9e8bca3a7b4fdf6e0a079a58175ea58ba139c7ae"
+    },
+    {
+      "path": "bin/libidn2-0.dll",
+      "bytes": 246620,
+      "sha256": "250c5f755d35a56189c7d557f1ea3b2827f26ff83c563df8a6cedb0114777fc0"
+    },
+    {
+      "path": "bin/libintl-8.dll",
+      "bytes": 301688,
+      "sha256": "17bdd3de3329156e032949abcf3f0f9163febd0fb9299864b7eff7f31e7c15d4"
+    },
+    {
+      "path": "bin/libiomp5md.dll",
+      "bytes": 1613680,
+      "sha256": "d9d66ed25f1a0ea725fa3a41b22cfd5d182c19dbe4771d9c90ca02ad7466f6a1"
+    },
+    {
+      "path": "bin/liblzma-5.dll",
+      "bytes": 188764,
+      "sha256": "9b5d2cdcdb2bf2f89b44166ba115276b2dcd7a3349692e46f922578eaa4d6a03"
+    },
+    {
+      "path": "bin/libnghttp2-14.dll",
+      "bytes": 210359,
+      "sha256": "80c021e49f2e6fbd3ca43eda218444a7a8bb33dc2a37036224f957af293dbed1"
+    },
+    {
+      "path": "bin/libnghttp3-9.dll",
+      "bytes": 193969,
+      "sha256": "c00a3ca068351ef2c229271cd43ce3f26c5d2e508db4c58868451f884a980af2"
+    },
+    {
+      "path": "bin/libngtcp2-16.dll",
+      "bytes": 351628,
+      "sha256": "41b101e863ac8b99753ec35217aedc1af021c1ae2297a5cf031b20fc1c59c01b"
+    },
+    {
+      "path": "bin/libngtcp2_crypto_ossl-0.dll",
+      "bytes": 51924,
+      "sha256": "a589dd860d8d236c61c7f171df32c565f4cf8cc66044cfb1c1496b5e6366309c"
+    },
+    {
+      "path": "bin/libpsl-5.dll",
+      "bytes": 105304,
+      "sha256": "b31fc70eda598a39b65fe2736d815518db0652d641346f75eac40c2a0499b058"
+    },
+    {
+      "path": "bin/libssh2-1.dll",
+      "bytes": 309499,
+      "sha256": "176d01497ed5abfedd82db3889a0f8f60a8e254fe841d95cda94de20e0dd4b42"
+    },
+    {
+      "path": "bin/libssl-3-x64.dll",
+      "bytes": 1050289,
+      "sha256": "c5d4f9950d87cd54e9864e449984b54fa5868d9f07cdafeacc36f0cf790c7667"
+    },
+    {
+      "path": "bin/libsystre-0.dll",
+      "bytes": 14157,
+      "sha256": "374a69dd25b4dbce9e9099ea4aa1d94deccbe1369ffc5aefb09526241c442a65"
+    },
+    {
+      "path": "bin/libtre-5.dll",
+      "bytes": 98563,
+      "sha256": "de0696cbb569d8afd25d8504ce4f69e41555a06c43ffe51ed07eaabef4528752"
+    },
+    {
+      "path": "bin/libunistring-5.dll",
+      "bytes": 2226615,
+      "sha256": "70813b4aaa82f8b0999d8c2fdd4c49c6d31035f17325f5f138f39f7273449adf"
+    },
+    {
+      "path": "bin/libwinpthread-1.dll",
+      "bytes": 64403,
+      "sha256": "3eaccc6167049ce7c080e61834cf51797a5a972002dfe8b16218e13a3fff2e62"
+    },
+    {
+      "path": "bin/libzstd.dll",
+      "bytes": 1196744,
+      "sha256": "b13d4f30b93c96823473d742dda0075f7334cba03a40c33d8a7dc282e37b1500"
+    },
+    {
+      "path": "bin/nvJitLink_120_0.dll",
+      "bytes": 77860352,
+      "sha256": "959d3cb44527ec884db8dc20772520b584dbe7d622d11b0530e6326417078b3e"
+    },
+    {
+      "path": "bin/nvToolsExt64_1.dll",
+      "bytes": 48128,
+      "sha256": "0fe54f1b80ad3e44da2a3d9f0956e7c3903029d6319689ce1c4068f7a20932f3"
+    },
+    {
+      "path": "bin/torch.dll",
+      "bytes": 9728,
+      "sha256": "93735893a36337038d8f87a16a3c0baaf0f3b5df2e2976c47a2721439980e947"
+    },
+    {
+      "path": "bin/torch_cpu.dll",
+      "bytes": 239940608,
+      "sha256": "861854bf321bdf1346cebe7a099f55bc69a2007996d83216e6b9972999b0e1e3"
+    },
+    {
+      "path": "bin/torch_cuda.dll",
+      "bytes": 1104508416,
+      "sha256": "d809e19aa044d2ff169a9d8927d3330ec23b20ba5a0d871b22b7fef382492583"
+    },
+    {
+      "path": "bin/torch_global_deps.dll",
+      "bytes": 9728,
+      "sha256": "674ee47f34a70ae435da5ef2071ed2dd45575f6546026faa88835f0783900405"
+    },
+    {
+      "path": "bin/zlib.dll",
+      "bytes": 84480,
+      "sha256": "9522dd013f6d5d8d6bb0ed6ca9523d6a4300ef714d8f711b86a01a3034a9ba15"
+    },
+    {
+      "path": "bin/zlib1.dll",
+      "bytes": 120814,
+      "sha256": "cb7ab3788d10940df874acd97b1821bbb5ee4a91f3eec11982bb5bf7a3c96443"
+    }
+  ],
+  "models": [
+    {
+      "name": "dna_r10.4.1_e8.2_400bps_hac@v6.0.0",
+      "files": [
+        {
+          "path": "0.conv.bias.tensor",
+          "bytes": 2311,
+          "sha256": "5dc8f09d562b9f1c5b055107ec07ef59bfb657a82c16e90841bb30604ea044ce"
+        },
+        {
+          "path": "0.conv.weight.tensor",
+          "bytes": 2583,
+          "sha256": "8c6b47fe5414d9c7e785b80d4d265b4b4290fd5487b26436eaffbe956d5c3e28"
+        },
+        {
+          "path": "1.conv.bias.tensor",
+          "bytes": 2311,
+          "sha256": "15dbd2049403ddcc7de65d0fed50741a835c8d5b8c7ab82f80e1b046095410c9"
+        },
+        {
+          "path": "1.conv.weight.tensor",
+          "bytes": 7383,
+          "sha256": "8d5cfa7691e3ed56357b1ca95046baae08f8f576893345a6e405782ebd185bce"
+        },
+        {
+          "path": "10.rnn.dn_weight_hh.tensor",
+          "bytes": 526599,
+          "sha256": "7dc555fcebe0b4966ecad18eae03bfbca274c7b953ced672855a8126bd6b1fdc"
+        },
+        {
+          "path": "10.rnn.dn_weight_ih.tensor",
+          "bytes": 526599,
+          "sha256": "fcfc4cdac28e2f0f0693d72662f33b618912a5802e8b7a06909ee83b0477b25e"
+        },
+        {
+          "path": "10.rnn.up_bias_hh.tensor",
+          "bytes": 18679,
+          "sha256": "3287e4cf7465b6a130ff0de63aa4cc9c8e9ec048920474fe113fad4b36b1ba56"
+        },
+        {
+          "path": "10.rnn.up_bias_ih.tensor",
+          "bytes": 18679,
+          "sha256": "6580ec730c77ea0e557541cdcb3a2fe7a492c305929aed9ba4a9b32775fb2753"
+        },
+        {
+          "path": "10.rnn.up_weight_hh.tensor",
+          "bytes": 2099463,
+          "sha256": "b9c99850de58ef88ce6c298bc1006e5d0937b4b3e8dc6ba6e3925c417a9904be"
+        },
+        {
+          "path": "10.rnn.up_weight_ih.tensor",
+          "bytes": 2099463,
+          "sha256": "86b31a10c6a7df62d19b31cc0616b31961c2cf1197bbb252729b3b8e3a08f85e"
+        },
+        {
+          "path": "11.linear.weight.tensor",
+          "bytes": 526575,
+          "sha256": "e187958f0470a89c2eaa97e0123270689fb4db10db0eb6822b05257112b22e13"
+        },
+        {
+          "path": "12.linear.weight.tensor",
+          "bytes": 526575,
+          "sha256": "387aa7cc545710eef75fab3bf143747589ce5387502271b18e43cb0ee6160598"
+        },
+        {
+          "path": "2.conv.bias.tensor",
+          "bytes": 6343,
+          "sha256": "2a3f8dbaafc7b253bfed2d9e471b9e2fd132b689d0278bae0bd57cc9e9bb22b7"
+        },
+        {
+          "path": "2.conv.weight.tensor",
+          "bytes": 1247447,
+          "sha256": "90105d8c4e5aa5b4558c945254efbf7f4bfbc2e22ffa2b8b2427fbc6ee491a50"
+        },
+        {
+          "path": "4.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "b73c8f226f8068d548c25b5b1b98e75e5ab8f0d34dd5d133371672a0bbc74b49"
+        },
+        {
+          "path": "4.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "33e0fc50fa59c427fb709c93e591bc7e80518f0d4ad8402ff0c8cbc85a233d53"
+        },
+        {
+          "path": "4.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "326b074d2b2d0d060589a4da11b71d0e67c0c01ebe9091ede19bc8f8202652d7"
+        },
+        {
+          "path": "4.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "7fb75af8f984990a9f84846bf61c7ee13cd0a76162db33c299300fbf0c4c2744"
+        },
+        {
+          "path": "4.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "8a1d27bbf5e9da25f85a3797e5888e3a9112a385dde22f45a47e76f2ddf3bf97"
+        },
+        {
+          "path": "4.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "da403d0f414ccdeb82130d3ccd88a6452b0e49b3449161fa860b6d96a85ae800"
+        },
+        {
+          "path": "5.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "0b0c08f6c7dfa20456ebb69b6244bf44ef75e1eeac3c104f24371760e8b994c2"
+        },
+        {
+          "path": "5.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "016d98880dfef645f135e45e6e588dc3ec7ab7dbc40f1af25630c8218672725d"
+        },
+        {
+          "path": "5.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "1a454e54dfa77b66eaf3d68b26e9da62a816e0ff9b96bf7a44f02307578a1372"
+        },
+        {
+          "path": "5.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "1b67c90dd250bafe2efc358b60a94b4d8801c69fe2a3d40b9208e1b15efc1349"
+        },
+        {
+          "path": "5.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "07172337e33ceb0eebc0a346f6fb31f1161619b7d766287dfe0742c77d27a622"
+        },
+        {
+          "path": "5.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "2e3ab728668da659fc60010fe3ce741300bfe448c0af28e59663900b3e39aa24"
+        },
+        {
+          "path": "6.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "a9c682b09ef34468def94d46717e5e1cea7df244ef5eb394cd7a70e124f52139"
+        },
+        {
+          "path": "6.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "82ba347f5517f896bc605f2dec7ac939523c5d2be4a1525cd9b1d32772baed91"
+        },
+        {
+          "path": "6.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "3a2120ee05a6db0d7ff389810a50092499975a66e26444f6d619956d9339b91f"
+        },
+        {
+          "path": "6.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "fc37124cf7eef514bd6af30d04e4eb30c8f49519371b9c74723027c88816f7c3"
+        },
+        {
+          "path": "6.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "7f8cf3992eab49273498f624fa70e3e9ebea6e16fb42c25cd46399beb814b492"
+        },
+        {
+          "path": "6.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "095aa3811cc3253f39cb10d1c6090356e41b65b79dd0387c8446b4b3e870bde9"
+        },
+        {
+          "path": "7.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "bba2efb0b2153eb38e2899970122b0d071c16939ae94d3a4ec7fc24e6ff46e0c"
+        },
+        {
+          "path": "7.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "98ebf3e6e719513648f71f872a68b5f5302a4893a8f684ba8d505a5bd0cf9148"
+        },
+        {
+          "path": "7.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "57bd60008a2c3685a35ec7a836c4b09d3b1ae55bb815cab0e2468e17664c9954"
+        },
+        {
+          "path": "7.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "a3ead4657c37f7beaf69179109de16e6e894d13257d53141dc1738e4dcdef785"
+        },
+        {
+          "path": "7.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "fcb34eebc4d95e910d181b08998d4ea19054e1b2052530cc2381f7bb5a47bb5c"
+        },
+        {
+          "path": "7.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "cde34deae3756092f07235fade5268013477b5511e65dfc027c9b264bf501f23"
+        },
+        {
+          "path": "8.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "d28bb0af85e16efe921f9a08e6582dca5aeb4ec9a8cba492a23b777be8b4daa4"
+        },
+        {
+          "path": "8.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "02ee99fa8e5c7d70b7439544997af90be3e54e737657224db12eea97b20f015e"
+        },
+        {
+          "path": "8.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "ae0ae88e05c25c0f90b1c6509558ea2991704eda53dfa721df1c1849b6d0c578"
+        },
+        {
+          "path": "8.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "7bf6428a2ca2e84d372d9d1a55683c3a88f42bbd7600ee2ee48f4b672fbf0ad1"
+        },
+        {
+          "path": "8.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "57da38fedf720401f690026d84e894deec17060612c8078d30668cb7cb01cab5"
+        },
+        {
+          "path": "8.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "0c7cc66c0554bfe9455ef3c1f0c23bb7f013dd1446663e947d8ff78ed1fcb2f3"
+        },
+        {
+          "path": "9.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "9fdc38845482708abf87c126b4705ac2d2947f5958a053ed31cb6e1acd3ca024"
+        },
+        {
+          "path": "9.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "6abd083a109ff523d0a528a144307ffd735c30c779d49e3e4bcd64f6566c2da4"
+        },
+        {
+          "path": "9.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "fd8dd1585b880dbe21ffa916de5493d461129fc2819b76efaddd613797c084e1"
+        },
+        {
+          "path": "9.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "0431d03e6574086a0f38a29c19cdd66acb16cfde0f22465aa7e3dda1ff48eaf9"
+        },
+        {
+          "path": "9.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "285e82ac3b92b561129467df4a9bd6ccc6fc2335bd6c91741529b9dd32b38c0c"
+        },
+        {
+          "path": "9.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "5a5d2f684287d69efa687b88ef9c4a7bdbe3d61c20bbbb7771dc05e9ee228159"
+        },
+        {
+          "path": "config.toml",
+          "bytes": 1924,
+          "sha256": "e550ccbedb68ed74d6ee88e2f510adf33c52a1c868bd5e3a2bfbb7dfe6154c3f"
+        }
+      ],
+      "long_platform": "ont_cdna"
+    },
+    {
+      "name": "dna_r10.4.1_e8.2_400bps_sup@v5.2.0",
+      "files": [
+        {
+          "path": "config.toml",
+          "bytes": 1944,
+          "sha256": "ad82d7c369deddc0d1e69367302b8e002c306a9770ae4304a3cbb70715fcce49"
+        },
+        {
+          "path": "conv.0.conv.bias.tensor",
+          "bytes": 2543,
+          "sha256": "a02235def6abb286981fb03088ae841e023beabb0fe75a30ae748b3fc3bd1498"
+        },
+        {
+          "path": "conv.0.conv.weight.tensor",
+          "bytes": 3583,
+          "sha256": "bdcd827f698585b549a2471cc459830ab0406b78375c013adabe52dc4a2b5d00"
+        },
+        {
+          "path": "conv.1.conv.bias.tensor",
+          "bytes": 2543,
+          "sha256": "c61c868eb0d05534dc558af43dc57c382e93b4bf4f776493478ec65f1b58c617"
+        },
+        {
+          "path": "conv.1.conv.weight.tensor",
+          "bytes": 84223,
+          "sha256": "3ba57f646ba80c505b164a6958f1bc4e8a5669a5696923bb493d45d707f3e41d"
+        },
+        {
+          "path": "conv.2.conv.bias.tensor",
+          "bytes": 2799,
+          "sha256": "a65295887df77585827f32d79a504a330d98f919ee38e335190124f055b72043"
+        },
+        {
+          "path": "conv.2.conv.weight.tensor",
+          "bytes": 297215,
+          "sha256": "0f2852a65e95b03efbd443c3ae5bfba259607eb68fee835baeeac2b479b45be8"
+        },
+        {
+          "path": "conv.3.conv.bias.tensor",
+          "bytes": 2799,
+          "sha256": "b07a65e761ccae4fee37c8968906aba676b2b517a676044fa3c8a19091a9f6dc"
+        },
+        {
+          "path": "conv.3.conv.weight.tensor",
+          "bytes": 592127,
+          "sha256": "58f0d660777209c3f8f0c331369e2bfc5b2f7a48a596cecad51f74847b42cb1d"
+        },
+        {
+          "path": "conv.4.conv.bias.tensor",
+          "bytes": 4335,
+          "sha256": "6746f35e9a119f66e56a83441ff83f27cf9f5b6e7cfc256ae8c29b40de6b09cb"
+        },
+        {
+          "path": "conv.4.conv.weight.tensor",
+          "bytes": 1313023,
+          "sha256": "ff245ab178fc74b9820cf54f465dd29b7d4fbc618b7c8fad1d4fe90c57ed55b5"
+        },
+        {
+          "path": "crf.linear.weight.tensor",
+          "bytes": 8390903,
+          "sha256": "6fbb943493d3fd1840dff58bc2ba1f56ec5cd8249fd7c8b8c80e32be8e76e408"
+        },
+        {
+          "path": "transformer_encoder.0.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "b4d1fcd375984523b07aa4ee7609a9eae00e150935a9f69bb4a07011a3aedecd"
+        },
+        {
+          "path": "transformer_encoder.0.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "15c60797c47ea31cd33ad388975068eb7c4f7309b2a92e0faa2a7e6baf8d0141"
+        },
+        {
+          "path": "transformer_encoder.0.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "997e05330eda916551c246f1a82afc555ab0d958ce27b96d09208d9143442ab3"
+        },
+        {
+          "path": "transformer_encoder.0.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "33f49a8aa9c025f4a9e3477307eaf6adf171bc82cc4a3b81fdef144e54c48b53"
+        },
+        {
+          "path": "transformer_encoder.0.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "928eb34d88144d28c9ab5fe202593c0bb1f5391b4e0823fb86fda63199d5860e"
+        },
+        {
+          "path": "transformer_encoder.0.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "938ab3c371950d4797eb53f3fd0df519fbe5d7f9683536a01aa46c989cd2a630"
+        },
+        {
+          "path": "transformer_encoder.0.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "6865e8311852a0e1ab5ed6747af237216e63a6969b633611608e808f759d9952"
+        },
+        {
+          "path": "transformer_encoder.0.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "b2260c11cadaf34d4bc14f0a9875829a51ecad7f4f6268604b2d3ae8d848f47d"
+        },
+        {
+          "path": "transformer_encoder.1.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "7b5d42e4c1be97949f687c3856f9f8991aeb10e0f39537b9ffa9a2f554894ae3"
+        },
+        {
+          "path": "transformer_encoder.1.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "39639163adbbb3f4eb44001dd7582786e079420e04fee386eba4be5d1e5bda39"
+        },
+        {
+          "path": "transformer_encoder.1.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "bbe060a125c70d7e20b07ee967f14da2e098b8aa3bad5c1d4dbd09beb9833f76"
+        },
+        {
+          "path": "transformer_encoder.1.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "ddee13bbf51c90deba301fd45ea7061ee84ad26db116e9ca2b378e0651e1d287"
+        },
+        {
+          "path": "transformer_encoder.1.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "7e5196f089466ea2db5da71af52cb8a066260209804b9275b8809e2a9479e4cd"
+        },
+        {
+          "path": "transformer_encoder.1.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "bd32557670e278c37b58eb99f19188393af1211f3e4dbdf0283cc87e232c1c66"
+        },
+        {
+          "path": "transformer_encoder.1.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "50845c99693e387f27f39077d772722a9d204b90e6a1674e1d8240ddafb94462"
+        },
+        {
+          "path": "transformer_encoder.1.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "62cbe87f48cb935be714df9485d24cbd09a61f74586730f4948b56b4f800328e"
+        },
+        {
+          "path": "transformer_encoder.10.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "862d6d80b7f5c03b902b2fb85ad2c2d1dc4f6f33a74bf732140d0a379e897aa0"
+        },
+        {
+          "path": "transformer_encoder.10.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "ff49d228eb25d9dcb5d1ca12740fcb7adabcb56cdee6caf2a90e9d7edb2d7bd3"
+        },
+        {
+          "path": "transformer_encoder.10.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "3cccab5077e75e32b99fdc8b09179d1d3e0f122a022ea92a6795dced2aaba37a"
+        },
+        {
+          "path": "transformer_encoder.10.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "27a83fe13d180a9023755bc41075eeece4c9b2a9c086057844f47ef0af8428af"
+        },
+        {
+          "path": "transformer_encoder.10.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "ddb7cccae5ce852f7a0ef875424c56f5f0a8171c09c44436337e730ba5aeb795"
+        },
+        {
+          "path": "transformer_encoder.10.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "d6dbbbed4a711f7c382cd74a95353181c0ec1de14d51273fecf28ac4c2fe8c43"
+        },
+        {
+          "path": "transformer_encoder.10.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "cc0e1fe3ce226f246b5059140e92110ce6ade57ab06fa588208cfb04103e68fd"
+        },
+        {
+          "path": "transformer_encoder.10.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "289aa01c4c2be6770f18eceff8a08cda1b53c39a3a16de8028f7d6aa2acb05e2"
+        },
+        {
+          "path": "transformer_encoder.11.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "35ceb45a5f8b065a99ec3c258d20b100d6a2d8be9407e77d51f068ce384894c1"
+        },
+        {
+          "path": "transformer_encoder.11.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "70ba9103be02cc3d4b147704b2c005f940af175e11be9ea4c6f36065f137afe3"
+        },
+        {
+          "path": "transformer_encoder.11.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "99d25de61f3826efb159c21a818e9b69c34e12027340798caec6f457aee1c28b"
+        },
+        {
+          "path": "transformer_encoder.11.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "0947e07d87596d1693a101dc0b916f476b934541d0017a362b4a75a5800167ad"
+        },
+        {
+          "path": "transformer_encoder.11.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "b26d92171203edfc34bf0921d43e42ff07a99c1e6f2480a286e543c6b1d20719"
+        },
+        {
+          "path": "transformer_encoder.11.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "06aa63d851f38a34439085458092e8cfd4a94e6b08008eb22e3879d4663e2650"
+        },
+        {
+          "path": "transformer_encoder.11.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "b4ffa0ccf0cbb9d3cb9c78567d706c54ff1c85beddbd2597207bda9ec014cf7b"
+        },
+        {
+          "path": "transformer_encoder.11.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "77bee2c27c095fb2af6d89a013b0c82cfcc573f804e75ce6e8e111830d7e557c"
+        },
+        {
+          "path": "transformer_encoder.12.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "e59c829ee1b9518dbd331ffdcc1a979066033d6057fd5a3cfa518b14ef1cc8ea"
+        },
+        {
+          "path": "transformer_encoder.12.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "6dd3977e771ddaafaa7558e6bfa9cd512b5f977448ff88c6f31bdeab9d356d28"
+        },
+        {
+          "path": "transformer_encoder.12.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "ab11be7fadad13f2a4d23e84ee48d73f844b94b8b8b40abdf11fc810d2f87c58"
+        },
+        {
+          "path": "transformer_encoder.12.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "f729806364ac843c4f1605127d632324b4b6528ba8fd0f1785a0f64737da58a8"
+        },
+        {
+          "path": "transformer_encoder.12.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "c48eaecc5e3a9e7a87766a36fd0c4f90093345e47764f148040b2fc9726a8add"
+        },
+        {
+          "path": "transformer_encoder.12.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "fcd6428c54e7a66c459d06161675e6943e926dc33b0e031a7f36c718ebab8c65"
+        },
+        {
+          "path": "transformer_encoder.12.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "87ee7c8e34a37b4b9ba5c8ed542a9bcf136a023dd4cad00230276f76194217cf"
+        },
+        {
+          "path": "transformer_encoder.12.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "6a7347f7ef54c5114e8b083d4e1000f754147e48795ed5aa9cfc8af1374431ed"
+        },
+        {
+          "path": "transformer_encoder.13.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "fc4142b9b82ac239135990be2d4515e7b462400283708581854623605c1254a9"
+        },
+        {
+          "path": "transformer_encoder.13.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "0717da72407ecd7d5a5c4216be736a73d4c940ef643837e168bc629ed0b5e93f"
+        },
+        {
+          "path": "transformer_encoder.13.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "e026320d28fc7b76554df3f60a123172422c4ad44c67abd0e5ea613129b9fb8a"
+        },
+        {
+          "path": "transformer_encoder.13.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "f951c52e40b020bb8cebea7633ec2668527144a6f19ea7f47ab5d36193b6a562"
+        },
+        {
+          "path": "transformer_encoder.13.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "ebb3e306b9ab108aa2fb1ee550c26ece2cee9ad30e2cb6e1cd50a4a31af9a885"
+        },
+        {
+          "path": "transformer_encoder.13.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "5643c0b4080e1c6e098cc695ed14a104f7d7b48f5536cee1fa0227131a2978e9"
+        },
+        {
+          "path": "transformer_encoder.13.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "c88c18e32e63de071d90c16e85619080fd8e9759fec4ced5a29178097a9c8508"
+        },
+        {
+          "path": "transformer_encoder.13.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "1a8262c9035573feeed24caffe4eb0233f7d818477586d5a2986438b321c0606"
+        },
+        {
+          "path": "transformer_encoder.14.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "fb347f2f0a0fc52e32d8c567355fa368f3c54e2899f9ca52e200f6366109862d"
+        },
+        {
+          "path": "transformer_encoder.14.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "13172f5e5111d6fabf5fa0db769b0294d237817d67471503332514c6a93dbe72"
+        },
+        {
+          "path": "transformer_encoder.14.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "1e7cac5cb124483b44e70893202dd7198bcdbbd2cda28ec664dc12e6f57cf8ab"
+        },
+        {
+          "path": "transformer_encoder.14.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "3e42c5df18fedd1fc70b1f1eb8753bf585c30754bd1999a5aadee5db54612313"
+        },
+        {
+          "path": "transformer_encoder.14.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "06874713a9262e4d27949083f03c4e8bc3e303c252f01dff7718bf97e742c097"
+        },
+        {
+          "path": "transformer_encoder.14.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "77767fb49652a559eebe6411bc564ad5b4f1c9c9289fdb93072a0158231afadd"
+        },
+        {
+          "path": "transformer_encoder.14.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "dfec3bda102d445c08ced03e2a7ed9665c9a1beb285f09f5356a98aa26b4aa9f"
+        },
+        {
+          "path": "transformer_encoder.14.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "15cc504772ed87851e98fb133cf6268f3810292f42475a6ae12d74a96ab68eb7"
+        },
+        {
+          "path": "transformer_encoder.15.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "25c58c833cc3a2b1276a87c8959be1e2a82d61a0bc32b2eefb8e4cbd88821b6e"
+        },
+        {
+          "path": "transformer_encoder.15.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "b7457da0de9fc0bff72817c6d3a9d3475898dc3422eccfde97533c002ec28021"
+        },
+        {
+          "path": "transformer_encoder.15.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "d2e08348b86717029a4a6e449344ace0bdcfdb0bb1c2b9aebf70ee1054452dee"
+        },
+        {
+          "path": "transformer_encoder.15.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "2cc8c69a79b4e2fbc5afe32e46a4cbc4fe3b7bdb7734111d6d864ffae76d2dff"
+        },
+        {
+          "path": "transformer_encoder.15.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "aaf28ef1d54ac25d0ad337b6ceffebf968b57b3259edf4bd3c7d14fe1a415435"
+        },
+        {
+          "path": "transformer_encoder.15.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "1c8942cd193d8bfe10ad089868d82c12fad30c4b39116e9867ec1c6a0b62a5e4"
+        },
+        {
+          "path": "transformer_encoder.15.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "3e2889f3af928bc9a6277dd9a6a4fbd665b7d178a2c878994411d67faaa70d24"
+        },
+        {
+          "path": "transformer_encoder.15.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "6541e843afea6d49fcfec5554e1398f8a2b62de0b5f6614383fcafddd68e1529"
+        },
+        {
+          "path": "transformer_encoder.16.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "6ba749a0317cd93885efb4eba52533d3cf61d3313bfb314e0b5ee491008b41c4"
+        },
+        {
+          "path": "transformer_encoder.16.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "49abf5553be5d4899cecb3b21751c771f5eac8f76b8bd8232770e1973265c3c2"
+        },
+        {
+          "path": "transformer_encoder.16.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "3e772c7cf346ca9472406531ec985d1920ac9ead88c60a40b7f969c7cb50e703"
+        },
+        {
+          "path": "transformer_encoder.16.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "d57333972ef72e14374a5963df531b9d649b20d010f3cf3400bb373e98ae2295"
+        },
+        {
+          "path": "transformer_encoder.16.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "7350cb0d4b27b66c7428e986c8ef15cddef0d97d1e2e4403154d892a0dec73c8"
+        },
+        {
+          "path": "transformer_encoder.16.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "65a52db545f8b04503b5b56290f4e2a9b64ff1a3c405a563f7d507d51e256f73"
+        },
+        {
+          "path": "transformer_encoder.16.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "283c7804d5cb1a305da83c399d56ae6f09664caa27499547a7adf3a1c582b835"
+        },
+        {
+          "path": "transformer_encoder.16.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "1fb6c47fdbb9fe655590b5ccc12bbcd777f7d32115cdd80aae421c39d65b89f9"
+        },
+        {
+          "path": "transformer_encoder.17.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "24cfa08a2b9e9dc0ad54e7092c129c4aa8654d8282de61394cb651b4729f46d6"
+        },
+        {
+          "path": "transformer_encoder.17.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "46648724a5913e8cc55700fa6d04e6bdb292f6b46dea94528cb0d5c26c44577d"
+        },
+        {
+          "path": "transformer_encoder.17.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "4c09b8a7d8c624e1ce7c9612de23db83d682c73d2d4998e159a20e01181a336d"
+        },
+        {
+          "path": "transformer_encoder.17.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "2fc79a0c579f62e72c1bf12c4d2a99a954eecf2f87f8401c58a2d8298c3241f9"
+        },
+        {
+          "path": "transformer_encoder.17.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "ed0131d120bb79bf599036ed57bd230900da1ada567aa42ffdca8f7c8e6005be"
+        },
+        {
+          "path": "transformer_encoder.17.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "d73ef71202201977ef237bb88f96995e24513b9a5fb6a3c4c3d48ccaf5cbd2dc"
+        },
+        {
+          "path": "transformer_encoder.17.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "2116b3273f23f3bdf7e4713b7a28161a5506604c8ea23fdff82d30d2a17700d5"
+        },
+        {
+          "path": "transformer_encoder.17.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "767215358b86cbce9c75e052e6518bccb6fd07b187a6568bae4d516acfbe90f6"
+        },
+        {
+          "path": "transformer_encoder.2.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "6373f48cd4709cde2a0e2d68f64a5ea140bc758bad3a259c19493d9d47f94778"
+        },
+        {
+          "path": "transformer_encoder.2.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "4f924acf3cc11a185ec834e7d87da73903dfceb96e9029668d4bf248313895f8"
+        },
+        {
+          "path": "transformer_encoder.2.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "571daae03067288939014df0b5e34db9462905f50e3f3bf5d324983f4109e48a"
+        },
+        {
+          "path": "transformer_encoder.2.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "cb73fea10ce63692fa31daf25cb37116a5ded8aeb79fce8f3c31e49103e4cdd5"
+        },
+        {
+          "path": "transformer_encoder.2.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "108b0e4e12ccef05f3e111d07d1940dfb05d6c45bb7449ade291ff10abdf14c0"
+        },
+        {
+          "path": "transformer_encoder.2.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "62d0bbda0d2084d51115a0b9536de5cdf11dc0515b100684b79253e454bbb9da"
+        },
+        {
+          "path": "transformer_encoder.2.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "91235e589a012b462db725923c364b8f64db45b0e1eda19855b6a6d841000fb1"
+        },
+        {
+          "path": "transformer_encoder.2.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "a9b5c5ad97b8431595486f9c91692319a4cacaec940c8ae768947b8a19ea5ef8"
+        },
+        {
+          "path": "transformer_encoder.3.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "6773e3641b987aaeba01466fe59a9a435751821996480e086d93293d08326338"
+        },
+        {
+          "path": "transformer_encoder.3.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "5e8824e95f69662e6f2ed45164432475aefdcc7963515739b016b81b2353fe08"
+        },
+        {
+          "path": "transformer_encoder.3.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "d05aee2c0c003c62a02ee3949cdc9d8dc1cf2f3446e1b23f503f6eec356b933e"
+        },
+        {
+          "path": "transformer_encoder.3.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "1f16e507aa110463fcbaa4f720e050dc2d3ca6ce00d653fb95592585d805d646"
+        },
+        {
+          "path": "transformer_encoder.3.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "814c21e23c1f43715d8d026b146d34b80f2dad22bcf90154727dec0e78996ca6"
+        },
+        {
+          "path": "transformer_encoder.3.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "a7bbefd76b9f879b1d9c6b3eac08d95d3ab3a5159c9affdc2a310c314322102d"
+        },
+        {
+          "path": "transformer_encoder.3.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "1659191ed52743abf6a457099b32f2707cb68d1ad33b1f2064ba37bc7e9f53e5"
+        },
+        {
+          "path": "transformer_encoder.3.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "635d0596c021da9d7a4aec6d66c23e4e1b0b8b495e4a5180bfa24e8dfedaa8fd"
+        },
+        {
+          "path": "transformer_encoder.4.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "5d1fa9600015f9ce3a56d6952f48e2baebe5ba26cebf2fbe55af1ea9f336f2a6"
+        },
+        {
+          "path": "transformer_encoder.4.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "d06b4befa5f47b0d6e5f3e754ebe0ca29291ce88ec0dc8b6607bd3056307d70b"
+        },
+        {
+          "path": "transformer_encoder.4.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "03cff76d805aec20b3a3e8f2219b206ea702a2942adbc8a99e9a979622469c48"
+        },
+        {
+          "path": "transformer_encoder.4.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "e39a1a0399ef83cea2e22c5cb4e783fbd2ad3d0fa38f70a126dd9271fe253a57"
+        },
+        {
+          "path": "transformer_encoder.4.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "5915c0e2096e26d47066f69f40f34d0f27fbcabe3c6628c6e31ec5adaf8bbf8f"
+        },
+        {
+          "path": "transformer_encoder.4.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "cddbcf3eed6f16804bde7f0dd60fa55d75df6ca3452761baaaa4b0cc6116292a"
+        },
+        {
+          "path": "transformer_encoder.4.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "36c23d9f46c2293bb462fe3b3bc6789da0c7369f563746e1edb7e0499454bd60"
+        },
+        {
+          "path": "transformer_encoder.4.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "c6c5821bdf688ef82db34962e9dd384665ab0fec9eab58e6c069de8274d3886c"
+        },
+        {
+          "path": "transformer_encoder.5.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "649be2178df6713386a5ebe5c01be50dce61ffd603a58887021738a3145d5a2f"
+        },
+        {
+          "path": "transformer_encoder.5.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "e05819d2a70be4e22c9d0a72ddc963e3925dd0f4bc4838adc694c4b3b2fabfca"
+        },
+        {
+          "path": "transformer_encoder.5.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "a3c6940cb6ce802896f65d4ffdd0d20180ddfd85c4c55fde990acfee8722a79b"
+        },
+        {
+          "path": "transformer_encoder.5.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "e9f94ac5bfa08cbe0c25e50aecf931232d536714ca0ebbf44f2ff578bbe949a1"
+        },
+        {
+          "path": "transformer_encoder.5.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "404afd6504e8546b8f5056c8e6db677281243735656296581cdfde49354ae6c6"
+        },
+        {
+          "path": "transformer_encoder.5.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "b19a246fbc04e2ce0d017b2602549820dc563d9355a85ec4c2ba7ec000176d67"
+        },
+        {
+          "path": "transformer_encoder.5.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "7eb67a28f343c8e020b4f326b8ca90e30508684e94a89bdbf7ee178ccb9fd81b"
+        },
+        {
+          "path": "transformer_encoder.5.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "c40248a9a480066fac28992828988c97a9086b2bbd3467eb93b0fc6451c05e45"
+        },
+        {
+          "path": "transformer_encoder.6.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "1d3cab2d72d6511006587b8b428f34bd55ab1fff1e5eecd358b4b8f5e7d2bbb2"
+        },
+        {
+          "path": "transformer_encoder.6.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "bca9167399dfcde94dc8996b574484b76ca698d7fa2a0fbd25388b3b41e24fd5"
+        },
+        {
+          "path": "transformer_encoder.6.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "d8ae5f79dbe44705276c74b9eae91052f25a0d139682cb3d462f9ef4339bbeb6"
+        },
+        {
+          "path": "transformer_encoder.6.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "669622ce9547ff1782b70128972db8d017e1e693f7d7133283f7aaa2de5fbd21"
+        },
+        {
+          "path": "transformer_encoder.6.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "918b23c35ee9f45c2b0c13fe708c0db80cbf995d4d84d8a8a98ecebafb2d639c"
+        },
+        {
+          "path": "transformer_encoder.6.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "6d9b1e16e277d93f0b6a923a3b02d4b9592c43897ad9f1e199a0335f0062a0d9"
+        },
+        {
+          "path": "transformer_encoder.6.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "dbba3f3e926b652975b8e968f00ce44dc135cba387d631223e9880ba24a05837"
+        },
+        {
+          "path": "transformer_encoder.6.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "8c82d84a14e4add79d7057b725232d77354413b71f1daca35f33cbb17147c606"
+        },
+        {
+          "path": "transformer_encoder.7.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "4a9be3356b6fb519dc1967afa2e56550de731b592eb831b5d667abdcc548e8a8"
+        },
+        {
+          "path": "transformer_encoder.7.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "7539656e9ebfdd680809ad1d7391281a085d92936ca711a1607c5f7a76ed5e17"
+        },
+        {
+          "path": "transformer_encoder.7.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "d5f98c0fbbf2a4b52be4b871ada3871a839aeb7c0c5539ed0110bce5aa0fb26d"
+        },
+        {
+          "path": "transformer_encoder.7.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "35bc15b2adc8c5babc77c576b76fb3c9599235b403e9a70076c9417c2272455d"
+        },
+        {
+          "path": "transformer_encoder.7.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "97858d791c60c57b91bb67c9ed996e67212d1ebdc2bcedb8c364c686ed70a030"
+        },
+        {
+          "path": "transformer_encoder.7.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "2ae6bb744b8c570dd5192d114ce6c20cd47d1f4d294221e6d35985fba73f4a4c"
+        },
+        {
+          "path": "transformer_encoder.7.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "4aef46d121626598ecb87d9b2c257c27a532b7bb70e1af1473842b56bc5327e6"
+        },
+        {
+          "path": "transformer_encoder.7.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "7f3c96f43544d877ba930196ca4292125d0475312291ce47bff310bca1ac0b09"
+        },
+        {
+          "path": "transformer_encoder.8.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "f34ce26ee993422353d066f69eee17ce40bf34fec37e3b2324d6925645cfd0c8"
+        },
+        {
+          "path": "transformer_encoder.8.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "44705c7f9734da500fcee2cb3c32c257f012736320976f60e818b94c24736efb"
+        },
+        {
+          "path": "transformer_encoder.8.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "5de0fafef3dcd540e13747d700166a2be4130bde63331094991be352f29a6d3f"
+        },
+        {
+          "path": "transformer_encoder.8.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "fb80eed2c0ae48456edb4a77920f8c71acd20d817a97e5a7320520edce92fb86"
+        },
+        {
+          "path": "transformer_encoder.8.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "f06ca6a766ee111eab0a24cb5ff5f7f2cd2dd1eb8413981fd9d377dff29bafb5"
+        },
+        {
+          "path": "transformer_encoder.8.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "05dce73c7e0d383f80c571f4549bd4d1dcc16d096efbeee887e19710d61a5220"
+        },
+        {
+          "path": "transformer_encoder.8.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "ac1965524c00cfd31388975b6b25e3ee773a0154a960e4d7c9989fab979598ff"
+        },
+        {
+          "path": "transformer_encoder.8.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "0e0ef72b2da0da087e944c4eea0c38fc3620a00457c079c57a324bca5fddd3b2"
+        },
+        {
+          "path": "transformer_encoder.9.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "47ea29863f5c5ab370293c088be69d24ef46afd4589d159e5fe646d458a4afe3"
+        },
+        {
+          "path": "transformer_encoder.9.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "ac6c79c66636e1f98dd72fa8db514892aae5fa7a7cc969900bae5cfd3b04852e"
+        },
+        {
+          "path": "transformer_encoder.9.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "dcbbb79b62fabb76abcb43e16b7adc0d5e1f1fe569a4b70184da98f2a5ad199d"
+        },
+        {
+          "path": "transformer_encoder.9.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "aa79720ce0ffdc75838fa53ba622aa17dbd60868f1e28ffaa394e930bc5a2431"
+        },
+        {
+          "path": "transformer_encoder.9.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "7f24f067cb1069d25ea0ad3b1a722acc0b94b48b5a7a62a06d6250a4a6c33c0c"
+        },
+        {
+          "path": "transformer_encoder.9.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "5c1d70737a93340247aff7de0a9788ab0ae873bb03a44b26e91019dfafd1c112"
+        },
+        {
+          "path": "transformer_encoder.9.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "31b4903aa9524d14ecaa7fda72f04db9813e25118616527db1a3a12f065c984c"
+        },
+        {
+          "path": "transformer_encoder.9.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "1f56656d191b7ad19406e77c074102f19bdb84538337ae5505fa51f3e1bbe8fa"
+        },
+        {
+          "path": "upsample.linear.bias.tensor",
+          "bytes": 6415,
+          "sha256": "70ceb4b560915531a8b276f807a2e3b9b41b54e8037ed08fddaa1553f5685e9c"
+        },
+        {
+          "path": "upsample.linear.weight.tensor",
+          "bytes": 2099487,
+          "sha256": "ee0caf517702347b28987d448febeeb38f5eba21d92aa8b97996bf83c48e40a0"
+        }
+      ],
+      "long_platform": "ont_cdna"
+    },
+    {
+      "name": "rna004_hac@v6.0.0",
+      "files": [
+        {
+          "path": "0.conv.bias.tensor",
+          "bytes": 2311,
+          "sha256": "45308bca564a9587ed25732f84b1228c924e8e798e03e0c702ce910d3f8fda06"
+        },
+        {
+          "path": "0.conv.weight.tensor",
+          "bytes": 2583,
+          "sha256": "513c160b5c4813e83319b1463db660077d860f61118bc15fa648368a3436cc60"
+        },
+        {
+          "path": "1.conv.bias.tensor",
+          "bytes": 2311,
+          "sha256": "3f37e7190a6fd3c193044dd2443edb70c77636bbe22ddef318e338df4111b006"
+        },
+        {
+          "path": "1.conv.weight.tensor",
+          "bytes": 7383,
+          "sha256": "256b4ce8af7673b4396b22ad9c0b5fc61b0e240eaffb30d7e43c55502af13a3b"
+        },
+        {
+          "path": "10.rnn.dn_weight_hh.tensor",
+          "bytes": 526599,
+          "sha256": "a83c4c5cb9076e0df4cbb5ab314d0738c373743369a192d569695a0d21a8603b"
+        },
+        {
+          "path": "10.rnn.dn_weight_ih.tensor",
+          "bytes": 526599,
+          "sha256": "b67d12e03bef0f312ccf9d3d0aadcce9fdf2e05e55137a13b61356ee1f0d895c"
+        },
+        {
+          "path": "10.rnn.up_bias_hh.tensor",
+          "bytes": 18679,
+          "sha256": "3287e4cf7465b6a130ff0de63aa4cc9c8e9ec048920474fe113fad4b36b1ba56"
+        },
+        {
+          "path": "10.rnn.up_bias_ih.tensor",
+          "bytes": 18679,
+          "sha256": "1e144654c8768cbbdef4cb27b6f0a815e271675053d594b7c830b1a8c79ab3b2"
+        },
+        {
+          "path": "10.rnn.up_weight_hh.tensor",
+          "bytes": 2099463,
+          "sha256": "9cbea0156747fbe3450589b56f0db0cd2ece73a9fe96e9ce07146f6d4c2985c4"
+        },
+        {
+          "path": "10.rnn.up_weight_ih.tensor",
+          "bytes": 2099463,
+          "sha256": "060af40d87fd8ddc24e7e78f06f5043c37d17f570860c1e89de88ef0b024a855"
+        },
+        {
+          "path": "11.linear.weight.tensor",
+          "bytes": 526575,
+          "sha256": "12fc994fbc8091eae5c177d2d3aa8b74150bb003669dbb48a3e5d15a522f600e"
+        },
+        {
+          "path": "12.linear.weight.tensor",
+          "bytes": 526575,
+          "sha256": "e9aec12176deca4622351e0219c8e23e7904422eae4f09b0e5e00b90207d02cc"
+        },
+        {
+          "path": "2.conv.bias.tensor",
+          "bytes": 6343,
+          "sha256": "e446513ea2519795892d6b26c4ec4574c01a85db43dba58161a6ae739851e69e"
+        },
+        {
+          "path": "2.conv.weight.tensor",
+          "bytes": 1902807,
+          "sha256": "568ef46218f81383eeeca33815b9403ac61c5809a57a95ecb6658a6d0069f9a1"
+        },
+        {
+          "path": "4.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "4e955e9f5375ea0648bded4a4f79d3742e3be30f38866799a625b1e568efe15b"
+        },
+        {
+          "path": "4.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "a6644b9d253ed21392482eaf38f61d0b6a00c966f24c1214f0263442463a58a5"
+        },
+        {
+          "path": "4.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "326b074d2b2d0d060589a4da11b71d0e67c0c01ebe9091ede19bc8f8202652d7"
+        },
+        {
+          "path": "4.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "3b6cfebe6a26cfccdcd769a007e886ccf9242b0185f716e2833cee914ce97523"
+        },
+        {
+          "path": "4.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "889dd704ef7da4bc683e50213c8d47a55912c335890d9bd123238d2a2b23f51b"
+        },
+        {
+          "path": "4.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "676d420ed112398bd21cf74c8c12ec27a197e921f4e62fe6cc65dcf0a1c39a0e"
+        },
+        {
+          "path": "5.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "9b73aff65c67a96c567099ae7898001db2e11c2a0c503f27f497c14147a309f3"
+        },
+        {
+          "path": "5.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "c200ee604eff97e64293ddce22790c2f427fca74204be80c1b3df49e3205411a"
+        },
+        {
+          "path": "5.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "1a454e54dfa77b66eaf3d68b26e9da62a816e0ff9b96bf7a44f02307578a1372"
+        },
+        {
+          "path": "5.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "4ebcd665a0dfd32da205443be99d4e3933694e9c4a7d6b1de2f008d9d305d156"
+        },
+        {
+          "path": "5.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "c820fc7d15c24a67d6ae890f0e6a6c454e097700095a22df89415c0063fb7cf7"
+        },
+        {
+          "path": "5.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "c71691a44b0a9aa297a97ed5e0bd043a81911436cc3df69846b092df129d8a29"
+        },
+        {
+          "path": "6.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "3f5079de29c0267106203d06f802b7069bd7e0103c5208f46a6d7a4316280834"
+        },
+        {
+          "path": "6.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "8014c7244ff2da7296e2e9246652b745a3f64ba80ee7829d204651c56890c069"
+        },
+        {
+          "path": "6.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "3a2120ee05a6db0d7ff389810a50092499975a66e26444f6d619956d9339b91f"
+        },
+        {
+          "path": "6.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "0da99264bc9f2a0de8ae94b6d2b222223b797d5f2fc8418f74bb4be576f3bd53"
+        },
+        {
+          "path": "6.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "cd07aad3cac54f45dbfef976fa2e11338ae72f5d882df13faa0f3c8de60c3705"
+        },
+        {
+          "path": "6.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "89add51c75679bc6ef42e8b9c544dcc8687aad9d35e1fbe20df524c613538279"
+        },
+        {
+          "path": "7.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "bd909daf1d15134fdabafc5b1fb16f77f7f715864e94796f22044d71128dd533"
+        },
+        {
+          "path": "7.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "5c3a69213226b169a996cad899732ced520cf323a928971b6c4f2de00cbdf550"
+        },
+        {
+          "path": "7.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "57bd60008a2c3685a35ec7a836c4b09d3b1ae55bb815cab0e2468e17664c9954"
+        },
+        {
+          "path": "7.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "c909b718a9e19f226dc2d2ed658aa3a34b70b1d715cc96b308f2e55559a6d840"
+        },
+        {
+          "path": "7.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "e37286b40a192c69fd9ee18d118d1104df00ad19230d31fd18bee0aed43875ee"
+        },
+        {
+          "path": "7.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "c3704ab94ae4204c6597a47b6d632a824dfa90ecd617ba696e8d0398360ef7f4"
+        },
+        {
+          "path": "8.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "28e0338b6dfb1dd145cbd28771394921c0ca475d009fe2bcb4a6a03edfdc87b8"
+        },
+        {
+          "path": "8.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "8743b6e8ed621267d244949a6b58eed444bde278d4072545ecda81299ea47ef7"
+        },
+        {
+          "path": "8.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "ae0ae88e05c25c0f90b1c6509558ea2991704eda53dfa721df1c1849b6d0c578"
+        },
+        {
+          "path": "8.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "ba32a25d3a3cfc0839fcb570128b29e51d60f522d2d67a725297db5cc282146b"
+        },
+        {
+          "path": "8.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "4765104f05e6236f431ca38366e469349ce8ee4dd87d8d66c7a532af6dbe385f"
+        },
+        {
+          "path": "8.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "a4a42aa9685c123141080daea995285af2c8c5ea0274f87e8f9577bf8b405bc9"
+        },
+        {
+          "path": "9.rnn.dn_weight_hh.tensor",
+          "bytes": 526591,
+          "sha256": "0a9f5cd6598c50cee15a115bfdb456b82e151e0228b35dd6c91d7aee84a4c6f9"
+        },
+        {
+          "path": "9.rnn.dn_weight_ih.tensor",
+          "bytes": 526591,
+          "sha256": "90d6a235182e869ae84ddf8c6a1e416cb3249bbf790934ccd158a7d6c3af6a56"
+        },
+        {
+          "path": "9.rnn.up_bias_hh.tensor",
+          "bytes": 18671,
+          "sha256": "fd8dd1585b880dbe21ffa916de5493d461129fc2819b76efaddd613797c084e1"
+        },
+        {
+          "path": "9.rnn.up_bias_ih.tensor",
+          "bytes": 18671,
+          "sha256": "b33235475c619388c361f79f89aa17dbc4746b95667648381c052e4d43b1ab46"
+        },
+        {
+          "path": "9.rnn.up_weight_hh.tensor",
+          "bytes": 2099455,
+          "sha256": "f3d52ac8795b1ccb17343b522e7970e90a17615c369e075b5bae995ba311be8a"
+        },
+        {
+          "path": "9.rnn.up_weight_ih.tensor",
+          "bytes": 2099455,
+          "sha256": "dc6fe2dc50d6d6e086da17ab58092b86694c03de6545875889307a38d4b6f3c6"
+        },
+        {
+          "path": "config.toml",
+          "bytes": 2059,
+          "sha256": "d8f1765c85dcd8388b7aab39d8780d69ce7be8f45dd58ee941fa717d5ca82830"
+        }
+      ],
+      "long_platform": "ont_direct_rna"
+    },
+    {
+      "name": "rna004_sup@v6.0.0",
+      "files": [
+        {
+          "path": "config.toml",
+          "bytes": 2038,
+          "sha256": "314e43b047752634919a652643c56986e4de3c0b6bce09927028a62d48af25df"
+        },
+        {
+          "path": "conv.0.conv.bias.tensor",
+          "bytes": 2543,
+          "sha256": "5a66a7056563da493fc515850d35d19fdf8bfd9ff4d3ce4c660f509016f2ffec"
+        },
+        {
+          "path": "conv.0.conv.weight.tensor",
+          "bytes": 3583,
+          "sha256": "71c8218104e6db27c77abe72d667b1841713c99d0f42f41e623ebb08d0cd2e27"
+        },
+        {
+          "path": "conv.1.conv.bias.tensor",
+          "bytes": 2543,
+          "sha256": "68d2079896a39d1ac2a4adfbbfe8b67172eb5f9a8c51c14b6b9ca3dad29a3a86"
+        },
+        {
+          "path": "conv.1.conv.weight.tensor",
+          "bytes": 84223,
+          "sha256": "6034872cfe69d9d292b3bc52b470beaabbfc20878adba1f799db59616bd3a173"
+        },
+        {
+          "path": "conv.2.conv.bias.tensor",
+          "bytes": 2799,
+          "sha256": "114260a8cc8d97cbb2a100d789c673d8e33e9b44c2279c52867db23c65aa224a"
+        },
+        {
+          "path": "conv.2.conv.weight.tensor",
+          "bytes": 297215,
+          "sha256": "f11c5edeb3fa0372a14881986598287a43324dd0c63eac4af893dc55e20e1ffa"
+        },
+        {
+          "path": "conv.3.conv.bias.tensor",
+          "bytes": 2799,
+          "sha256": "ce631fd310abdc3a6bc2761407a37da44ee290ef67cfb327c522639955ddd42f"
+        },
+        {
+          "path": "conv.3.conv.weight.tensor",
+          "bytes": 592127,
+          "sha256": "2020eb405eeb902d19899bb2d64f41413c1b43442c71046c63e46c38a83e462e"
+        },
+        {
+          "path": "conv.4.conv.bias.tensor",
+          "bytes": 4335,
+          "sha256": "de28d738e08536b829d588f1cb9bbf62b6ddef9564601444a9b80f76480a7fc9"
+        },
+        {
+          "path": "conv.4.conv.weight.tensor",
+          "bytes": 1313023,
+          "sha256": "70005f55391f0cda65711add45e14084c0006e228af93af067a2b23ced4a85a4"
+        },
+        {
+          "path": "crf.linear.weight.tensor",
+          "bytes": 8390903,
+          "sha256": "4f4ece35c90d22fef2129d26d3b36a686ebf687cc42df4588134416994ae3bb1"
+        },
+        {
+          "path": "transformer_encoder.0.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "e5663a87e36398d286c024d633995ca4dba05c3df2f2101d330b469925c314c0"
+        },
+        {
+          "path": "transformer_encoder.0.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "9b1ce82469bb38bfde2e5cb81c125ffadcfe6b88302f04e6388655cbf42f3b77"
+        },
+        {
+          "path": "transformer_encoder.0.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "fe3d689208593973eec868024a338a105878214fac34309b993641df1606ec54"
+        },
+        {
+          "path": "transformer_encoder.0.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "03d6cfdac71d23652aa29fb50b1f86cbba05387cfe02c93c7a138ca124f7331b"
+        },
+        {
+          "path": "transformer_encoder.0.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "bb65294c974eab8226bc009fb0e6c2380e2d06916bacb8dd594bf293d7a0d04d"
+        },
+        {
+          "path": "transformer_encoder.0.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "4641dd60345bf563a014a60a37c37386b0dc897501ca154fbf7f5339bf5eb4f9"
+        },
+        {
+          "path": "transformer_encoder.0.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "1240e73e5edbb9f65cad75dbcd178317eb87204a20c64987b9099515bf0a4683"
+        },
+        {
+          "path": "transformer_encoder.0.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "55051b3f9be6d070bc2038c8cd0ae55ac2ba82d884f49a1e95555a845290bc9e"
+        },
+        {
+          "path": "transformer_encoder.1.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "f7534c206d1847d75db27a0f6207ac174da256a3355f6ae073177588adedcc40"
+        },
+        {
+          "path": "transformer_encoder.1.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "555862e271981b96a8fc6c83afb3371bfb69e548b87380421d617af7c8e90431"
+        },
+        {
+          "path": "transformer_encoder.1.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "bfd333f0ebfd386068228c0fa99cf6a8c9552f78655dcac5cb2b2af4525b52eb"
+        },
+        {
+          "path": "transformer_encoder.1.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "78b7af1c2bc217bd901202840f1d212d34ce4c5ae17ba992cfdee00dc1532c4f"
+        },
+        {
+          "path": "transformer_encoder.1.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "f1091ccf0d78bbb1ded5deb4abd7b69b863810b16a33de295dc65b01b8a95a80"
+        },
+        {
+          "path": "transformer_encoder.1.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "e1533f89d095ebf13bb0b2dd259b9a599ecaf88ffc739f760015e96a18e50621"
+        },
+        {
+          "path": "transformer_encoder.1.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "b1e03b32a03d11894aeaa39105740ac280b7a6211ba5c61b28409d3c8fbad9f2"
+        },
+        {
+          "path": "transformer_encoder.1.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "f3cdf29c4d18d4be3bfeb563dc26a62d9e370b62f245fa5f3a243b9205710891"
+        },
+        {
+          "path": "transformer_encoder.10.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "1df1e20f20238dd87127c8dcc3b52b953a7f431aeb23fde626d6df058e6b90a1"
+        },
+        {
+          "path": "transformer_encoder.10.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "53a4d0ffd84d95ccb58cb362492579f3d908a4b4cb0c9f61d2c566c0723b225a"
+        },
+        {
+          "path": "transformer_encoder.10.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "3c117c49ffeeff2c881e8cf79bac943c837090e5d1c83ae3b4b06099009e8762"
+        },
+        {
+          "path": "transformer_encoder.10.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "edf849cbde8b1261ebb0de14eea9e7eb251382e27fef12c6a95f486907b7c12d"
+        },
+        {
+          "path": "transformer_encoder.10.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "38edfdecdfeb95719ab37e70059f3fc21831c44188868f319e3e62f94d05d3ec"
+        },
+        {
+          "path": "transformer_encoder.10.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "c8e125cb77b60e17dbcc9b929c051cea08bac7960c33ae12c158fec637ca8f23"
+        },
+        {
+          "path": "transformer_encoder.10.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "a35850ab2681fd211354323fe7ae11a11152576579481d09c1fe2f6fa26b0c83"
+        },
+        {
+          "path": "transformer_encoder.10.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "eba8e11dea10c7d040e09c1194d2b79df1140dd129a203b703f1046d93121bef"
+        },
+        {
+          "path": "transformer_encoder.11.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "342b14102bfa51bee3824dcf7aa188dd41911f5904d67584c11190a28311b537"
+        },
+        {
+          "path": "transformer_encoder.11.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "57b988077b57e01773e216229efe0d549659f364e731b9ba87ac6e1a01652979"
+        },
+        {
+          "path": "transformer_encoder.11.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "fd15754d54c8a24a5ab29f54240d8d01373c2e46df9fc945eed64fc1ff8e4f46"
+        },
+        {
+          "path": "transformer_encoder.11.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "8c8f14210fed62949ff3950d582a744f085f0588adc449324945c9a7471ee98a"
+        },
+        {
+          "path": "transformer_encoder.11.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "4b85e901b1fd9b3858e95e7b1c00fc86cbc9a52d3030c918b7683778b5344e73"
+        },
+        {
+          "path": "transformer_encoder.11.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "a6e1167acc391fc3d316bf66b1b146d2b835532dba2ad2476ccf61a9894547b5"
+        },
+        {
+          "path": "transformer_encoder.11.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "dc0e9afbd0988adbf8121805cc74af96c50669f0e62172ae4c181087ee8801d3"
+        },
+        {
+          "path": "transformer_encoder.11.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "ecd448eebff3e97b7262680ea461eac1430cab4169c6ad0ff2d78336fd42e28a"
+        },
+        {
+          "path": "transformer_encoder.12.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "0bc071442634c5b9be6279f3b50146386bfe0b0685cc4a3074aa0b4a59eed744"
+        },
+        {
+          "path": "transformer_encoder.12.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "6619326f6a5c8fbfd45b7d910aa2f3103af1d380c1124ee8b66c8f3bbe98eed7"
+        },
+        {
+          "path": "transformer_encoder.12.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "f9e968229dc5145b0c54b27ca5e424012855ff2741f5113648d13778fef0044b"
+        },
+        {
+          "path": "transformer_encoder.12.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "8662953c556fbab55edff563c9edd9b3e2845b9faef6961477304899af10ce53"
+        },
+        {
+          "path": "transformer_encoder.12.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "8de070788b9d72b2de960a98d0de4329c481e89d059c5aac89334bb9be6b4bfe"
+        },
+        {
+          "path": "transformer_encoder.12.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "ed50c2e3aef474a524cdf08db20dd3cfb3f544c3c65ec74ad17a61aa7f4371a0"
+        },
+        {
+          "path": "transformer_encoder.12.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "e8be0c05e042be324b514ad757eca98860e4a238158b5cd5df9db888c3af6b4b"
+        },
+        {
+          "path": "transformer_encoder.12.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "d40215643dd32764474468185ace8ce69d93f0887831db665143797ab9e0f83f"
+        },
+        {
+          "path": "transformer_encoder.13.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "4606d234fb0c45d171363a12b95b8183b48ac13ef97bd09cbbe17efcc2a7673f"
+        },
+        {
+          "path": "transformer_encoder.13.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "5a3b9fc9a40c658f49d6ed0067451c5f5f86ed1b0a4ff97e91771a272e07f892"
+        },
+        {
+          "path": "transformer_encoder.13.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "bdf99b0a31058b918167f3d215ca7ea1088782d18a0397f85a319c5b350c1168"
+        },
+        {
+          "path": "transformer_encoder.13.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "aef6c65214679ba09d2ed1dd4d2b505fef68688082ad0067b27e1c390bdbd3e0"
+        },
+        {
+          "path": "transformer_encoder.13.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "9ae2d5748760cef273d750e41ac763424b2cb9728f17cfd880fbcd4b0b5bfe3a"
+        },
+        {
+          "path": "transformer_encoder.13.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "8961adeb1676bcd597589ef1d07a5e572f3b32c39446570a24f1c060ef00b0f1"
+        },
+        {
+          "path": "transformer_encoder.13.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "d717091f7a772a73ca19e8ac2e620f613c113081ea257d93031f711a27895fe3"
+        },
+        {
+          "path": "transformer_encoder.13.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "9aaf6abe7a96d2ae8710825fe7a2199f8325a8903fe61ec8c0a0d3c6f70d3660"
+        },
+        {
+          "path": "transformer_encoder.14.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "155c8a26153ed66b159266ae2eaef9c41cfe6bd88eb0ac7685a88c9a8c36e131"
+        },
+        {
+          "path": "transformer_encoder.14.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "b4c208cd33c080b2a4a5e56a3de5c26e4b4d491ec45967266179b7d91ab3335e"
+        },
+        {
+          "path": "transformer_encoder.14.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "574febfb8cde4bdbc53fb202827f4f6c7ceb54a6978640fd4156a8da21005720"
+        },
+        {
+          "path": "transformer_encoder.14.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "e75436080df70e75ce941ebf73185991cb4015aa576c546ebc3573e77247209d"
+        },
+        {
+          "path": "transformer_encoder.14.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "a6978546a7c0e7a7289039d21413e8538ad6ab7fa33aa1c47f36ed0d801967f1"
+        },
+        {
+          "path": "transformer_encoder.14.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "f58a36db7226ce211dd9dc70ab72cc033ac494eff36de46eda301ca53d84f117"
+        },
+        {
+          "path": "transformer_encoder.14.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "aec6c030e56262ce952b14a5f446b9d196eceadd12c33d8aafbee29faaabb42f"
+        },
+        {
+          "path": "transformer_encoder.14.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "d63ebf031848c903328b2c865df3dc4352d6edacc36c7feb457810eaf0db9e3b"
+        },
+        {
+          "path": "transformer_encoder.15.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "ea4b017bba5e2d68edb2d50195fb52f71e0f10410fa25c35ee90764e0d871025"
+        },
+        {
+          "path": "transformer_encoder.15.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "166b45e1064e271c230e745b45d64c9c04760cbf890af29b0d7ba51139028b05"
+        },
+        {
+          "path": "transformer_encoder.15.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "08b7b403937896cc3522e4c9a828aa54e25407210594f4b84d293461eea018be"
+        },
+        {
+          "path": "transformer_encoder.15.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "d22db805a06ec8ede3548f0d915fe05260e30c02f3922d206a1eb27d8af6ec02"
+        },
+        {
+          "path": "transformer_encoder.15.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "dc5b3b4d24f564fb31fd3d31389afdd754a08989095ec2a294b0dafce74f426b"
+        },
+        {
+          "path": "transformer_encoder.15.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "b72d2af8d78068cb8c8ef1935586e349c1f5b339a827ca684029fe10b0e10b49"
+        },
+        {
+          "path": "transformer_encoder.15.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "eef68441f3a409eddde4432b1189961e6c1fef682cecae27d4140287cddc96a4"
+        },
+        {
+          "path": "transformer_encoder.15.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "b7894e25323abc19a18adf32529abea8d67b0482723d96dcf85bb6044eddc97e"
+        },
+        {
+          "path": "transformer_encoder.16.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "6501a518c91b20674836c588974783e1cfe2de9914061cdc6cce6646ee814394"
+        },
+        {
+          "path": "transformer_encoder.16.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "be2c4da5b785151eea55fa83da66682cef169d7cb2d8693fe86adaac34c6107a"
+        },
+        {
+          "path": "transformer_encoder.16.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "9a2bac5b6bdbeccbc6c8004821d6b8d4d4b017e86ec17151354ec9b690ea9397"
+        },
+        {
+          "path": "transformer_encoder.16.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "0840594302a58db7ce6d442daf575a13d473d9f2dd5b49a8dd2cd2e952f2c233"
+        },
+        {
+          "path": "transformer_encoder.16.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "427aeae89dfe2fb48fbb047c5f8622523a83ea41d2b1f003b719c3b8b6bd543f"
+        },
+        {
+          "path": "transformer_encoder.16.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "81e78f91ab576e4538fdae872108885ac63bd46045075dff65954de1ccf777af"
+        },
+        {
+          "path": "transformer_encoder.16.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "833956e1d3680981ebea52c87b1783a61bffa47d0da3f57399f4446d4fd676cf"
+        },
+        {
+          "path": "transformer_encoder.16.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "b2a3c8b04aa79a5713118f7f80610323b12760e0596cf2795c8a5ae5ce5dc08a"
+        },
+        {
+          "path": "transformer_encoder.17.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "1ce84fb4788de748d1520d2accbe33cd65bd54243763377273fa3bfea16baea9"
+        },
+        {
+          "path": "transformer_encoder.17.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "fcf270d35056a9fb6c12f6927de9bd425a98e7f1d1b2276aa5885150ca6dd211"
+        },
+        {
+          "path": "transformer_encoder.17.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "aa703701caa249dfb086660012df0b8160be45b6878478d7dc6b4a803d7b402f"
+        },
+        {
+          "path": "transformer_encoder.17.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "542b7d5627cb74b1475e4181c83cbc6a42422e0fded973d427abaa296b0679ca"
+        },
+        {
+          "path": "transformer_encoder.17.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "07bd3098c91e74eb2e6f38b078e3a3d72b319de82c9182685e975daae775b0bc"
+        },
+        {
+          "path": "transformer_encoder.17.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "a6f6c9972432f1b0206f827fc161a3cdb0c87f7493cc2f5a32e5c331b3307218"
+        },
+        {
+          "path": "transformer_encoder.17.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "0c6fe465d8551991db9cd472557f77871b2e343c34bbb14a2c86f615d3694353"
+        },
+        {
+          "path": "transformer_encoder.17.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "c7431223eb413c67c7bfa9fc7ba5efea228e129b1e6b21685b87ef3e6a061df7"
+        },
+        {
+          "path": "transformer_encoder.18.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "bb8a136876cdbb7db384af736ce909bf42c68cdfb57ac91fe87253aefa9f5418"
+        },
+        {
+          "path": "transformer_encoder.18.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "d36c589afbeea3053412e21c8f7a7c259ab109712384a8c01479aecb3acf6a9b"
+        },
+        {
+          "path": "transformer_encoder.18.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "c314f53ce247ef05739df2ab6bed0ad825cb145ae24ec8ff243c0c2bd5cefe88"
+        },
+        {
+          "path": "transformer_encoder.18.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "41ade1992c636a20ae2b411b0efac354c3827dcd050b6baa0148ead78b54271e"
+        },
+        {
+          "path": "transformer_encoder.18.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "7e17437d2193466687ab77b5150f32a7797026e523c25918114618b8aca37367"
+        },
+        {
+          "path": "transformer_encoder.18.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "fd6442b8de6fee5d6fcff4800b97a3d753c9dce753bddf3b4df5acf44ca7533b"
+        },
+        {
+          "path": "transformer_encoder.18.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "4617b6c9016085c145dcddd2fb5c4d5b004cd9a703425276397954a1572f634d"
+        },
+        {
+          "path": "transformer_encoder.18.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "60d2d8318bdb9207df906d3caee895246f95c2138220a668bded894e9af0c1b1"
+        },
+        {
+          "path": "transformer_encoder.19.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "0c048c8836817fd94a6ad23a43e00c5000c34c243a519cebe4f278a0593b593a"
+        },
+        {
+          "path": "transformer_encoder.19.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "c36504d94679e4f264d259856738f4c3f5e06c88baccc8d76d5fc3aa1844b581"
+        },
+        {
+          "path": "transformer_encoder.19.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "81a0657b454fafb721d777abb733ce425cc7421769a6ee5129230ae023ccef35"
+        },
+        {
+          "path": "transformer_encoder.19.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "7bea8a3dcdc40750c093575ff117897912bdac5905c29eb12606941cd8891645"
+        },
+        {
+          "path": "transformer_encoder.19.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "72792eda259824e39edf1ee85ef2b33a3e33c45e91789174bcb9cbe93fa33c00"
+        },
+        {
+          "path": "transformer_encoder.19.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "60002a2172193fc024d442792c0ac271418474a5927bc6f3a28e889013035be0"
+        },
+        {
+          "path": "transformer_encoder.19.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "8430c91a75bd679bf89c83ac89582daaccd3948912fddcb9705f5f2ba0ec8b24"
+        },
+        {
+          "path": "transformer_encoder.19.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "99b105e6110ae0c1b90a1e54342c916447d1dc3d6b3dadd28999a04e31fa047f"
+        },
+        {
+          "path": "transformer_encoder.2.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "d2a079801ff9d4e0f42e2d5181a96dcd7dcc029ce90fe426da5432f8284f9a57"
+        },
+        {
+          "path": "transformer_encoder.2.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "622b074dc2e9456a8a33c07d3a9c05efd0a597fbc5c3b17d063390d61f044ceb"
+        },
+        {
+          "path": "transformer_encoder.2.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "b31a59b2960a7c27cfac3b5b73876d738d5f30779d92687a75faf97f4621607b"
+        },
+        {
+          "path": "transformer_encoder.2.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "7e2f30b0af4358bfd3ac0b2386f5f8f0052f06d1662faf844757ce160b3aa78c"
+        },
+        {
+          "path": "transformer_encoder.2.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "0606272b16521ac27e387ae3b96ac9fec76fb2b845d4228bce2e8504f5fec0a2"
+        },
+        {
+          "path": "transformer_encoder.2.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "38da92760d6890d441dfeaef094aa84be03c69b3e93d089b6b4a38cfcb87370c"
+        },
+        {
+          "path": "transformer_encoder.2.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "a29f649607a0d937653de03f89580a5be6aed9c7c49dd827e3b9d7893a43ac88"
+        },
+        {
+          "path": "transformer_encoder.2.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "a077f576af83248b57cd78cca5c9a736ea4af957116cd4d831636ca312a1b832"
+        },
+        {
+          "path": "transformer_encoder.20.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "b5db86c32ee583086eb06062ae0e7175d495b183a4c1e5a5f8e67d7a7566cec9"
+        },
+        {
+          "path": "transformer_encoder.20.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "e69926cad47ea1220935b72a37cab3bcae3ce24a954c51b25420c3bc262100b3"
+        },
+        {
+          "path": "transformer_encoder.20.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "bd98746d0b2a79ca28e2bc8f179407ca7ff8c875a697063c8ac1cb31cf06fba0"
+        },
+        {
+          "path": "transformer_encoder.20.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "354468f7c26d71729e2c12addd26f5517561301c12503e81c7eba02468a2103c"
+        },
+        {
+          "path": "transformer_encoder.20.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "9be5124bbf77ee2eeff0f58fcef1c3a39f3e33db782e593b1a20126a7bd64dbb"
+        },
+        {
+          "path": "transformer_encoder.20.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "632f499904edd74be420544f492a6fd1d78705250be94e26a9dd2c79ce67647b"
+        },
+        {
+          "path": "transformer_encoder.20.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "751e01248030e63719b02113884f52e4c417522cd7571b8905c603fe4a13c0b4"
+        },
+        {
+          "path": "transformer_encoder.20.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "2908602597eff6fa95ee634de921f29daed2345f53c08375e0826a27ef87d06c"
+        },
+        {
+          "path": "transformer_encoder.21.deepnorm_alpha.tensor",
+          "bytes": 2647,
+          "sha256": "ca6ea3de9d5b5b7e465c8c245471af637ed02835f89cda7b7ca9564529ebf882"
+        },
+        {
+          "path": "transformer_encoder.21.ff.fc1.weight.tensor",
+          "bytes": 8391247,
+          "sha256": "8a4c1a709fbba75becde705f9dd12c5e2d7a6bec3719a104b4ba8781f149b60d"
+        },
+        {
+          "path": "transformer_encoder.21.ff.fc2.weight.tensor",
+          "bytes": 4196943,
+          "sha256": "ce99795ddc17fb9540f33d24c506dad8c5a8b3aa838496ae51af18420b0eca8c"
+        },
+        {
+          "path": "transformer_encoder.21.norm1.weight.tensor",
+          "bytes": 4615,
+          "sha256": "bd7301ede21aeb1a3966cf1828434441bc890eb37a68422a68c1bb742de8bcfb"
+        },
+        {
+          "path": "transformer_encoder.21.norm2.weight.tensor",
+          "bytes": 4615,
+          "sha256": "ae72df25d0283c3f1ec7b38f6bcdd918d7bb344bf085d1596015ec63f34cd5bd"
+        },
+        {
+          "path": "transformer_encoder.21.self_attn.out_proj.bias.tensor",
+          "bytes": 4767,
+          "sha256": "ac77d358fa5f342d748091965d61885ade9e82c50f505dea48cdc70ed6cb191c"
+        },
+        {
+          "path": "transformer_encoder.21.self_attn.out_proj.weight.tensor",
+          "bytes": 1051375,
+          "sha256": "95f2658d1a5db8ffa8b63a6ba05e7b52e186d758bf317348d8d8413415152841"
+        },
+        {
+          "path": "transformer_encoder.21.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148495,
+          "sha256": "a40c443c67365885c9c36612cf9afb6e81f21bed687efece4d0e400a85c38230"
+        },
+        {
+          "path": "transformer_encoder.3.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "416e90559a8c6b91d239024157853790126de34c4da078f95667841a790144f7"
+        },
+        {
+          "path": "transformer_encoder.3.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "896a04cbcc05b08326dec375a83193271d963c71db8c8591c091b23e1e3f72db"
+        },
+        {
+          "path": "transformer_encoder.3.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "f3ea08f7318a1d7165f2030fdf5dd9d0aad3c26665eb5cdaf8285e5bb811b440"
+        },
+        {
+          "path": "transformer_encoder.3.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "3bf101d93771a56e3ce85f60a0b6b9d08a27bdf6b995a4282ceeeb1a7f44e6a4"
+        },
+        {
+          "path": "transformer_encoder.3.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "e8dc67077e977f3930521577be2a62b4cebb843ad6ef746735bab31998265e57"
+        },
+        {
+          "path": "transformer_encoder.3.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "8dd3eceb567a5a3d7623e1a4a0a0b051cecdc9b2385c0e4ac8b97228f8efb399"
+        },
+        {
+          "path": "transformer_encoder.3.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "0c4153cefa640e1a8b010fedb38312d77a5bb82d6ce8c2852f9db9c4eaff65d0"
+        },
+        {
+          "path": "transformer_encoder.3.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "b4c1aecb9b0abde4157839dae8c86dd9abd43b570d01c2fca4e91b938d19725a"
+        },
+        {
+          "path": "transformer_encoder.4.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "43cddbea5cb46ef236ec63477c086f1e2265f963dd2a8d505d50819df5f49e4f"
+        },
+        {
+          "path": "transformer_encoder.4.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "0bd1b708434fb87d34e7f045fed92e873a1966dc4a3e5b21afaf498deb031ab4"
+        },
+        {
+          "path": "transformer_encoder.4.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "d2b15f02f79892c5a79f4c5eaa6b02ae25234361219f73d5f28b094bf8e8718f"
+        },
+        {
+          "path": "transformer_encoder.4.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "24917cf03c049cf4d6f382ea968d3de220f00139ef2012cb57806c9991e3f9bd"
+        },
+        {
+          "path": "transformer_encoder.4.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "6bfa1dbb58f75de41d5bdfad19c4bf3003b48c1ea6ee19b136b40ceaf8f5edb7"
+        },
+        {
+          "path": "transformer_encoder.4.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "5041cd2ab47cf1c17b65516c7d6961093be3528d5f37ab416bb064b76521cc2f"
+        },
+        {
+          "path": "transformer_encoder.4.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "c243f5683eb263ac64ca6058f2f7d57a6e1628fb5967c4d4abe70f6cba7de77e"
+        },
+        {
+          "path": "transformer_encoder.4.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "6311f7e524cfaf6b913e5a60142df5d715dde43d29777acc44b92671d675ef97"
+        },
+        {
+          "path": "transformer_encoder.5.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "33b7ccd5a9c6a99bdd1b3a3da6a455ba7896107e52fb62cbd394b1d2bb3853c2"
+        },
+        {
+          "path": "transformer_encoder.5.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "a72e5a67584eff53cd7f3f8e71f96227bba667ceadc10d27da5c29e2c2505b6b"
+        },
+        {
+          "path": "transformer_encoder.5.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "4e2aa93c11f4df5d4998e61a5c720f66b508ce6d52af3507e02a9959c693a7e4"
+        },
+        {
+          "path": "transformer_encoder.5.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "0445ecb62a85f5a9f24c15e2c3b30b213e870b141f0cd89d34b2d084cbdfca7a"
+        },
+        {
+          "path": "transformer_encoder.5.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "34cc2eb705341d72d438571b86efd2a94c99358bd68301fb13e355032c5d7ae3"
+        },
+        {
+          "path": "transformer_encoder.5.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "a5415d8cc68c4c8b48828ecdd9339c879053eb0c1b76d6ea6ff6d95b239e7e34"
+        },
+        {
+          "path": "transformer_encoder.5.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "28c3244bfa33c1a37307cede29c73d744daa6ecc626266626e993af2be00a7ec"
+        },
+        {
+          "path": "transformer_encoder.5.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "84bc211df1d1b8a718356597b7152e645e5c6bd01081ec49a45f371453843067"
+        },
+        {
+          "path": "transformer_encoder.6.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "11de93033938d8efc19f744c4588018223cb104985490f34d9e5487bb57f813f"
+        },
+        {
+          "path": "transformer_encoder.6.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "223b9d5a46e32b5885c4dafdbc7f1ab606ebe23020b9242895556cf91640c1a5"
+        },
+        {
+          "path": "transformer_encoder.6.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "d6aef5a5108e18cb85d0e7a4bd812be216fdfddf54c7565e0e73797caa8f9e3f"
+        },
+        {
+          "path": "transformer_encoder.6.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "54167b3c8e7aa380e3e79cd957e5555e190b25b1e48a0f0c565ee49e99eca14a"
+        },
+        {
+          "path": "transformer_encoder.6.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "4886c40207470f3f88261715b4820c4e9d060fd17d753a3824a8f2c1788b3ed1"
+        },
+        {
+          "path": "transformer_encoder.6.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "c2882cdc9ea9a526024a8375c60aa5c35f15cf1ba928f26d7edd0333bf7206d7"
+        },
+        {
+          "path": "transformer_encoder.6.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "23dbd0881d6361b95546e269298745302b370f831dd4b866c84737acd437ffb4"
+        },
+        {
+          "path": "transformer_encoder.6.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "1da23730b8e4e60ef1b678845bcaf8b37112d2eb29b2065e44bf61b5c2377c4a"
+        },
+        {
+          "path": "transformer_encoder.7.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "8710f20d000568f91bf122553b38c5cc56dd8bd82c898ffca80441430912f8ae"
+        },
+        {
+          "path": "transformer_encoder.7.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "8b5189538bb0862b5129bf4d26fe35e87c900d736f16d5ca58efee7d6e7fc31f"
+        },
+        {
+          "path": "transformer_encoder.7.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "a585bc2fc29a5dea5bbc01fafddab965cc6d46c5c7daadd74c89655a38bb072d"
+        },
+        {
+          "path": "transformer_encoder.7.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "28d0ab0df446515ed3b652d41f80a340597ca3d438a2709eaac81064faf5243b"
+        },
+        {
+          "path": "transformer_encoder.7.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "3bb0936be7fab725cd34d62f8aa09470a26c26774dbe8f055b2c614b2c84ee6f"
+        },
+        {
+          "path": "transformer_encoder.7.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "7debe70b50b7ac7561c5464f6a2caea0f8152cd730cf66bb5908ce2153a19d59"
+        },
+        {
+          "path": "transformer_encoder.7.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "cf441e4319cfe93271047d4839e06964d952e36055dd9cdc787d42af2f006ac4"
+        },
+        {
+          "path": "transformer_encoder.7.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "601fa6458148e01c6f3615a9d4b0586bec4929829eff03352b5e4e599562a48b"
+        },
+        {
+          "path": "transformer_encoder.8.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "862c6243feae2daafc3fa67f12e0d93c507306e2b7171afb6b48722e21b8ca73"
+        },
+        {
+          "path": "transformer_encoder.8.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "306b83c757e07fad360082b2e4ec69274a77b0ae903f591e2a5d16c62bbcfdcd"
+        },
+        {
+          "path": "transformer_encoder.8.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "7eff1ebe8d4e4b893d11bd78cac633db3e9afd4656b2888b2c87546b2c44b998"
+        },
+        {
+          "path": "transformer_encoder.8.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "cb3e8c162035f0e0890b917cd7ba98480b8e42986fdd07cda8d3c5cf112a6f4f"
+        },
+        {
+          "path": "transformer_encoder.8.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "d36509989ae953e46df5555a0efc798111741a8b3c952da5dbcc67c876025063"
+        },
+        {
+          "path": "transformer_encoder.8.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "e6ef8e91dd1c749579a12cff1f2aa0a5a6fa8831e8daad18b073e04564e4c6f8"
+        },
+        {
+          "path": "transformer_encoder.8.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "07480058419840bbbbc672744a26e56aee9eecdccc0b6d7dd4130d5408c017e0"
+        },
+        {
+          "path": "transformer_encoder.8.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "c243953d77928ef54193bbfc4db6eb0b807245b82a9ca69e1e186d74de086954"
+        },
+        {
+          "path": "transformer_encoder.9.deepnorm_alpha.tensor",
+          "bytes": 2639,
+          "sha256": "4535746537da99f105c1686e8a51c2d8294fe93c3fa5dbb46effa587d9c4da96"
+        },
+        {
+          "path": "transformer_encoder.9.ff.fc1.weight.tensor",
+          "bytes": 8391175,
+          "sha256": "36ddb6adc768faa04336d8231294ad097e715b2ba50ec375cf039389a93aa572"
+        },
+        {
+          "path": "transformer_encoder.9.ff.fc2.weight.tensor",
+          "bytes": 4196871,
+          "sha256": "8755e026a74cc9a924b706485730f0846f98ebdec995c68dee4e6e7e96a8c23d"
+        },
+        {
+          "path": "transformer_encoder.9.norm1.weight.tensor",
+          "bytes": 4607,
+          "sha256": "45743728fe99747c9b3f7e18e6f1255ccb869984826f3719cea21d06f6e14387"
+        },
+        {
+          "path": "transformer_encoder.9.norm2.weight.tensor",
+          "bytes": 4607,
+          "sha256": "86de6192ad20792d7467f84ac9a11a5044df11ff6302fb517252d8fce27d5013"
+        },
+        {
+          "path": "transformer_encoder.9.self_attn.out_proj.bias.tensor",
+          "bytes": 4759,
+          "sha256": "d794c346531d48391f6430f5cb834b91ecd4bbb2254e629fed2498ba4d2ef20d"
+        },
+        {
+          "path": "transformer_encoder.9.self_attn.out_proj.weight.tensor",
+          "bytes": 1051367,
+          "sha256": "9100f5f0cf19c174ae9e019ac8301e9f4b6b67a7fc4968455b29b722428a7622"
+        },
+        {
+          "path": "transformer_encoder.9.self_attn.Wqkv.weight.tensor",
+          "bytes": 3148487,
+          "sha256": "bd919f0d073fbcef67a29c3eac0bd7def4d086df63867eba0178f49eeb4298cb"
+        },
+        {
+          "path": "upsample.linear.bias.tensor",
+          "bytes": 6415,
+          "sha256": "79f615f263a276dcd5c3e745728d618c13c9e3eb35d366f5690b15125f2bbd00"
+        },
+        {
+          "path": "upsample.linear.weight.tensor",
+          "bytes": 2099487,
+          "sha256": "e442cc3a406bd0ad35f3e69277254c33a427ad1107938f3adecfedb7f7df6444"
+        }
+      ],
+      "long_platform": "ont_direct_rna"
+    }
+  ],
+  "qualified_scope": "ONT R10.4.1/E8.2/400bps 5kHz cDNA-compatible simplex signals; HAC6.0.0/SUP5.2.0 CUDA",
+  "fixture_limit": "Four genuine vendor regression reads, not a trusted biological accuracy benchmark",
+  "vendor_url": "https://cdn.oxfordnanoportal.com/software/analysis/dorado-2.1.2-win64.zip",
+  "vendor_archive_sha256": "1d79df4405ab33e0fd6b728711eb2638fa6c6af637e99c31b86ac65e9d8eb887",
+  "license_url": "https://github.com/nanoporetech/dorado/blob/release-v2.1/LICENCE.txt",
+  "vendor_software_included": false
+}

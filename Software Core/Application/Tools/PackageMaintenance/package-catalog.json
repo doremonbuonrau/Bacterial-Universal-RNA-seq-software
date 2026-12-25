@@ -1,0 +1,6828 @@
+{
+  "schema": 1,
+  "base_release": 490,
+  "packages": [
+    {
+      "environment": "opdetect-pipeline",
+      "name": "_openmp_mutex",
+      "version": "4.5",
+      "build": "20_gnu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "bedtools",
+      "version": "2.30.0",
+      "build": "h468198e_3",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "bzip2",
+      "version": "1.0.8",
+      "build": "hda65f42_9",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "c-ares",
+      "version": "1.34.8",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "ca-certificates",
+      "version": "2026.7.22",
+      "build": "hbd8a1cb_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "fastp",
+      "version": "0.23.4",
+      "build": "h125f33a_5",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "hisat2",
+      "version": "2.2.1",
+      "build": "h503566f_8",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "htslib",
+      "version": "1.21",
+      "build": "h5efdd21_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "isa-l",
+      "version": "2.32.1",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "keyutils",
+      "version": "1.6.3",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "krb5",
+      "version": "1.21.3",
+      "build": "h659f571_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "ld_impl_linux-64",
+      "version": "2.46.1",
+      "build": "bootstrap_ha15bf96_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libcurl",
+      "version": "8.8.0",
+      "build": "hca28451_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libdeflate",
+      "version": "1.25",
+      "build": "h17f619e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libedit",
+      "version": "3.1.20250104",
+      "build": "pl5321h7949ede_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libev",
+      "version": "4.33",
+      "build": "hd590300_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libffi",
+      "version": "3.7.0",
+      "build": "h3435931_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libgcc",
+      "version": "16.1.0",
+      "build": "ha9f2e26_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libgcc-ng",
+      "version": "16.1.0",
+      "build": "h69a702a_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libgomp",
+      "version": "16.1.0",
+      "build": "he0feb66_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libnghttp2",
+      "version": "1.58.0",
+      "build": "h47da74e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libnsl",
+      "version": "2.0.1",
+      "build": "hb9d3cd8_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libsqlite",
+      "version": "3.46.0",
+      "build": "hde9e2c9_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libssh2",
+      "version": "1.11.0",
+      "build": "h0841786_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libstdcxx",
+      "version": "16.1.0",
+      "build": "h934c35e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libstdcxx-ng",
+      "version": "16.1.0",
+      "build": "hdf11a46_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libuuid",
+      "version": "2.42.2",
+      "build": "h5347b49_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libxcrypt",
+      "version": "4.4.36",
+      "build": "hd590300_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libzlib",
+      "version": "1.2.13",
+      "build": "h4ab18f5_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "ncurses",
+      "version": "6.6",
+      "build": "hdb14827_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "openssl",
+      "version": "3.6.3",
+      "build": "h35e630c_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "packaging",
+      "version": "26.2",
+      "build": "pyhc364b38_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "perl",
+      "version": "5.32.1",
+      "build": "7_hd590300_perl5",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "pip",
+      "version": "26.2",
+      "build": "pyh8b19718_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "python",
+      "version": "3.10.14",
+      "build": "hd12c33a_0_cpython",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "readline",
+      "version": "8.3",
+      "build": "h853b02a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "samtools",
+      "version": "1.17",
+      "build": "hd87286a_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "setuptools",
+      "version": "83.0.0",
+      "build": "pyh332efcf_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tk",
+      "version": "8.6.13",
+      "build": "noxft_h4845f30_101",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tzdata",
+      "version": "2026c",
+      "build": "h151e31d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "wheel",
+      "version": "0.47.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "xz",
+      "version": "5.2.6",
+      "build": "h166bdaf_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "zlib",
+      "version": "1.2.13",
+      "build": "h4ab18f5_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "zstd",
+      "version": "1.5.6",
+      "build": "ha6fb4c9_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "opt_einsum",
+      "version": "3.4.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "grpcio",
+      "version": "1.83.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tensorflow",
+      "version": "2.19.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "markdown-it-py",
+      "version": "4.2.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "matplotlib",
+      "version": "3.10.3",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "pycparser",
+      "version": "3.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tensorflow-io-gcs-filesystem",
+      "version": "0.37.1",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "Pillow",
+      "version": "10.0.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tzdata",
+      "version": "2026.3",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "contourpy",
+      "version": "1.3.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "oauthlib",
+      "version": "3.3.1",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "keras",
+      "version": "3.9.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "six",
+      "version": "1.17.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "urllib3",
+      "version": "2.7.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "joblib",
+      "version": "1.5.3",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "libclang",
+      "version": "18.1.1",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "scipy",
+      "version": "1.11.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "packaging",
+      "version": "24.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "ml_dtypes",
+      "version": "0.5.4",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "absl-py",
+      "version": "2.5.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "lxml",
+      "version": "6.1.1",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "fonttools",
+      "version": "4.63.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "google-auth-oauthlib",
+      "version": "1.0.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "scikit-learn",
+      "version": "1.4.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "Werkzeug",
+      "version": "3.1.8",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "pytz",
+      "version": "2026.3.post1",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "gast",
+      "version": "0.7.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "cffi",
+      "version": "2.1.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "requests",
+      "version": "2.34.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "kiwisolver",
+      "version": "1.5.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "threadpoolctl",
+      "version": "3.6.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "h5py",
+      "version": "3.16.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "astunparse",
+      "version": "1.6.3",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "termcolor",
+      "version": "3.3.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "cycler",
+      "version": "0.12.1",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "charset-normalizer",
+      "version": "3.4.9",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tensorboard-data-server",
+      "version": "0.7.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "cryptography",
+      "version": "49.0.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "pandas",
+      "version": "2.1.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "google-pasta",
+      "version": "0.2.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "idna",
+      "version": "3.18",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "pyasn1_modules",
+      "version": "0.4.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "numpy",
+      "version": "1.26.4",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "Pygments",
+      "version": "2.20.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "python-docx",
+      "version": "1.1.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "certifi",
+      "version": "2026.7.22",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "protobuf",
+      "version": "4.25.9",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "pyparsing",
+      "version": "3.3.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "requests-oauthlib",
+      "version": "2.0.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "namex",
+      "version": "0.1.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tensorflow-estimator",
+      "version": "2.14.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "tensorboard",
+      "version": "2.19.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "google-auth",
+      "version": "2.56.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "rich",
+      "version": "15.0.0",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "optree",
+      "version": "0.19.1",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "pyasn1",
+      "version": "0.6.4",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "Markdown",
+      "version": "3.10.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "opdetect-pipeline",
+      "name": "wrapt",
+      "version": "1.14.2",
+      "provider": "pypi"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "_openmp_mutex",
+      "version": "4.5",
+      "build": "20_gnu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "_r-mutex",
+      "version": "1.0.1",
+      "build": "anacondar_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "argcomplete",
+      "version": "3.7.2",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "backports.zstd",
+      "version": "1.7.0",
+      "build": "py312h3f22e6b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "binutils_impl_linux-64",
+      "version": "2.46.1",
+      "build": "default_hfdba357_102",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "binutils_linux-64",
+      "version": "2.46.1",
+      "build": "default_h4852527_102",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-annotationdbi",
+      "version": "1.68.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-biobase",
+      "version": "2.66.0",
+      "build": "r44h3df3fcb_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-biocgenerics",
+      "version": "0.52.0",
+      "build": "r44hdfd78af_3",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-biocparallel",
+      "version": "1.40.0",
+      "build": "r44he5774e6_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-biostrings",
+      "version": "2.74.0",
+      "build": "r44h3df3fcb_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-cemitool",
+      "version": "1.30.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-clusterprofiler",
+      "version": "4.14.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-data-packages",
+      "version": "20260207",
+      "build": "hdfd78af_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-delayedarray",
+      "version": "0.32.0",
+      "build": "r44h3df3fcb_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-deseq2",
+      "version": "1.46.0",
+      "build": "r44he5774e6_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-dose",
+      "version": "4.0.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-edger",
+      "version": "4.4.0",
+      "build": "r44h3df3fcb_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-enrichplot",
+      "version": "1.26.1",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-fgsea",
+      "version": "1.32.2",
+      "build": "r44he5774e6_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-genie3",
+      "version": "1.28.0",
+      "build": "r44h3df3fcb_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-genomeinfodb",
+      "version": "1.42.0",
+      "build": "r44hdfd78af_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-genomeinfodbdata",
+      "version": "1.2.13",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-genomicranges",
+      "version": "1.58.0",
+      "build": "r44h3df3fcb_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-ggtree",
+      "version": "3.14.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-go.db",
+      "version": "3.20.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-gosemsim",
+      "version": "2.32.0",
+      "build": "r44he5774e6_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-graph",
+      "version": "1.84.0",
+      "build": "r44h3df3fcb_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-impute",
+      "version": "1.80.0",
+      "build": "r44h4d5c4aa_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-iranges",
+      "version": "2.40.0",
+      "build": "r44h3df3fcb_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-keggrest",
+      "version": "1.46.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-limma",
+      "version": "3.62.1",
+      "build": "r44h15a9599_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-matrixgenerics",
+      "version": "1.18.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-preprocesscore",
+      "version": "1.68.0",
+      "build": "r44h3df3fcb_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-qvalue",
+      "version": "2.38.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-s4arrays",
+      "version": "1.6.0",
+      "build": "r44h3df3fcb_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-s4vectors",
+      "version": "0.44.0",
+      "build": "r44h3df3fcb_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-sparsearray",
+      "version": "1.6.0",
+      "build": "r44h3df3fcb_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-summarizedexperiment",
+      "version": "1.36.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-topgo",
+      "version": "2.58.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-treeio",
+      "version": "1.30.0",
+      "build": "r44hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-ucsc.utils",
+      "version": "1.2.0",
+      "build": "r44h9ee0642_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-xvector",
+      "version": "0.46.0",
+      "build": "r44h15a9599_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bioconductor-zlibbioc",
+      "version": "1.52.0",
+      "build": "r44h3df3fcb_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "brotli-python",
+      "version": "1.2.0",
+      "build": "py312he9c40d5_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bwidget",
+      "version": "1.10.1",
+      "build": "ha770c72_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "bzip2",
+      "version": "1.0.8",
+      "build": "hda65f42_10",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "c-ares",
+      "version": "1.34.8",
+      "build": "h280c20c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "ca-certificates",
+      "version": "2026.7.22",
+      "build": "hbd8a1cb_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "cairo",
+      "version": "1.18.4",
+      "build": "he90730b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "cairocffi",
+      "version": "1.7.1",
+      "build": "pyhcf101f3_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "cairosvg",
+      "version": "2.9.1",
+      "build": "pyh5ded981_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "certifi",
+      "version": "2026.7.22",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "cffi",
+      "version": "2.1.1",
+      "build": "py312h703531f_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "charset-normalizer",
+      "version": "3.5.1",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "cssselect2",
+      "version": "0.9.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "curl",
+      "version": "8.21.0",
+      "build": "heca4667_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "diamond",
+      "version": "2.2.8",
+      "build": "he361c42_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "font-ttf-dejavu-sans-mono",
+      "version": "2.37",
+      "build": "hab24e00_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "font-ttf-inconsolata",
+      "version": "3.000",
+      "build": "h77eed37_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "font-ttf-source-code-pro",
+      "version": "2.038",
+      "build": "h77eed37_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "font-ttf-ubuntu",
+      "version": "0.83",
+      "build": "h77eed37_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "fontconfig",
+      "version": "2.18.3",
+      "build": "h4db4eae_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "fonts-conda-ecosystem",
+      "version": "1",
+      "build": "0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "fonts-conda-forge",
+      "version": "1",
+      "build": "hc364b38_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "fribidi",
+      "version": "1.0.16",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "gcc_impl_linux-64",
+      "version": "16.1.0",
+      "build": "h5fcb69b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "gcc_linux-64",
+      "version": "16.1.0",
+      "build": "h5fd2508_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "gfortran_impl_linux-64",
+      "version": "16.1.0",
+      "build": "h08e1a1a_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "glpk",
+      "version": "5.0",
+      "build": "h445213a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "gmp",
+      "version": "6.3.0",
+      "build": "hfd2156b_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "graphite2",
+      "version": "1.3.15",
+      "build": "h54a6638_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "gsl",
+      "version": "2.7",
+      "build": "he838d99_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "gxx_impl_linux-64",
+      "version": "16.1.0",
+      "build": "he33a5f8_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "gxx_linux-64",
+      "version": "16.1.0",
+      "build": "h5525346_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "h2",
+      "version": "4.4.1",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "hpack",
+      "version": "4.2.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "hyperframe",
+      "version": "6.1.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "icu",
+      "version": "78.3",
+      "build": "py310h44b86e0_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "idna",
+      "version": "3.19",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "jq",
+      "version": "1.8.2",
+      "build": "h280c20c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "kernel-headers_linux-64",
+      "version": "6.12.0",
+      "build": "he073ed8_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "keyutils",
+      "version": "1.6.3",
+      "build": "h7cc23a3_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "krb5",
+      "version": "1.22.2",
+      "build": "hbc21106_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "lcms2",
+      "version": "2.19.1",
+      "build": "h0c24ade_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "ld_impl_linux-64",
+      "version": "2.46.1",
+      "build": "default_hbd61a6d_102",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "lerc",
+      "version": "4.2.0",
+      "build": "hdb68285_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libblas",
+      "version": "3.11.0",
+      "build": "9_h4a7cf45_openblas",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libcblas",
+      "version": "3.11.0",
+      "build": "9_h0358290_openblas",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libcurl",
+      "version": "8.21.0",
+      "build": "heca4667_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libdeflate",
+      "version": "1.25",
+      "build": "hd45a770_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libedit",
+      "version": "3.1.20250104",
+      "build": "pl5321h373387f_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libev",
+      "version": "4.33",
+      "build": "h280c20c_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libexpat",
+      "version": "2.8.1",
+      "build": "hecca717_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libffi",
+      "version": "3.7.0",
+      "build": "h3435931_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libfreetype",
+      "version": "2.14.3",
+      "build": "ha770c72_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libfreetype6",
+      "version": "2.14.3",
+      "build": "h5e6c136_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libgcc",
+      "version": "16.1.0",
+      "build": "ha9f2e26_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libgcc-devel_linux-64",
+      "version": "16.1.0",
+      "build": "h59071f9_101",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libgcc-ng",
+      "version": "16.1.0",
+      "build": "h69a702a_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libgfortran",
+      "version": "16.1.0",
+      "build": "h69a702a_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libgfortran5",
+      "version": "16.1.0",
+      "build": "h79bb938_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libglib",
+      "version": "2.88.3",
+      "build": "h45c3219_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libgomp",
+      "version": "16.1.0",
+      "build": "he0feb66_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libharfbuzz",
+      "version": "14.3.0",
+      "build": "h17a8019_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libiconv",
+      "version": "1.18",
+      "build": "h3b78370_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libjpeg-turbo",
+      "version": "3.2.0",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "liblapack",
+      "version": "3.11.0",
+      "build": "9_h47877c9_openblas",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "liblzma",
+      "version": "5.8.3",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libnghttp2",
+      "version": "1.68.1",
+      "build": "h877daf1_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libnsl",
+      "version": "2.0.1",
+      "build": "hb9d3cd8_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libopenblas",
+      "version": "0.3.34",
+      "build": "pthreads_h94d23a6_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libpng",
+      "version": "1.6.58",
+      "build": "h922cc85_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libpsl",
+      "version": "0.23.1",
+      "build": "hf670292_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libpython",
+      "version": "3.12.14",
+      "build": "h0c77377_3_cpython",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libsanitizer",
+      "version": "16.1.0",
+      "build": "hf2715c6_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libsqlite",
+      "version": "3.53.4",
+      "build": "hf4e2dac_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libssh2",
+      "version": "1.11.1",
+      "build": "h6154650_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libstdcxx",
+      "version": "16.1.0",
+      "build": "h934c35e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libstdcxx-devel_linux-64",
+      "version": "16.1.0",
+      "build": "h41cdd0d_101",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libtiff",
+      "version": "4.7.2",
+      "build": "h9d88235_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libuuid",
+      "version": "2.42.4",
+      "build": "hcfc3c73_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libuv",
+      "version": "1.52.1",
+      "build": "h280c20c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libwebp-base",
+      "version": "1.6.0",
+      "build": "hd42ef1d_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libxcb",
+      "version": "1.17.0",
+      "build": "h8a09558_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libxcrypt",
+      "version": "4.4.38",
+      "build": "h280c20c_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libxml2-16",
+      "version": "2.15.3",
+      "build": "hca6bf5a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libxml2",
+      "version": "2.15.3",
+      "build": "h49c6c72_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "libzlib",
+      "version": "1.3.2",
+      "build": "h25fd6f3_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "make",
+      "version": "4.4.1",
+      "build": "hb03c661_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "narwhals",
+      "version": "2.24.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "ncurses",
+      "version": "6.6",
+      "build": "hdb14827_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "networkx",
+      "version": "3.7",
+      "build": "pyhc364b38_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "numpy",
+      "version": "2.5.3",
+      "build": "py312he827f4e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "oniguruma",
+      "version": "6.9.10",
+      "build": "h280c20c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "openjpeg",
+      "version": "2.5.4",
+      "build": "h55fea9a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "build": "py312hafd94c1_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "openssl",
+      "version": "3.6.4",
+      "build": "h781a0a9_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "packaging",
+      "version": "26.3",
+      "build": "pyhc364b38_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pandas",
+      "version": "3.0.6",
+      "build": "np2py312h91ec553_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pandoc",
+      "version": "3.10.2",
+      "build": "ha770c72_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pango",
+      "version": "1.58.2",
+      "build": "hda50119_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pcre2",
+      "version": "10.47",
+      "build": "haa7fec5_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pillow",
+      "version": "12.3.0",
+      "build": "py312h38079b3_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pip",
+      "version": "26.2.1",
+      "build": "pyh8b19718_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pixman",
+      "version": "0.46.4",
+      "build": "h54a6638_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "plotly",
+      "version": "7.1.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pthread-stubs",
+      "version": "0.4",
+      "build": "hb03c661_1003",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pycparser",
+      "version": "3.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pysocks",
+      "version": "1.7.1",
+      "build": "pyha55dd90_7",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "python",
+      "version": "3.12.14",
+      "build": "h5f976f7_3_cpython",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "build": "pyhe01879c_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "python_abi",
+      "version": "3.12",
+      "build": "8_cp312",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "build": "py312h8a5da7c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-abind",
+      "version": "1.4_8",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ape",
+      "version": "5.8_1",
+      "build": "r44h3704496_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-aplot",
+      "version": "0.3.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-askpass",
+      "version": "1.2.1",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-assertthat",
+      "version": "0.2.1",
+      "build": "r44hc72bb7e_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-backports",
+      "version": "1.5.1",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-base",
+      "version": "4.4.3",
+      "build": "h502d0c9_11",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-base64enc",
+      "version": "0.1_6",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-bh",
+      "version": "1.87.0_1",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-bibtex",
+      "version": "0.5.2",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-bit",
+      "version": "4.6.0",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-bit64",
+      "version": "4.8.2",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-bitops",
+      "version": "1.0_9",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-blob",
+      "version": "1.3.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-boot",
+      "version": "1.3_32",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-bslib",
+      "version": "0.12.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-cachem",
+      "version": "1.1.0",
+      "build": "r44h54b55ab_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-caret",
+      "version": "7.0_1",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-catools",
+      "version": "1.18.4",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-checkmate",
+      "version": "2.3.3",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-class",
+      "version": "7.3_23",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-cli",
+      "version": "3.6.6",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-clock",
+      "version": "0.7.4",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-cluster",
+      "version": "2.1.8.3",
+      "build": "r44heaba542_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-coda",
+      "version": "0.19_4.1",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-codetools",
+      "version": "0.2_20",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-colorspace",
+      "version": "2.1_3",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-confintr",
+      "version": "1.0.2",
+      "build": "r44hc72bb7e_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-conquer",
+      "version": "1.3.3",
+      "build": "r44h3704496_5",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-cowplot",
+      "version": "1.2.0",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-cpp11",
+      "version": "0.5.5",
+      "build": "r44h785f33e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-crayon",
+      "version": "1.5.3",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-crosstalk",
+      "version": "1.2.2",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-curl",
+      "version": "7.1.0",
+      "build": "r44h10955f1_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-data.table",
+      "version": "1.18.6.1",
+      "build": "r44hbd9402d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-dbi",
+      "version": "1.3.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-deoptimr",
+      "version": "1.2_0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-diagram",
+      "version": "1.6.5",
+      "build": "r44ha770c72_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-digest",
+      "version": "0.6.39",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-doparallel",
+      "version": "1.0.17",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-dorng",
+      "version": "1.8.6.3",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-dplyr",
+      "version": "1.2.1",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-dt",
+      "version": "0.34.0",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-dynamictreecut",
+      "version": "1.63_1",
+      "build": "r44hc72bb7e_1008",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-e1071",
+      "version": "1.7_17",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ellipsis",
+      "version": "0.3.3",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-evaluate",
+      "version": "1.0.5",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-fansi",
+      "version": "1.0.7",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-farver",
+      "version": "2.1.2",
+      "build": "r44h3697838_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-fastcluster",
+      "version": "1.3.0",
+      "build": "r44h3697838_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-fastmap",
+      "version": "1.2.0",
+      "build": "r44h3697838_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-fastmatch",
+      "version": "1.1_8",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-fit.models",
+      "version": "0.64",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-fontawesome",
+      "version": "0.5.3",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-foreach",
+      "version": "1.5.2",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-foreign",
+      "version": "0.8_91",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-formatr",
+      "version": "1.14",
+      "build": "r44hc72bb7e_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-formula",
+      "version": "1.2_5",
+      "build": "r44hc72bb7e_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-fs",
+      "version": "2.1.0",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-futile.logger",
+      "version": "1.4.9",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-futile.options",
+      "version": "1.0.1",
+      "build": "r44hc72bb7e_1006",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-future",
+      "version": "1.75.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-future.apply",
+      "version": "1.20.2",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-generics",
+      "version": "0.1.4",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggdendro",
+      "version": "0.2.0",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggforce",
+      "version": "0.5.0",
+      "build": "r44h3697838_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggfun",
+      "version": "0.2.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggnewscale",
+      "version": "0.5.2",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggplot2",
+      "version": "4.0.3",
+      "build": "r44h785f33e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggplotify",
+      "version": "0.1.3",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggpmisc",
+      "version": "1.0.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggpp",
+      "version": "0.6.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggrepel",
+      "version": "0.9.8",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggtangle",
+      "version": "0.1.2",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ggthemes",
+      "version": "5.2.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-globals",
+      "version": "0.19.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-glue",
+      "version": "1.8.1",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-gower",
+      "version": "1.0.2",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-gridextra",
+      "version": "2.3.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-gridgraphics",
+      "version": "0.5_1",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-gson",
+      "version": "0.2.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-gtable",
+      "version": "0.3.6",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-hardhat",
+      "version": "1.4.3",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-hexbin",
+      "version": "1.28.6",
+      "build": "r44heaba542_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-highr",
+      "version": "0.12",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-hmisc",
+      "version": "5.2_6",
+      "build": "r44heaba542_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-htmltable",
+      "version": "2.5.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-htmltools",
+      "version": "0.5.9",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-htmlwidgets",
+      "version": "1.6.4",
+      "build": "r44h785f33e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-httpuv",
+      "version": "1.6.17",
+      "build": "r44h6d565e7_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-httr",
+      "version": "1.4.8",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-igraph",
+      "version": "2.3.3",
+      "build": "r44hf411e2a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-intergraph",
+      "version": "2.0_4",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-ipred",
+      "version": "0.9_15",
+      "build": "r44h54b55ab_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-isoband",
+      "version": "0.3.0",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-iterators",
+      "version": "1.0.14",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-jquerylib",
+      "version": "0.1.4",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-jsonlite",
+      "version": "2.0.0",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-kernlab",
+      "version": "0.9_33",
+      "build": "r44h3704496_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-kernsmooth",
+      "version": "2.23_26",
+      "build": "r44ha0a88a1_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-knitr",
+      "version": "1.51",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-labeling",
+      "version": "0.4.3",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-lambda.r",
+      "version": "1.2.4",
+      "build": "r44hc72bb7e_5",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-later",
+      "version": "1.4.8",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-lattice",
+      "version": "0.22_9",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-lava",
+      "version": "1.9.2",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-lazyeval",
+      "version": "0.2.3",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-lifecycle",
+      "version": "1.0.5",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-listenv",
+      "version": "1.0.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-lmodel2",
+      "version": "1.7_4",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-locfit",
+      "version": "1.5_9.12",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-lubridate",
+      "version": "1.9.5",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-magrittr",
+      "version": "2.0.5",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-mass",
+      "version": "7.3_66",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-matrix",
+      "version": "1.7_6",
+      "build": "r44h0e4624f_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-matrixmodels",
+      "version": "0.5_4",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-matrixstats",
+      "version": "1.5.0",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-memoise",
+      "version": "2.0.1",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-mime",
+      "version": "0.13",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-mixtools",
+      "version": "2.0.0.1",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-modelmetrics",
+      "version": "1.2.2.2",
+      "build": "r44h3697838_5",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-multcomp",
+      "version": "1.4_31",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-multcompview",
+      "version": "0.1_12",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-munsell",
+      "version": "0.5.1",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-mvtnorm",
+      "version": "1.4_2",
+      "build": "r44h11cdb10_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-network",
+      "version": "1.20.0",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-nlme",
+      "version": "3.1_170",
+      "build": "r44heaba542_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-nnet",
+      "version": "7.3_20",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-numderiv",
+      "version": "2016.8_1.1",
+      "build": "r44hc72bb7e_7",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-openssl",
+      "version": "2.4.2",
+      "build": "r44h68c19f5_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-otel",
+      "version": "0.2.0",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-parallelly",
+      "version": "1.48.0",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-patchwork",
+      "version": "1.3.2",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-pcapp",
+      "version": "2.0_5",
+      "build": "r44h3704496_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-pillar",
+      "version": "1.11.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-pkgconfig",
+      "version": "2.0.3",
+      "build": "r44hc72bb7e_5",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-pkgmaker",
+      "version": "0.32.10",
+      "build": "r44hc72bb7e_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-plotly",
+      "version": "4.12.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-plyr",
+      "version": "1.8.9",
+      "build": "r44h3697838_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-png",
+      "version": "0.1_9",
+      "build": "r44haf2892b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-polyclip",
+      "version": "1.10_7",
+      "build": "r44h3697838_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-polynom",
+      "version": "1.4_1",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-pracma",
+      "version": "2.4.6",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-proc",
+      "version": "1.19.0.1",
+      "build": "r44h3697838_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-prodlim",
+      "version": "2026.03.11",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-progressr",
+      "version": "1.0.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-promises",
+      "version": "1.5.0",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-proxy",
+      "version": "0.4_29",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-purrr",
+      "version": "1.2.2",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-quantreg",
+      "version": "6.1",
+      "build": "r44h11cdb10_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-r.methodss3",
+      "version": "1.8.2",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-r.oo",
+      "version": "1.27.1",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-r.utils",
+      "version": "2.13.0",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-r6",
+      "version": "2.6.1",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rappdirs",
+      "version": "0.3.4",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rcolorbrewer",
+      "version": "1.1_3",
+      "build": "r44h785f33e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rcpp",
+      "version": "1.1.2",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rcpparmadillo",
+      "version": "15.4.2_1",
+      "build": "r44h3704496_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rcppeigen",
+      "version": "0.3.4.0.2",
+      "build": "r44h3704496_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-recipes",
+      "version": "1.3.3",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-registry",
+      "version": "0.5_1",
+      "build": "r44hc72bb7e_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-reshape2",
+      "version": "1.4.5",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rlang",
+      "version": "1.3.0",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rmarkdown",
+      "version": "2.31",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rngtools",
+      "version": "1.5.2",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-robust",
+      "version": "0.7_5",
+      "build": "r44h11cdb10_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-robustbase",
+      "version": "0.99_7",
+      "build": "r44h11cdb10_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rpart",
+      "version": "4.1.27",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rrcov",
+      "version": "1.7_7",
+      "build": "r44h11cdb10_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rsqlite",
+      "version": "3.53.3",
+      "build": "r44h0cf2dab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-rstudioapi",
+      "version": "0.19.0",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-s7",
+      "version": "0.2.2",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-sandwich",
+      "version": "3.1_2",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-sass",
+      "version": "0.4.10",
+      "build": "r44h3697838_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-scales",
+      "version": "1.4.0",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-scatterpie",
+      "version": "0.2.6",
+      "build": "r44hc72bb7e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-segmented",
+      "version": "2.2_1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-shape",
+      "version": "1.4.6.1",
+      "build": "r44ha770c72_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-sna",
+      "version": "2.8",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-snow",
+      "version": "0.4_4",
+      "build": "r44hc72bb7e_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-sparsem",
+      "version": "1.84_2",
+      "build": "r44heaba542_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-sparsevctrs",
+      "version": "0.3.5",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-splus2r",
+      "version": "1.3_5",
+      "build": "r44heaba542_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-squarem",
+      "version": "2026.1",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-statmod",
+      "version": "1.5.2",
+      "build": "r44hb1d0f04_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-statnet.common",
+      "version": "4.13.0",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-stringi",
+      "version": "1.8.9",
+      "build": "r44h3d52c89_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-stringr",
+      "version": "1.6.0",
+      "build": "r44h785f33e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-survival",
+      "version": "3.8_9",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-sys",
+      "version": "3.4.3",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-systemfonts",
+      "version": "1.3.2",
+      "build": "r44h74f4acd_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-th.data",
+      "version": "1.1_5",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-tibble",
+      "version": "3.3.1",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-tidyr",
+      "version": "1.3.2",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-tidyselect",
+      "version": "1.2.1",
+      "build": "r44hc72bb7e_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-tidytree",
+      "version": "0.4.8",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-timechange",
+      "version": "0.4.0",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-timedate",
+      "version": "4052.112",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-tinytex",
+      "version": "0.60",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-tweenr",
+      "version": "2.0.3",
+      "build": "r44h3697838_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-tzdb",
+      "version": "0.5.0",
+      "build": "r44h3697838_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-utf8",
+      "version": "1.2.6",
+      "build": "r44h54b55ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-vctrs",
+      "version": "0.7.3",
+      "build": "r44h3697838_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-viridislite",
+      "version": "0.4.3",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-wgcna",
+      "version": "1.74",
+      "build": "r44h40dc89f_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-withr",
+      "version": "3.0.3",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-xfun",
+      "version": "0.60",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-xtable",
+      "version": "1.8_8",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-xts",
+      "version": "0.14.2",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-yaml",
+      "version": "2.3.12",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-yulab.utils",
+      "version": "0.2.4",
+      "build": "r44hc72bb7e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "r-zoo",
+      "version": "1.8_15",
+      "build": "r44h54b55ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "readline",
+      "version": "8.3",
+      "build": "h853b02a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "requests",
+      "version": "2.34.2",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "scipy",
+      "version": "1.18.1",
+      "build": "py312h106c528_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "sed",
+      "version": "4.10",
+      "build": "h19d0853_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "setuptools",
+      "version": "84.0.0",
+      "build": "pyh332efcf_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "six",
+      "version": "1.17.0",
+      "build": "pyhe01879c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "sysroot_linux-64",
+      "version": "2.39",
+      "build": "hc4b9eeb_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "tinycss2",
+      "version": "1.5.1",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "tk",
+      "version": "8.6.13",
+      "build": "noxft_hd70dff1_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "tktable",
+      "version": "2.10",
+      "build": "h5a7a40f_8",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "tomlkit",
+      "version": "0.15.1",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "tzdata",
+      "version": "2026c",
+      "build": "h151e31d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "urllib3",
+      "version": "2.7.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "webencodings",
+      "version": "0.5.1",
+      "build": "pyhd8ed1ab_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "wheel",
+      "version": "0.48.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xmltodict",
+      "version": "1.0.4",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libice",
+      "version": "1.1.2",
+      "build": "h280c20c_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libsm",
+      "version": "1.2.6",
+      "build": "h0d788c3_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libx11",
+      "version": "1.8.13",
+      "build": "he1eb515_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libxau",
+      "version": "1.0.12",
+      "build": "hb03c661_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libxdmcp",
+      "version": "1.1.5",
+      "build": "hb03c661_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libxext",
+      "version": "1.3.7",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libxrender",
+      "version": "0.9.12",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "xorg-libxt",
+      "version": "1.3.1",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "yaml",
+      "version": "0.2.5",
+      "build": "h280c20c_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "yq",
+      "version": "4.1.2",
+      "build": "pyhcf101f3_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "zlib-ng",
+      "version": "2.3.3",
+      "build": "hce19668_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "name": "zstd",
+      "version": "1.5.7",
+      "build": "hb78ec9c_7",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "_openmp_mutex",
+      "version": "4.5",
+      "build": "20_gnu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "_python_abi3_support",
+      "version": "1.0",
+      "build": "hd8ed1ab_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "alabaster",
+      "version": "1.0.0",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "alsa-lib",
+      "version": "1.2.16.1",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "anndata",
+      "version": "0.6.22.post1",
+      "build": "py_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "attrs",
+      "version": "26.1.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-auth",
+      "version": "0.10.4",
+      "build": "hb7a77c6_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-cal",
+      "version": "0.9.14",
+      "build": "h2aa3ae6_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-common",
+      "version": "0.14.2",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-compression",
+      "version": "0.3.2",
+      "build": "h720e601_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-event-stream",
+      "version": "0.7.1",
+      "build": "h6ffeea8_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-http",
+      "version": "0.11.0",
+      "build": "h38ae05a_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-io",
+      "version": "0.27.3",
+      "build": "h6f4d18d_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-mqtt",
+      "version": "0.16.0",
+      "build": "h21f4ec5_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-s3",
+      "version": "0.12.8",
+      "build": "h46fcd08_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-c-sdkutils",
+      "version": "0.2.7",
+      "build": "h720e601_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-checksums",
+      "version": "0.2.10",
+      "build": "h720e601_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-crt-cpp",
+      "version": "0.40.1",
+      "build": "h102d43b_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "aws-sdk-cpp",
+      "version": "1.11.833",
+      "build": "hc7390e0_9",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "azure-core-cpp",
+      "version": "1.16.3",
+      "build": "h206d751_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "azure-identity-cpp",
+      "version": "1.13.3",
+      "build": "h71f81a8_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "azure-storage-blobs-cpp",
+      "version": "12.18.0",
+      "build": "h74b55db_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "azure-storage-common-cpp",
+      "version": "12.14.0",
+      "build": "hf596fc9_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "azure-storage-files-datalake-cpp",
+      "version": "12.16.0",
+      "build": "h1f05bef_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "babel",
+      "version": "2.18.0",
+      "build": "pyhcf101f3_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "backports.zstd",
+      "version": "1.6.0",
+      "build": "py311h6b1f9c4_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "binutils",
+      "version": "2.46.1",
+      "build": "default_h4852527_102",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "binutils_impl_linux-64",
+      "version": "2.46.1",
+      "build": "default_hfdba357_102",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "biopython",
+      "version": "1.87",
+      "build": "py311h49ec1c0_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "bowtie2",
+      "version": "2.5.5",
+      "build": "ha27dd3b_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "brotli",
+      "version": "1.2.0",
+      "build": "hed03a55_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "brotli-bin",
+      "version": "1.2.0",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "brotli-python",
+      "version": "1.2.0",
+      "build": "py311h66f275b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "bwa-mem2",
+      "version": "2.3",
+      "build": "he70b90d_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "bzip2",
+      "version": "1.0.8",
+      "build": "hda65f42_9",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "c-ares",
+      "version": "1.34.8",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "ca-certificates",
+      "version": "2026.7.22",
+      "build": "hbd8a1cb_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "cached-property",
+      "version": "1.5.2",
+      "build": "hd8ed1ab_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "cached_property",
+      "version": "1.5.2",
+      "build": "pyha770c72_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "cairo",
+      "version": "1.18.4",
+      "build": "he90730b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "certifi",
+      "version": "2026.7.22",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "charset-normalizer",
+      "version": "3.4.9",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "chopper",
+      "version": "0.13.0",
+      "build": "h7f49ad2_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "clang-22",
+      "version": "22.1.8",
+      "build": "default_h9692865_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "clang",
+      "version": "22.1.8",
+      "build": "default_cfg_h361ecea_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "clang_impl_linux-64",
+      "version": "22.1.8",
+      "build": "default_h6d37801_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "click",
+      "version": "8.4.2",
+      "build": "pyhc90fa1f_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "colorama",
+      "version": "0.4.6",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "coloredlogs",
+      "version": "15.0.1",
+      "build": "pyhd8ed1ab_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "colormath",
+      "version": "3.0.0",
+      "build": "pyhd8ed1ab_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "compiler-rt",
+      "version": "22.1.8",
+      "build": "ha770c72_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "compiler-rt22",
+      "version": "22.1.8",
+      "build": "hb700be7_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "compiler-rt22_linux-64",
+      "version": "22.1.8",
+      "build": "hffcefe0_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "compiler-rt_linux-64",
+      "version": "22.1.8",
+      "build": "ha770c72_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "contourpy",
+      "version": "1.3.3",
+      "build": "py311h724c32c_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "cpython",
+      "version": "3.11.15",
+      "build": "py311hd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "cutadapt",
+      "version": "5.2",
+      "build": "py311hc303176_2",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "cycler",
+      "version": "0.12.1",
+      "build": "pyhcf101f3_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "cyrus-sasl",
+      "version": "2.1.28",
+      "build": "hac629b4_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "dbus",
+      "version": "1.16.2",
+      "build": "h24cb091_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "deeptools",
+      "version": "3.5.6",
+      "build": "pyhdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "deeptoolsintervals",
+      "version": "0.1.9",
+      "build": "py311h13f8228_12",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "dnaio",
+      "version": "1.2.4",
+      "build": "py311hc303176_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "docutils",
+      "version": "0.22.4",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "double-conversion",
+      "version": "3.4.0",
+      "build": "hecca717_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "edlib",
+      "version": "1.2.3",
+      "build": "h2d50403_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "expat",
+      "version": "2.8.1",
+      "build": "hecca717_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "fastp",
+      "version": "1.3.6",
+      "build": "h43da1c4_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "fastqc",
+      "version": "0.12.1",
+      "build": "hdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "font-ttf-dejavu-sans-mono",
+      "version": "2.37",
+      "build": "hab24e00_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "font-ttf-inconsolata",
+      "version": "3.000",
+      "build": "h77eed37_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "font-ttf-source-code-pro",
+      "version": "2.038",
+      "build": "h77eed37_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "font-ttf-ubuntu",
+      "version": "0.83",
+      "build": "h77eed37_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "fontconfig",
+      "version": "2.18.2",
+      "build": "h27c8c51_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "fonts-conda-ecosystem",
+      "version": "1",
+      "build": "0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "fonts-conda-forge",
+      "version": "1",
+      "build": "hc364b38_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "fonttools",
+      "version": "4.63.0",
+      "build": "py311h3778330_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "freetype",
+      "version": "2.14.3",
+      "build": "ha770c72_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "fribidi",
+      "version": "1.0.16",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "gflags",
+      "version": "2.3.1",
+      "build": "h54a6638_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "giflib",
+      "version": "5.2.2",
+      "build": "ha257d8a_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "glog",
+      "version": "0.7.1",
+      "build": "hb7133d2_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "graphite2",
+      "version": "1.3.15",
+      "build": "hecca717_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "h2",
+      "version": "4.4.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "h5py",
+      "version": "3.16.0",
+      "build": "nompi_py311hfef529e_102",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "harfbuzz",
+      "version": "14.2.1",
+      "build": "ha770c72_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "hdf5",
+      "version": "2.1.0",
+      "build": "nompi_h654f344_110",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "hisat2",
+      "version": "2.2.3",
+      "build": "h8471819_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "hpack",
+      "version": "4.2.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "htseq",
+      "version": "2.1.2",
+      "build": "py311h0e292b2_3",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "htslib",
+      "version": "1.24",
+      "build": "ha79157c_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "humanfriendly",
+      "version": "10.0",
+      "build": "pyh707e725_8",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "humanize",
+      "version": "4.16.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "hyperframe",
+      "version": "6.1.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "icu",
+      "version": "78.3",
+      "build": "h54a6638_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "idna",
+      "version": "3.18",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "imagesize",
+      "version": "2.0.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "importlib-metadata",
+      "version": "9.0.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "isa-l",
+      "version": "2.32.1",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "build": "pyhcf101f3_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "joblib",
+      "version": "1.5.3",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "k8",
+      "version": "1.2",
+      "build": "he8db53b_6",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "kaleido-core",
+      "version": "0.2.1",
+      "build": "h3644ca4_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "kernel-headers_linux-64",
+      "version": "6.12.0",
+      "build": "he073ed8_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "keyutils",
+      "version": "1.6.3",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "kiwisolver",
+      "version": "1.5.0",
+      "build": "py311h724c32c_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "krb5",
+      "version": "1.22.2",
+      "build": "hbde042b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "lcms2",
+      "version": "2.19.1",
+      "build": "h0c24ade_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "ld_impl_linux-64",
+      "version": "2.46.1",
+      "build": "default_hbd61a6d_102",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "lerc",
+      "version": "4.2.0",
+      "build": "hdb68285_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libabseil",
+      "version": "20260526.0",
+      "build": "cxx17_h7b12aa8_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libaec",
+      "version": "1.1.5",
+      "build": "h088129d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libarrow",
+      "version": "25.0.0",
+      "build": "h32b7842_3_cpu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libarrow-acero",
+      "version": "25.0.0",
+      "build": "h635bf11_3_cpu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libarrow-compute",
+      "version": "25.0.0",
+      "build": "h53684a4_3_cpu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libarrow-dataset",
+      "version": "25.0.0",
+      "build": "h635bf11_3_cpu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libarrow-substrait",
+      "version": "25.0.0",
+      "build": "h66fbfdd_3_cpu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libblas",
+      "version": "3.11.0",
+      "build": "8_h4a7cf45_openblas",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libbrotlicommon",
+      "version": "1.2.0",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libbrotlidec",
+      "version": "1.2.0",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libbrotlienc",
+      "version": "1.2.0",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libcblas",
+      "version": "3.11.0",
+      "build": "8_h0358290_openblas",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libclang-cpp22.1",
+      "version": "22.1.8",
+      "build": "default_h6c227bf_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libclang13",
+      "version": "22.1.8",
+      "build": "default_h9692865_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libcompiler-rt",
+      "version": "22.1.8",
+      "build": "hb700be7_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libcrc32c",
+      "version": "1.1.2",
+      "build": "h9c3ff4c_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libcups",
+      "version": "2.3.3",
+      "build": "h7a8fb5f_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libcurl",
+      "version": "8.21.0",
+      "build": "heca4667_4",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libdeflate",
+      "version": "1.25",
+      "build": "h17f619e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libdrm",
+      "version": "2.4.127",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libedit",
+      "version": "3.1.20250104",
+      "build": "pl5321h7949ede_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libegl",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libegl-devel",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libev",
+      "version": "4.33",
+      "build": "hd590300_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libevent",
+      "version": "2.1.12",
+      "build": "hf998b51_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libexpat",
+      "version": "2.8.1",
+      "build": "hecca717_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libffi",
+      "version": "3.5.2",
+      "build": "h3435931_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libfreetype",
+      "version": "2.14.3",
+      "build": "ha770c72_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libfreetype6",
+      "version": "2.14.3",
+      "build": "h73754d4_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgcc",
+      "version": "16.1.0",
+      "build": "ha9f2e26_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgcc-devel_linux-64",
+      "version": "16.1.0",
+      "build": "h59071f9_101",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgcc-ng",
+      "version": "16.1.0",
+      "build": "h69a702a_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgfortran",
+      "version": "16.1.0",
+      "build": "h69a702a_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgfortran5",
+      "version": "16.1.0",
+      "build": "h79bb938_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgl",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgl-devel",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libglib",
+      "version": "2.88.3",
+      "build": "h0d30a3d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libglvnd",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libglx",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libglx-devel",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgomp",
+      "version": "16.1.0",
+      "build": "he0feb66_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgoogle-cloud",
+      "version": "3.7.0",
+      "build": "hbc29df5_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgoogle-cloud-storage",
+      "version": "3.7.0",
+      "build": "hdbdcf42_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libgrpc",
+      "version": "1.82.1",
+      "build": "h792040b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libharfbuzz",
+      "version": "14.2.1",
+      "build": "h17a8019_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libharfbuzz-devel",
+      "version": "14.2.1",
+      "build": "h17a8019_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libhwy",
+      "version": "1.3.0",
+      "build": "h4c17acf_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libiconv",
+      "version": "1.18",
+      "build": "h3b78370_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libjpeg-turbo",
+      "version": "3.2.0",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "liblapack",
+      "version": "3.11.0",
+      "build": "8_h47877c9_openblas",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libllvm22",
+      "version": "22.1.8",
+      "build": "hf7376ad_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "liblzma",
+      "version": "5.8.3",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libnghttp2",
+      "version": "1.68.1",
+      "build": "h877daf1_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libnsl",
+      "version": "2.0.1",
+      "build": "hb9d3cd8_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libntlm",
+      "version": "1.8",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libopenblas",
+      "version": "0.3.33",
+      "build": "pthreads_h94d23a6_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libopengl",
+      "version": "1.7.0",
+      "build": "ha4b6fd6_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libopentelemetry-cpp",
+      "version": "1.27.0",
+      "build": "h3133023_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libopentelemetry-cpp-headers",
+      "version": "1.27.0",
+      "build": "ha770c72_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libparquet",
+      "version": "25.0.0",
+      "build": "h7376487_3_cpu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libpciaccess",
+      "version": "0.19",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libpng",
+      "version": "1.6.58",
+      "build": "h421ea60_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libpq",
+      "version": "18.4",
+      "build": "hd5a49e9_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libprotobuf",
+      "version": "7.35.1",
+      "build": "h2840a7c_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libpsl",
+      "version": "0.23.0",
+      "build": "hf670292_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libraqm",
+      "version": "0.11.0",
+      "build": "h6406941_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libre2-11",
+      "version": "2025.11.05",
+      "build": "h60473fc_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libsqlite",
+      "version": "3.53.4",
+      "build": "hf4e2dac_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libssh2",
+      "version": "1.11.1",
+      "build": "hcf80075_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libstdcxx",
+      "version": "16.1.0",
+      "build": "h934c35e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libstdcxx-ng",
+      "version": "16.1.0",
+      "build": "hdf11a46_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libthrift",
+      "version": "0.22.0",
+      "build": "h7d032f7_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libtiff",
+      "version": "4.7.2",
+      "build": "h9d88235_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libutf8proc",
+      "version": "2.11.3",
+      "build": "hfe17d71_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libuuid",
+      "version": "2.42.2",
+      "build": "h5347b49_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libvulkan-loader",
+      "version": "1.4.357.0",
+      "build": "h5279c79_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libwebp-base",
+      "version": "1.6.0",
+      "build": "hd42ef1d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libxcb",
+      "version": "1.17.0",
+      "build": "h8a09558_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libxcrypt",
+      "version": "4.4.36",
+      "build": "hd590300_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libxkbcommon",
+      "version": "1.13.2",
+      "build": "hca5e8e5_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libxml2-16",
+      "version": "2.15.3",
+      "build": "hca6bf5a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libxml2",
+      "version": "2.15.3",
+      "build": "h49c6c72_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libxslt",
+      "version": "1.1.43",
+      "build": "h711ed8c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "libzlib",
+      "version": "1.3.2",
+      "build": "h25fd6f3_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "llvm-openmp",
+      "version": "22.1.8",
+      "build": "h4922eb0_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "llvmlite",
+      "version": "0.48.0",
+      "build": "py311h9d99eea_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "loompy",
+      "version": "3.0.8",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "lz4-c",
+      "version": "1.10.0",
+      "build": "h5888daf_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "markdown",
+      "version": "3.10.3",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "markdown-it-py",
+      "version": "4.2.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "markupsafe",
+      "version": "3.0.3",
+      "build": "py311h3778330_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "mathjax",
+      "version": "2.7.7",
+      "build": "ha770c72_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "matplotlib",
+      "version": "3.11.1",
+      "build": "py311h968eb38_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "matplotlib-base",
+      "version": "3.11.1",
+      "build": "py311he401cf6_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "meryl",
+      "version": "1.4.2",
+      "build": "hd19868c_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "minimap2",
+      "version": "2.31",
+      "build": "h118bc1c_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "multiqc",
+      "version": "1.35",
+      "build": "pyhdfd78af_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "munkres",
+      "version": "1.1.4",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "nanoget",
+      "version": "1.19.5",
+      "build": "pyhdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "nanoplot",
+      "version": "1.46.2",
+      "build": "pyhdfd78af_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "narwhals",
+      "version": "2.24.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "natsort",
+      "version": "8.4.0",
+      "build": "pyhcf101f3_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "ncurses",
+      "version": "6.6",
+      "build": "hdb14827_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "networkx",
+      "version": "3.6.1",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "nlohmann_json",
+      "version": "3.12.0",
+      "build": "h54a6638_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "nspr",
+      "version": "4.38",
+      "build": "h29cc59b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "nss",
+      "version": "3.118",
+      "build": "h445c969_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "numba",
+      "version": "0.66.0",
+      "build": "py311h54c4f82_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "numpy",
+      "version": "2.4.6",
+      "build": "py311h2e04523_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "numpy_groupies",
+      "version": "0.11.3",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "numpydoc",
+      "version": "1.10.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "openjdk",
+      "version": "25.0.2",
+      "build": "ha668962_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "openjpeg",
+      "version": "2.5.4",
+      "build": "h55fea9a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "openldap",
+      "version": "2.6.13",
+      "build": "hbde042b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "build": "py311h534898f_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "openssl",
+      "version": "3.6.3",
+      "build": "h35e630c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "orc",
+      "version": "2.3.1",
+      "build": "h443056b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "packaging",
+      "version": "26.2",
+      "build": "pyhc364b38_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pandas",
+      "version": "3.0.5",
+      "build": "py311h8032f78_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pbzip2",
+      "version": "1.1.13",
+      "build": "h1fcc475_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pcre2",
+      "version": "10.47",
+      "build": "haa7fec5_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "perl",
+      "version": "5.32.1",
+      "build": "7_hd590300_perl5",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pigz",
+      "version": "2.8",
+      "build": "h421ea60_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pillow",
+      "version": "12.3.0",
+      "build": "py311hf88fc01_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pip",
+      "version": "26.2",
+      "build": "pyh8b19718_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pixman",
+      "version": "0.46.4",
+      "build": "h54a6638_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "plotly",
+      "version": "6.9.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "polars",
+      "version": "1.43.2",
+      "build": "pyh8da0edf_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "polars-runtime-32",
+      "version": "1.43.2",
+      "build": "py310h9585f58_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "polars-runtime-compat",
+      "version": "1.43.2",
+      "build": "py310h761ce75_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "prometheus-cpp",
+      "version": "1.3.0",
+      "build": "ha5d0236_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pthread-stubs",
+      "version": "0.4",
+      "build": "hb9d3cd8_1002",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "py2bit",
+      "version": "1.0.1",
+      "build": "py311hc303176_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pyaml-env",
+      "version": "1.2.2",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pyarrow",
+      "version": "25.0.0",
+      "build": "py311h38be061_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pyarrow-core",
+      "version": "25.0.0",
+      "build": "py311h66caee6_0_cpu",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pybigwig",
+      "version": "0.3.25",
+      "build": "py311h4721021_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pydantic",
+      "version": "2.13.4",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pydantic-core",
+      "version": "2.46.4",
+      "build": "py311h902ca64_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pygments",
+      "version": "2.20.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pyparsing",
+      "version": "3.3.2",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pysam",
+      "version": "0.24.0",
+      "build": "py311h5f69268_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pyside6",
+      "version": "6.11.1",
+      "build": "py311hf27b23e_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pysocks",
+      "version": "1.7.1",
+      "build": "pyha55dd90_7",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python",
+      "version": "3.11.15",
+      "build": "h7508c33_1_cpython",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "build": "pyhe01879c_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python-dotenv",
+      "version": "1.2.2",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python-edlib",
+      "version": "1.3.9.post1",
+      "build": "py311hf552afe_3",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python-gil",
+      "version": "3.11.15",
+      "build": "hd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python-isal",
+      "version": "1.8.0",
+      "build": "py311h49ec1c0_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python-kaleido",
+      "version": "0.2.1",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python-zlib-ng",
+      "version": "1.0.0",
+      "build": "py311h15805fc_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "python_abi",
+      "version": "3.11",
+      "build": "8_cp311",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "build": "py311h3778330_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "qhull",
+      "version": "2020.2",
+      "build": "h434a139_5",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "qt6-main",
+      "version": "6.11.1",
+      "build": "pl5321h16c4a6b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "re2",
+      "version": "2025.11.05",
+      "build": "h94463f1_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "readline",
+      "version": "8.3",
+      "build": "h853b02a_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "referencing",
+      "version": "0.37.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "regex",
+      "version": "2026.7.19",
+      "build": "py311h49ec1c0_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "requests",
+      "version": "2.34.2",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "rich",
+      "version": "15.0.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "rich-click",
+      "version": "1.9.8",
+      "build": "pyh8f84b5b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "roman-numerals",
+      "version": "4.1.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "rpds-py",
+      "version": "2026.6.3",
+      "build": "py311h1baac5b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "s2n",
+      "version": "1.7.5",
+      "build": "h7e3ee7f_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "samtools",
+      "version": "1.24",
+      "build": "h9dcdb79_1",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "scikit-learn",
+      "version": "1.9.0",
+      "build": "np2py311ha15b03d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "scipy",
+      "version": "1.17.1",
+      "build": "py311hbe70eeb_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "seqkit",
+      "version": "2.13.0",
+      "build": "he881be0_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "setuptools",
+      "version": "83.0.0",
+      "build": "pyh332efcf_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "six",
+      "version": "1.17.0",
+      "build": "pyhe01879c_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "snappy",
+      "version": "1.2.2",
+      "build": "h03e3b7b_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "snowballstemmer",
+      "version": "3.1.1",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "spectra",
+      "version": "0.0.11",
+      "build": "pyhd8ed1ab_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sphinx",
+      "version": "9.0.4",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sphinxcontrib-applehelp",
+      "version": "2.0.0",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sphinxcontrib-devhelp",
+      "version": "2.0.0",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sphinxcontrib-htmlhelp",
+      "version": "2.1.0",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sphinxcontrib-jsmath",
+      "version": "1.0.1",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sphinxcontrib-qthelp",
+      "version": "2.0.0",
+      "build": "pyhd8ed1ab_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sphinxcontrib-serializinghtml",
+      "version": "2.0.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sqlite",
+      "version": "3.53.4",
+      "build": "h04a0ce9_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "subread",
+      "version": "2.1.1",
+      "build": "h577a1d6_0",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "sysroot_linux-64",
+      "version": "2.39",
+      "build": "hc4b9eeb_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "threadpoolctl",
+      "version": "3.6.0",
+      "build": "pyhecae5ae_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "tiktoken",
+      "version": "0.13.0",
+      "build": "py311h5c31b33_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "tk",
+      "version": "8.6.13",
+      "build": "noxft_hd70dff1_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "tomli",
+      "version": "2.4.1",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "tornado",
+      "version": "6.5.7",
+      "build": "py311h49ec1c0_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "tqdm",
+      "version": "4.70.0",
+      "build": "pyh8f84b5b_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "typeguard",
+      "version": "4.6.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "build": "h69aa097_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "typing-inspection",
+      "version": "0.4.2",
+      "build": "pyhcf101f3_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "tzdata",
+      "version": "2026c",
+      "build": "h151e31d_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "unicodedata2",
+      "version": "17.0.1",
+      "build": "py311h49ec1c0_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "urllib3",
+      "version": "2.7.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "wayland",
+      "version": "1.26.0",
+      "build": "hd6090a7_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "wheel",
+      "version": "0.47.0",
+      "build": "pyhd8ed1ab_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "winnowmap",
+      "version": "2.03",
+      "build": "h5ca1c30_4",
+      "provider": "conda",
+      "owner": "bioconda"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xcb-util",
+      "version": "0.4.1",
+      "build": "h4f16b4b_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xcb-util-cursor",
+      "version": "0.1.6",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xcb-util-image",
+      "version": "0.4.0",
+      "build": "hb711507_2",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xcb-util-keysyms",
+      "version": "0.4.1",
+      "build": "hb711507_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xcb-util-renderutil",
+      "version": "0.3.10",
+      "build": "hb711507_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xcb-util-wm",
+      "version": "0.4.2",
+      "build": "hb711507_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xkeyboard-config",
+      "version": "2.48",
+      "build": "h280c20c_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xopen",
+      "version": "2.1.0",
+      "build": "pyh707e725_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libice",
+      "version": "1.1.2",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libsm",
+      "version": "1.2.6",
+      "build": "he73a12e_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libx11",
+      "version": "1.8.13",
+      "build": "he1eb515_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxau",
+      "version": "1.0.12",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxcomposite",
+      "version": "0.4.7",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxcursor",
+      "version": "1.2.3",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxdamage",
+      "version": "1.1.6",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxdmcp",
+      "version": "1.1.5",
+      "build": "hb03c661_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxext",
+      "version": "1.3.7",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxfixes",
+      "version": "6.0.2",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxi",
+      "version": "1.8.3",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxrandr",
+      "version": "1.5.5",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxrender",
+      "version": "0.9.12",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxt",
+      "version": "1.3.1",
+      "build": "hb9d3cd8_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxtst",
+      "version": "1.2.5",
+      "build": "hb9d3cd8_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-libxxf86vm",
+      "version": "1.1.7",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "xorg-xorgproto",
+      "version": "2025.1",
+      "build": "hb03c661_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "yaml",
+      "version": "0.2.5",
+      "build": "h280c20c_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "zipp",
+      "version": "4.1.0",
+      "build": "pyhcf101f3_0",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "zlib",
+      "version": "1.3.2",
+      "build": "h25fd6f3_3",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "zlib-ng",
+      "version": "2.3.3",
+      "build": "hceb46e0_1",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "name": "zstd",
+      "version": "1.5.7",
+      "build": "hb78ec9c_6",
+      "provider": "conda",
+      "owner": "conda-forge"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "reshape2",
+      "version": "1.4.5",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "Rsubread",
+      "version": "2.20.0",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "remotes",
+      "version": "2.5.0",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "caret",
+      "version": "7.0.1",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "Gviz",
+      "version": "1.50.0",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "dbplyr",
+      "version": "2.5.2",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "Biostrings",
+      "version": "2.74.1",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "BiocGenerics",
+      "version": "0.52.0",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "BiocManager",
+      "version": "1.30.27",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "openxlsx",
+      "version": "4.2.8.1",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "IRanges",
+      "version": "2.40.1",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "kernlab",
+      "version": "0.9.33",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "e1071",
+      "version": "1.7.17",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "seqinr",
+      "version": "4.2.36",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "data.table",
+      "version": "1.18.2.1",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "GenomicRanges",
+      "version": "1.58.0",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "gridBase",
+      "version": "0.4.7",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "randomForest",
+      "version": "4.7.1.2",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "ggplot2",
+      "version": "4.0.3",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "ShortRead",
+      "version": "1.64.0",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "QuasR",
+      "version": "1.46.0",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "mlbench",
+      "version": "2.1.8",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "Rsamtools",
+      "version": "2.22.0",
+      "provider": "bioconductor"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "rSeqTU",
+      "version": "0.1.0",
+      "provider": "source"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "plyr",
+      "version": "1.8.9",
+      "provider": "cran"
+    },
+    {
+      "environment": "rSeqTU",
+      "name": "httr2",
+      "version": "1.2.2",
+      "provider": "cran"
+    }
+  ]
+}

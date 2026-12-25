@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>OpDetect Operon Predictor User Instructions</title>
+<style>
+:root{--green:#417a4b;--dark:#2a5534;--soft:#e6f2e8;--blue:#377497;--blue-soft:#e6f1f8;--ink:#1e2a22;--muted:#58655d;--line:#cddad0;--bg:#f5f8f6;--surface:#fff;--warning:#c8882b;--warning-soft:#fff3df}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.58 "Segoe UI",Arial,sans-serif}
+a{color:#276486;text-underline-offset:2px}a:hover{color:var(--dark)}
+header{background:var(--surface);border-bottom:1px solid var(--line);padding:30px max(5vw,28px)}.hero{display:flex;align-items:center;gap:20px;max-width:1180px;margin:auto}.hero-mark{width:74px;height:74px;flex:0 0 74px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(145deg,var(--soft),#fff);border:1px solid #b9d1bf;color:var(--dark);font-size:25px;font-weight:800;letter-spacing:.04em;box-shadow:0 4px 18px #1e2a2212}.hero-mark img{width:58px;height:58px;object-fit:contain;border-radius:12px}.hero-copy{min-width:0}.hero h1{color:var(--dark);font-size:34px;line-height:1.18;margin:0 0 5px}.hero-subtitle{color:var(--muted);margin:0;font-size:17px}.guide-meta{display:flex;flex-wrap:wrap;gap:7px 10px;margin-top:13px}.meta-pill{display:inline-flex;align-items:center;min-height:28px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:#fbfdfb;color:var(--muted);font-size:13px}.meta-pill strong{color:var(--dark);margin-right:4px}
+.layout{display:grid;grid-template-columns:250px minmax(0,920px);gap:28px;max-width:1240px;margin:28px auto;padding:0 24px 60px}.contents{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:0 3px 14px #1e2a2208}.contents-title{display:block;color:var(--dark);font-size:15px;margin:0 0 8px}.contents nav>h2{display:none}.contents nav ul{list-style:none;padding:0;margin:0}.contents nav li{margin:1px 0}.contents nav a{display:block;color:var(--dark);padding:7px 9px;text-decoration:none;border-radius:7px;line-height:1.35}.contents nav a:hover,.contents nav a:focus{background:var(--soft);outline:none}.contents .top-link{border-top:1px solid var(--line);margin-top:11px;padding-top:11px}
+main{min-width:0}.source-note{padding:14px 17px;border-radius:9px;margin:0 0 18px;background:var(--blue-soft);border-left:4px solid var(--blue);color:#29495b}.source-note strong{color:#1f536d}
+main>section.level1{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:18px;box-shadow:0 3px 14px #1e2a220b}main>section.level1>h1{color:var(--dark);font-size:23px;line-height:1.28;margin:0 0 14px}section.level2>h2{color:var(--dark);font-size:17px;line-height:1.35;margin:23px 0 8px}section.level3>h3{color:var(--dark);font-size:15.5px;margin:19px 0 7px}p{margin:8px 0}ul,ol{padding-left:24px}li+li{margin-top:5px}
+main ol{counter-reset:step;list-style:none;padding:0}main ol>li{counter-increment:step;margin:14px 0;padding-left:46px;position:relative}main ol>li:before{content:counter(step);position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:700}
+.table-wrap{width:100%;overflow-x:auto;margin:13px 0 16px;border:1px solid #dfe8e1;border-radius:9px}table{border-collapse:collapse;width:100%;min-width:480px;font-size:14px;margin:0}th,td{border-bottom:1px solid #e5ece7;text-align:left;padding:9px 10px;vertical-align:top}tr:last-child>td{border-bottom:0}th{background:#f0f6f1;color:var(--dark);font-weight:650}tbody tr:nth-child(even){background:#fbfdfb}td p,th p{margin:0}td ul,td ol{margin:4px 0}.table-wrap.callout{border:0;background:var(--warning-soft);border-left:4px solid var(--warning)}.table-wrap.callout table{min-width:0}.table-wrap.callout th,.table-wrap.callout td{background:transparent;border:0;padding:13px 15px}
+code,.file{background:#eef3ef;border-radius:4px;padding:2px 5px;font-family:Consolas,"Courier New",monospace;color:var(--dark);font-size:.94em}pre{overflow:auto;background:#202a23;color:#f1f7f2;border-radius:9px;padding:15px}pre code{background:transparent;color:inherit;padding:0}
+p.figure{text-align:center;margin:17px 0 5px}img{display:inline-block;max-width:100%;height:auto;border-radius:8px}p.figure img{box-shadow:0 5px 20px #1e2a2216}.caption{display:block;text-align:center;color:var(--muted);font-size:13px;margin:5px auto 15px;max-width:760px}
+.back-top{display:block;width:max-content;margin:20px 0 0 auto;color:var(--muted);font-size:13px;text-decoration:none}.back-top:hover{color:var(--dark)}footer{text-align:center;color:var(--muted);padding:22px 24px 34px}
+@media(max-width:850px){header{padding:25px 22px}.hero{align-items:flex-start}.hero-mark{width:60px;height:60px;flex-basis:60px;border-radius:14px;font-size:21px}.hero h1{font-size:28px}.layout{grid-template-columns:1fr;padding:0 16px 45px}.contents{position:static;max-height:none}main>section.level1{padding:20px}}
+@media(max-width:520px){.hero-mark{display:none}.hero h1{font-size:25px}.guide-meta{display:grid;grid-template-columns:1fr}.meta-pill{border-radius:8px}.layout{margin-top:18px;gap:18px}.table-wrap{border-radius:7px}}
+@media print{body{background:#fff;font-size:10.5pt}.contents{display:none}.layout{display:block;max-width:none;margin:0;padding:0}.hero{max-width:none}.hero-mark{box-shadow:none}header{padding:0 0 18px;margin-bottom:18px}.source-note,main>section.level1{break-inside:auto;box-shadow:none}main>section.level1{border:0;border-radius:0;padding:0;margin:0 0 22px}section.level2,table,img{break-inside:avoid}.back-top{display:none}a{color:inherit;text-decoration:none}footer{padding:18px 0 0}}
+
+/* Genuine GUI supplements share the handbook palette and remain readable on narrow screens. */
+.gui-evidence{margin:20px 0;padding:12px;background:var(--surface,#fff);border:1px solid var(--line,#cddad0);border-radius:10px;break-inside:avoid}.gui-evidence img{display:block;max-width:100%;height:auto;margin:auto;border-radius:6px}.gui-evidence figcaption{color:var(--muted,#58655d);font-size:14px;line-height:1.55;margin:10px 0 0}.gui-evidence a:focus-visible{outline:3px solid var(--blue,#377497);outline-offset:3px}
+@media(max-width:620px){main a,main .file{overflow-wrap:anywhere}}
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="hero">
+    <div class="hero-mark" aria-hidden="true"><img src="App/assets/opdetect.ico" alt="OpDetect application icon"></div>
+    <div class="hero-copy">
+      <h1>OpDetect Operon Predictor</h1>
+      <p class="hero-subtitle">User guide for replicate-aware RNA-seq operon prediction</p>
+      <div class="guide-meta" aria-label="Guide details">
+        <span class="meta-pill"><strong>Guide:</strong> User Instructions</span>
+        <span class="meta-pill"><strong>Edition:</strong> Portable</span>
+        <span class="meta-pill"><strong>Guide updated:</strong> 11 December 2026</span>
+        <span class="meta-pill"><strong>Interface author:</strong> Nguyen Hoang An</span>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="contents" aria-label="Guide navigation">
+    <strong class="contents-title">Contents</strong>
+<ul><li><a href="#guided-session">Illustrated step-by-step run</a></li>
+<li><a href="#overview" id="toc-overview">1. Overview</a></li>
+<li><a href="#scientific-basis-and-unique-advantages" id="toc-scientific-basis-and-unique-advantages">2. Scientific Basis and Unique Advantages</a></li>
+<li><a href="#performance-evidence-and-comparison" id="toc-performance-evidence-and-comparison">3. Performance Evidence and Comparison</a></li>
+<li><a href="#system-requirements-and-installation" id="toc-system-requirements-and-installation">4. System Requirements and Installation</a></li>
+<li><a href="#preparing-input-files-and-replicates" id="toc-preparing-input-files-and-replicates">5. Preparing Input Files and Replicates</a></li>
+<li><a href="#configuring-analysis-parameters" id="toc-configuring-analysis-parameters">6. Configuring Analysis Parameters</a></li>
+<li><a href="#running-the-pipeline" id="toc-running-the-pipeline">7. Running the Pipeline</a></li>
+<li><a href="#manual-counterpart">Manual counterpart and verification scope</a></li>
+<li><a href="#output-files-bedgraph-and-igv" id="toc-output-files-bedgraph-and-igv">8. Output Files, bedGraph and IGV</a></li>
+<li><a href="#interpreting-replicate-aware-results" id="toc-interpreting-replicate-aware-results">9. Interpreting Replicate-Aware Results</a></li>
+<li><a href="#limitations-and-responsible-use" id="toc-limitations-and-responsible-use">10. Limitations and Responsible Use</a></li>
+<li><a href="#troubleshooting-and-uninstallation" id="toc-troubleshooting-and-uninstallation">11. Troubleshooting and Environment Removal</a></li>
+<li><a href="#authors-citation-and-official-sources" id="toc-authors-citation-and-official-sources">12. Authors, Citation and Official Sources</a></li>
+</ul>
+    <div class="top-link"><a href="#top">Back to top</a></div>
+  </aside>
+  <main>
+<section id="numbered-overview"><h2>Start here: the whole GUI, numbered</h2><p>Follow the red numbers in order. All step markers are on this one GUI image. Click the image to enlarge it.</p><figure class="gui-evidence" style="margin:16px 0"><a href="../../../../Documentation/assets/gui/refresh-audit-20261205/opdetect-numbered-overview.svg"><img src="../../../../Documentation/assets/gui/refresh-audit-20261205/opdetect-numbered-overview.svg" width="1180" height="1006" alt="opdetect full GUI with all 7 numbered steps and arrows" style="display:block;max-width:100%;height:auto"></a><figcaption>Current Portable controls with guide arrows. This is an idle teaching capture; no analysis was submitted.</figcaption></figure><ol><li><strong>Check readiness.</strong> Click Readiness check; wait for the result.</li><li><strong>Choose references.</strong> Browse to the matching reference FASTA and annotation GFF/GTF.</li><li><strong>Add replicates.</strong> Click Add paired-end mates, Add single-end replicate(s), or Scan FASTQ folder. Keep one condition and one to six independent libraries.</li><li><strong>Review settings.</strong> Review CPU threads, prediction threshold, annotation feature and replicon topology.</li><li><strong>Choose output.</strong> Set Save results in and Project / condition; preserve earlier results.</li><li><strong>Run.</strong> Click RUN OPDETECT only after checking the inputs.</li><li><strong>Review completion.</strong> Watch the stage table and live log. Open the result location after successful export.</li></ol></section>
+<section id="guided-session" class="level1"><h1>Step-by-step: fill the OpDetect workspace and run</h1>
+<p><strong>Current Portable interface — screenshots refreshed 5 December 2026.</strong> Open <strong>Operons and transcription units</strong>, then choose <strong>OpDetect</strong>. This route starts from raw RNA-seq FASTQ files.</p>
+<ol><li>Click <strong>Readiness check</strong> and read the bundled runtime result.</li><li>Browse to <strong>Reference FASTA</strong> and <strong>Annotation GFF / GTF</strong> from the same assembly.</li><li>Choose <strong>Save results in</strong> and enter <strong>Project / condition</strong>. Choose a location that preserves earlier runs.</li><li>Use <strong>Add paired-end mates</strong>, <strong>Add single-end replicate(s)</strong>, or <strong>Scan FASTQ folder</strong>. Review the biological-replicate name and mate paths in each row. Supply one to six independent libraries for one condition.</li><li>Review <strong>CPU threads</strong>, <strong>Prediction threshold</strong>, <strong>Annotation feature</strong> and <strong>Replicon topology</strong>. Select <strong>Copy BAM and BAI to IGV folder</strong> if a self-contained alignment copy is wanted.</li></ol>
+
+<h2>Start and monitor the analysis</h2><p>Click <strong>RUN OPDETECT</strong> after reviewing the rows and parameters. The button below is the current run control from the workspace.</p><figure class="gui-evidence"><div style="position:relative;width:308px;max-width:100%;aspect-ratio:205/100"><img src="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-run-button.png" width="205" height="42" style="position:absolute;bottom:0;left:0;width:100%;height:auto;margin:0" alt="Click RUN OPDETECT"><svg viewBox="0 0 205 100" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-label="Arrow pointing to RUN OPDETECT"><defs><marker id="opdetectrunbutton-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#b22626"/></marker></defs><text x="102.5" y="25" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#962020">Click RUN OPDETECT</text><path d="M102.5,32 L102,62" fill="none" stroke="#b22626" stroke-width="2" marker-end="url(#opdetectrunbutton-arrow)"/></svg></div><figcaption>Use this button after completing the preceding checks. The screenshot was captured before an analysis was started.</figcaption></figure>
+<p>Monitor the task table and live console. Use <strong>STOP RUN</strong> for a controlled stop. After completion, inspect the predicted-operon workbook, probabilities and replicate support, QC, browser tracks and Word report. Use <strong>Open results location</strong> to locate the retained output.</p>
+<figure class="gui-evidence"><a href="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-progress.png"><img src="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-progress.png" width="1115" height="292" loading="lazy" alt="Current run-progress table and log controls, shown in the Pending state before a run. Completed tasks and the live log appear here during your analysis."></a><figcaption>Current run-progress table and log controls, shown in the Pending state before a run. Completed tasks and the live log appear here during your analysis.</figcaption></figure></section>
+    <div class="source-note"><strong>Source basis:</strong> This guide uses the official OpDetect article and the public GitHub repository. Windows-specific behavior is clearly identified as an interface extension rather than part of the original scientific package.</div>
+<section id="overview" class="level1">
+<h1>1. Overview</h1>
+<p><strong>This operon module contains two different algorithms for predicting bacterial transcription units: rSeqTU and OpDetect.</strong></p>
+<p>OpDetect was published on 1 August 2025 by Rezvan Karaji and Lourdes Peña-Castillo at Memorial University of Newfoundland. The article credits Karaji for software and Peña-Castillo for conceptualization, methodology and supervision. The integrated Windows interface in Bacterial RNA Analysis was developed by Nguyen Hoang An and preserves the attribution of the original OpDetect algorithm.</p>
+<p>OpDetect identifies whether neighbouring genes are likely to belong to the same operon by analysing RNA-seq read coverage across Gene 1, the intergenic region, and Gene 2. The original method was created by Rezvan Karaji and Lourdes Peña-Castillo at Memorial University of Newfoundland. The integrated OpDetect workspace in <strong>Bacterial RNA Analysis</strong> provides guided installation, graphical file selection, replicate handling, quality control, multi-contig support, progress monitoring, genome-browser tracks and verified result export.</p>
+<div class="source-note"><strong>Current integrated workflow:</strong> Open <span class="file">Bacterial RNA Analysis.exe</span>, choose <strong>Operons and transcription units</strong>, and select <strong>OpDetect</strong>. The OpDetect workspace is shown inside the same main window. Use <strong>&lt; Back to operon methods</strong> to compare methods or <strong>&lt; Back to analysis modules</strong> to return to the dashboard. Do not look for or launch a separate OpDetect executable.</div>
+<section id="main-capabilities" class="level2">
+<h2>1.1 Main capabilities</h2>
+<ul>
+<li><p>Accepts a matching genomic FASTA and GFF/GFF3 annotation plus one to six single-end or paired-end RNA-seq replicates.</p></li>
+<li><p>Runs fastp, HISAT2, SAMtools and BEDtools automatically inside the Portable bundled Linux environment.</p></li>
+<li><p>Uses the ten supplied OpDetect model folds and reports probability, model variability and replicate-arrangement support.</p></li>
+<li><p>Exports two formatted Excel workbooks, top-level fastp HTML reports, cleanly named BAM/BAI files, a signed predicted-operon bedGraph, the selected FASTA and annotation inside the IGV folder, and one complete Word run report.</p></li>
+<li><p>Keeps the Windows result folder concise. Detailed machine information, parameters, QC summaries, timings, the generated orchestration code and the complete console record are preserved in the run report and persistent log.</p></li>
+<li><p>Prints the generated pipeline script, configuration, sample sheet, and Python helper source in the live console and persistent <span class="file">live_run.log</span> without creating a duplicate code folder.</p></li>
+<li><p>Supports safe stopping, one-click reset for a new analysis, result recovery and selective environment removal through the main suite maintenance utility.</p></li>
+</ul>
+</section>
+<section id="workflow-stages" class="level2">
+<h2>1.2 Workflow stages</h2>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 29%">
+<col style="width: 49%">
+<col style="width: 21%">
+<col style="width: 0%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Stage</strong></th>
+<th><strong>Purpose</strong></th>
+<th colspan="2"><strong>Typical status</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Select and validate inputs</td>
+<td>Confirm reference, annotation, reads and output folder</td>
+<td colspan="2">Pending / Finished</td>
+</tr>
+<tr class="even">
+<td>Prepare software</td>
+<td>Check WSL2, Ubuntu and required tools</td>
+<td colspan="2">Running / Ready / Error</td>
+</tr>
+<tr class="odd">
+<td>Process RNA-seq</td>
+<td>Trim, align, sort, index and extract coverage</td>
+<td colspan="2">Running / Finished</td>
+</tr>
+<tr class="even">
+<td>Predict operons</td>
+<td>Prepare six-channel input and run ten model folds</td>
+<td colspan="2">Running / Finished</td>
+</tr>
+<tr class="odd">
+<td>Export results</td>
+<td>Generate tables, tracks, Word reports and verify files</td>
+<td colspan="2">Running / Finished</td>
+</tr>
+<tr class="even">
+<td colspan="3"><strong>Authorship clarification:</strong> The Windows graphical interface and added workflow are separate from the original research code. The scientific algorithm, pretrained models and original source remain credited to Karaji and Peña-Castillo.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div></section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="scientific-basis-and-unique-advantages" class="level1">
+<h1>2. Scientific Basis and Unique Advantages</h1>
+<section id="direct-rna-seq-signal-representation" class="level2">
+<h2>2.1 Direct RNA-seq signal representation</h2>
+<p>Instead of relying mainly on species-specific databases or hand-engineered comparative-genomics features, OpDetect uses per-nucleotide RNA-seq coverage as its predictive signal. For each adjacent same-direction gene pair, coverage over Gene 1, the intergenic region and Gene 2 is proportionally resampled into a 150-position representation with three channels. Up to six RNA-seq samples provide the sample dimension used by the neural network.</p>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 29%">
+<col style="width: 70%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Input dimension</strong></th>
+<th><strong>Meaning</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>150 positions</td>
+<td>Proportionally resampled Gene 1 + intergenic region + Gene 2 signal</td>
+</tr>
+<tr class="even">
+<td>6 sample channels</td>
+<td>RNA-seq samples or replicate-channel arrangements</td>
+</tr>
+<tr class="odd">
+<td>3 regional channels</td>
+<td>Gene 1, intergenic region and Gene 2, with other regions zero-padded</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+<section id="cnnlstm-architecture" class="level2">
+<h2>2.2 CNN–LSTM architecture</h2>
+<ul>
+<li><p>The convolutional layer captures local spatial coverage patterns across the gene–intergenic–gene signal.</p></li>
+<li><p>The LSTM captures sequential dependencies across the resampled nucleotide signal.</p></li>
+<li><p>A self-attention layer emphasizes informative positions before the final two-class probability output.</p></li>
+<li><p>Ten trained folds are combined to reduce dependence on one training split.</p></li>
+</ul>
+</section>
+<section id="what-makes-opdetect-distinctive" class="level2">
+<h2>2.3 What makes OpDetect distinctive</h2>
+<ul>
+<li><p>Species-agnostic design: it was intended to generalize beyond a single target bacterium.</p></li>
+<li><p>Broad applicability: the main predictive features are RNA-seq coverage and genome annotation rather than restricted external databases.</p></li>
+<li><p>Cleaner supervision: training used experimentally verified operons and conservative non-operon labels, while unknown pairs were excluded.</p></li>
+<li><p>Independent-organism validation: organisms used for evaluation were separated from those used for training to reduce data leakage.</p></li>
+<li><p>Cross-domain evidence: the published evaluation included several bacterial species and Caenorhabditis elegans, an operon-containing eukaryote.</p></li>
+</ul>
+</section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="performance-evidence-and-comparison" class="level1">
+<h1>3. Performance Evidence and Comparison</h1>
+<p>The values below describe the published OpDetect research evaluation. They do not guarantee the same performance for every organism, library preparation, sequencing depth or annotation.</p>
+<section id="ten-fold-cross-validation-results" class="level2">
+<h2>3.1 Ten-fold cross-validation results</h2>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Metric</strong></th>
+<th><strong>Published value</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Recall</td>
+<td>89.17%</td>
+</tr>
+<tr class="even">
+<td>F1-score</td>
+<td>89.71%</td>
+</tr>
+<tr class="odd">
+<td>Accuracy</td>
+<td>90.37%</td>
+</tr>
+<tr class="even">
+<td>AUROC</td>
+<td>0.892</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+<section id="independent-validation-comparison" class="level2">
+<h2>3.2 Independent validation comparison</h2>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 48%">
+<col style="width: 51%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Method</strong></th>
+<th><strong>Average AUROC across seven validation bacteria</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Operon-mapper</td>
+<td>0.70 ± 0.04</td>
+</tr>
+<tr class="even">
+<td>Rockhopper</td>
+<td>0.63 ± 0.11</td>
+</tr>
+<tr class="odd">
+<td>Operon Finder</td>
+<td>0.83 ± 0.10</td>
+</tr>
+<tr class="even">
+<td>OperonSEQer</td>
+<td>0.81 ± 0.07</td>
+</tr>
+<tr class="odd">
+<td>OpDetect</td>
+<td>0.93 ± 0.04</td>
+</tr>
+</tbody>
+</table>
+</div><p>In the paper, OpDetect achieved the highest average F1-score and average AUROC among the compared methods. Its performance distribution also showed less spread across organisms, suggesting more stable generalization in the evaluated datasets.</p>
+</section>
+<section id="noncontiguous-operon-case-study" class="level2">
+<h2>3.3 Noncontiguous-operon case study</h2>
+<ul>
+<li><p>For 31 gene pairs separated by an intergenic region within known noncontiguous operons, OpDetect identified 28 pairs (90%).</p></li>
+<li><p>For 18 pairs that jumped over an antisense gene, it identified 5 pairs (28%).</p></li>
+<li><p>This demonstrates useful signal detection but also highlights a major limitation for complex noncontiguous operon structures.</p></li>
+</ul>
+<div class="table-wrap callout"><table>
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Interpretation:</strong> Published benchmark labels are incomplete because only experimentally confirmed relationships were used. A prediction counted as a false positive may sometimes represent a real but not yet experimentally confirmed operon.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div></section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="system-requirements-and-installation" class="level1">
+<h1>4. System Requirements and Installation</h1>
+<section id="recommended-environment" class="level2">
+<h2>4.1 Recommended environment</h2>
+<ul>
+<li><p>A 64-bit Windows 10 or Windows 11 computer with hardware virtualization enabled.</p></li>
+<li><p>Administrator permission during the first WSL installation or Windows-feature change.</p></li>
+<li><p>At least 16 GB RAM recommended; 20 GB or more free disk space is advisable for WSL, BAM files, coverage and results.</p></li>
+<li><p>Internet access during initial setup to install Ubuntu packages and clone the official OpDetect repository.</p></li>
+<li><p>A writable result folder on a local or external Windows drive.</p></li>
+</ul>
+</section>
+<section id="package-layout" class="level2">
+<h2>4.2 Package layout inside the integrated suite</h2>
+<div class="table-wrap callout"><table>
+<colgroup><col style="width: 100%"></colgroup>
+<thead><tr class="header"><th>Bacterial RNA Analysis<br>
+├── Bacterial RNA Analysis.exe<br>
+└── Application<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── Maintenance<br>
+&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└── Uninstall Bacterial RNA Analysis.bat<br>
+&nbsp;&nbsp;&nbsp;&nbsp;└── Modules<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Operon Prediction Suite<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Applications<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── OpDetect<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── Instructions.html<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── App<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Troubleshooting<br><br>
+The internal App and Troubleshooting folders are used by the embedded interface. Keep them in place and open OpDetect through the main suite rather than launching scripts manually.</th></tr></thead><tbody></tbody>
+</table></div>
+</section>
+<section id="first-launch" class="level2"><h2>4.3 Opening and preparing Portable OpDetect</h2><ol><li>Open the Portable <strong>Bacterial RNA Analysis.exe</strong>, select the operon methods and choose <strong>OpDetect</strong>.</li><li>Click <strong>Readiness check</strong>. Review any unavailable dependency in the retained log.</li><li>Use <strong>Open instructions</strong> for this guide. After a completed run, open the saved outputs before choosing <strong>RESET NEW RUN</strong> for a different project.</li></ol><figure class="gui-evidence"><a href="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-readiness.png"><img src="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-readiness.png" width="1115" height="105" loading="lazy" alt="Current Portable readiness panel before a check. Use Readiness check to verify the bundled OpDetect tools."></a><figcaption>Current Portable readiness panel before a check. Use Readiness check to verify the bundled OpDetect tools.</figcaption></figure></section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="preparing-input-files-and-replicates" class="level1">
+<h1>5. Preparing Input Files and Replicates</h1>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 29%">
+<col style="width: 51%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Input</strong></th>
+<th><strong>Requirement</strong></th>
+<th><strong>Important notes</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reference FASTA</td>
+<td>Complete genomic DNA sequence</td>
+<td>May contain one or more chromosomes, plasmids or contigs. Use genomic DNA, not CDS-only FASTA.</td>
+</tr>
+<tr class="even">
+<td>GFF/GFF3/GTF</td>
+<td>Matching gene or CDS annotation</td>
+<td>Column 1 sequence IDs must match the first token of the FASTA headers. Nine-column GTF annotations are also accepted.</td>
+</tr>
+<tr class="odd">
+<td>RNA-seq FASTQ</td>
+<td>One to six biological replicates</td>
+<td>Use libraries from one biological condition per project. For explicit paired-end import, choose mate 1 first and mate 2 second. Their filenames may use any convention.</td>
+</tr>
+<tr class="even">
+<td>Result folder</td>
+<td>Writable Windows folder</td>
+<td>A timestamped project subfolder is created automatically.</td>
+</tr>
+</tbody>
+</table>
+</div><section id="biological-replicate-design" class="level2">
+<h2>5.1 Biological-replicate design</h2>
+<ul>
+<li><p>Add each biological replicate separately; do not merge FASTQ files before analysis.</p></li>
+<li><p>Do not place control and treatment samples in the same project. Run each condition separately.</p></li>
+<li><p>Technical replicates should normally be combined or handled according to the experimental design before biological interpretation.</p></li>
+<li><p>Coverage and QC are generated per replicate. When at least two biological replicates are supplied, Pearson and Spearman matrices are exported together in Replicate correlations.xlsx.</p></li>
+<li><p>When fewer than six samples are supplied, the Windows extension creates balanced channel arrangements and combines predictions. This is an interface extension, not an original paper procedure.</p></li>
+</ul>
+</section>
+<section id="read-naming-and-pairing" class="level2">
+<h2>5.2 Read naming and pairing</h2>
+<ul>
+<li><p>Use Add paired-end replicate and select mate 1 followed by mate 2. The files are accepted as a pair because you selected them together; their names are not checked. Folder scanning alone uses common R1/R2 or _1/_2 patterns.</p></li>
+<li><p>Use Add single-end replicate(s) only for genuinely single-end data.</p></li>
+<li><p>A sample name should be unique within the project and should describe the replicate clearly, for example Control-1 or ABS-2.</p></li>
+</ul>
+<div class="table-wrap callout"><table>
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Scientific caution:</strong> More replicates can reveal disagreement and improve confidence assessment, but replicate number cannot compensate for poor mapping, incorrect annotation, mixed conditions or inadequate sequencing depth.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div></section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="configuring-analysis-parameters" class="level1">
+<h1>6. Configuring Analysis Parameters</h1>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 23%">
+<col style="width: 19%">
+<col style="width: 57%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Parameter</strong></th>
+<th><strong>Default</strong></th>
+<th><strong>Purpose and guidance</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CPU threads</td>
+<td>Suggested from detected hardware</td>
+<td>Controls parallel trimming, mapping and sorting. Please leave some free resources available for Windows.</td>
+</tr>
+<tr class="even">
+<td>Prediction threshold</td>
+<td>0.50</td>
+<td>Pairs at or above the selected probability are positive. Higher values are more conservative; lower values increase sensitivity.</td>
+</tr>
+<tr class="odd">
+<td>Annotation feature</td>
+<td>CDS</td>
+<td>Choose the feature that best represents protein-coding genes in the supplied GFF3.</td>
+</tr>
+<tr class="even">
+<td>Replicon topology</td>
+<td>Auto</td>
+<td>Use Circular for complete circular chromosomes/plasmids; Linear for scaffolds or incomplete contigs.</td>
+</tr>
+<tr class="odd">
+<td>Consensus support</td>
+<td>0.60 in robust grouping</td>
+<td>A robust edge must be supported by a sufficient fraction of model/arrangement predictions.</td>
+</tr>
+</tbody>
+</table>
+</div><section id="threshold-interpretation" class="level2">
+<h2>6.1 Threshold interpretation</h2>
+<p>The original OpDetect paper used 0.50 as the default confidence threshold. A probability is model confidence, not a biological probability established by experiment. Borderline pairs should be reviewed together with coverage continuity, gene orientation, replicate agreement and known promoters or terminators.</p>
+</section>
+<section id="circular-and-linear-references" class="level2">
+<h2>6.2 Circular and linear references</h2>
+<ul>
+<li><p>Circular topology permits a last-to-first gene pair and can represent operons crossing the coordinate origin.</p></li>
+<li><p>Linear topology never joins the final gene to the first gene.</p></li>
+<li><p>Auto is appropriate for complete named chromosomes and plasmids but should be checked carefully for draft assemblies.</p></li>
+</ul>
+</section>
+<section id="multi-contig-references" class="level2">
+<h2>6.3 Multi-contig references</h2>
+<p>Each contig is integrated separately. Gene pairing never crosses from one contig to another. FASTA and GFF/GFF3 sequence identifiers must match exactly, and topology should reflect whether each record is a complete replicon or a linear assembly fragment.</p>
+</section>
+<a href="#top" class="back-top">Back to top</a></section>
+
+<section id="running-the-pipeline" class="level1">
+<h1>7. Running the Pipeline</h1>
+<section id="manual-counterpart" class="level2">
+<h2>GUI ↔ manual ↔ source</h2>
+<p>The GUI's <strong>Readiness check</strong> and <strong>Run OpDetect</strong> use the <a href="App/opdetect.ps1">Windows integration</a> and <a href="App/run_opdetect_pipeline.sh">Linux pipeline</a>. The pipeline accepts exactly one trusted shell configuration file; <a href="App/config.wsl.example.env">configuration</a> and <a href="App/samples.wsl.example.tsv">sample-sheet examples</a> show its contract. Copy/adapt those examples outside the distribution, not over the originals. Paths in the configuration must resolve in the chosen Linux environment.</p>
+<div class="code-language" style="font:600 .78rem Segoe UI,Arial,sans-serif;color:#52645a;margin:.8rem 0 .25rem" data-manual-code-language="Linux / Bash">Linux / Bash</div><pre><code># In the verified, activated opdetect-pipeline environment:
+PIPELINE="/path/to/OpDetect/App"
+# Edit a private trusted config.env and samples.tsv first; use a NEW output folder.
+bash "$PIPELINE/run_opdetect_pipeline.sh" "/path/to/private/config.env"</code></pre>
+<p><strong>This command starts real processing and model inference; it is not a dry-run or a command to execute just to read this guide.</strong> The configuration is sourced as shell code: do not use an untrusted downloaded config. Confirm the managed OpDetect checkout is valid; the existing backend can replace an incomplete checkout. Preserve inputs and use a separate new OUTDIR to avoid fixed-name output collisions. THREADS, ANNOTATION_FEATURE, HISAT2_EXTRA, PREDICTION_THRESHOLD, MIN_REPLICATE_SUPPORT and REPLICON_TOPOLOGY must match the emitted GUI configuration; do not add spliced alignment or silently change strand assumptions.</p>
+<p>The TSV header is <code>sample&#9;r1&#9;r2</code>, with one sample per row. The <a href="App/scripts/prepare_replicate_input.py">replicate preparation</a>, <a href="App/scripts/predict_opdetect.py">prediction</a> and <a href="App/scripts/pairs_to_operons.py">pair aggregation</a> are actual implementations. Native pipeline results remain under results/logs/work inside OUTDIR; the Windows wrapper also organizes exported workbooks, report and IGV files. A direct Linux command alone is not full Windows-export parity.</p>
+<p><strong>Verification scope:</strong> source/interface and link checks only in this documentation phase; no alignment, neural inference, fold/replicate parity or new native GUI acceptance is claimed. Existing illustrations are retained, not presented as newly captured evidence. Record reference/annotation/read hashes, config, sample order, model revision, runtime versions, threshold/support and complete log. Predictions require independent biological validation.</p>
+<p><a href="../../../../Documentation/Manual%20workflows/README.html">Other qualified manual workflows</a> · <a href="../../../../Documentation/Official%20documentation%20availability.html">Authored guidance versus original upstream documentation</a>. This locally authored guide is not a downloaded official OpDetect manual.</p>
+</section>
+<section id="starting-and-monitoring-a-run" class="level2">
+<h2>7.1 Starting and monitoring a run</h2>
+<!-- GUI supplement 2026-10-26: starting-and-monitoring-a-run -->
+<p>This screenshot reopens sealed historical evidence for documentation. The replay notice and disabled Run/Stop controls belong to that inspection session. A normal active analysis has its own live task states and cancellation controls; opening this view did not run a model or start Linux.</p><figure class="gui-evidence" id="figure-gui-28"><a href="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-progress.png"><img src="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-progress.png" width="1115" height="292" loading="lazy" alt="Current task table and live-log area in the Pending state. Open log file and Open log folder locate retained execution logs."></a><figcaption>Current task table and live-log area in the Pending state. Open log file and Open log folder locate retained execution logs.</figcaption></figure><ol><li>Read the completion banner and all ten task rows together; the last percentage alone is insufficient.</li><li>Open the log to inspect the actual recorded commands, inputs, warnings and terminal state. Preserve the log with the results when reporting a problem.</li><li>Open the result location and inspect the prediction workbooks, IGV tracks and run report. The replay uses bounded read-only viewers; the normal application opens the configured file/folder handler.</li></ol>
+<!-- End GUI supplement -->
+
+<p><strong>1.</strong> Select the reference FASTA and matching GFF/GFF3.</p>
+<p><strong>2.</strong> Confirm or edit the project/condition name.</p>
+<p><strong>3.</strong> Add all biological replicates for that condition.</p>
+<p><strong>4.</strong> Choose CPU threads, threshold, annotation feature and topology.</p>
+<p><strong>5.</strong> Select the result parent folder and click Run OpDetect.</p>
+<p><strong>6. Follow the ten task rows, progress bar and live console panel. The live console and <span class="file">live_run.log</span> include the generated pipeline code, commands and program output. Use Stop Run for a controlled cancellation. After completion, click RESET NEW RUN before selecting the next project; readiness remains unchanged.</strong></p>
+<figure class="gui-evidence"><a href="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-progress.png"><img src="../../../../Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-progress.png" width="1115" height="292" loading="lazy" alt="Current OpDetect run-progress tasks and live-console panel, shown before any task has run."></a><figcaption>Current OpDetect run-progress tasks and live-console panel, shown before any task has run.</figcaption></figure>
+</section>
+<section id="backend-sequence" class="level2">
+<h2>7.2 Backend sequence</h2>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 14%">
+<col style="width: 85%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Step</strong></th>
+<th><strong>Backend operation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1–3</td>
+<td>Validate inputs, prepare software and convert annotation</td>
+</tr>
+<tr class="even">
+<td>4–5</td>
+<td>Build HISAT2 index; fastp QC; map, sort and index each replicate</td>
+</tr>
+<tr class="odd">
+<td>6–7</td>
+<td>Extract per-base coverage and create the six-channel neural-network input</td>
+</tr>
+<tr class="even">
+<td>8–9</td>
+<td>Run ten OpDetect folds and group robust positive gene-pair edges</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>Create tracks and reports, copy to Windows and verify outputs</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="output-files-bedgraph-and-igv" class="level1">
+<h1>8. Output Files, bedGraph and IGV</h1>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 47%">
+<col style="width: 52%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Retained result</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>&lt;project&gt; gene pair predictions.xlsx</td>
+<td>Formatted Excel workbook containing adjacent gene-pair probabilities, fold variability, replicate-arrangement variability, support fraction, prediction and robust prediction.</td>
+</tr>
+<tr class="even">
+<td>&lt;project&gt; predicted operons.xlsx</td>
+<td>Formatted Excel workbook containing grouped candidate operons, strand, genes, probability and consensus support. Chromosome, topology and wraps origin are intentionally omitted from this concise workbook.</td>
+</tr>
+<tr class="odd">
+<td>IGV/&lt;project&gt; predicted operons.bedgraph</td>
+<td>Final predicted-operon track for IGV. The signed value is mean OpDetect model probability: positive for forward strand and negative for reverse strand.</td>
+</tr>
+<tr class="even">
+<td>&lt;replicate&gt; fastp.html</td>
+<td>Interactive fastp quality-control report for each biological replicate, stored directly in the top-level result folder.</td>
+</tr>
+<tr class="odd">
+<td>IGV/&lt;replicate&gt;.bam<br><em>Optional</em></td>
+<td>Coordinate-sorted RNA-seq alignment. The exported filename uses only the sample name; the word sorted is omitted.</td>
+</tr>
+<tr class="even">
+<td>IGV/&lt;replicate&gt;.bam.bai<br><em>Optional</em></td>
+<td>BAM index. Keep it beside the matching BAM so IGV can open the alignment efficiently.</td>
+</tr>
+<tr class="odd">
+<td>OpDetect Run Report.docx</td>
+<td>Machine information, input settings, software versions, QC summary, step timings, complete console output and final state.</td>
+</tr>
+<tr class="even">
+<td>IGV/&lt;selected reference FASTA&gt;</td>
+<td>Exact copy of the reference FASTA selected for the run, included to make the IGV folder self-contained.</td>
+</tr>
+<tr class="odd">
+<td>IGV/&lt;selected annotation GFF/GFF3/GTF&gt;</td>
+<td>Exact copy of the selected annotation for loading as the IGV gene track.</td>
+</tr>
+<tr class="even">
+<td>Replicate correlations.xlsx</td>
+<td>Pearson and Spearman replicate-coverage correlation matrices in separate worksheets. Created only when at least two biological replicates are supplied.</td>
+</tr>
+</tbody>
+</table>
+</div><section id="viewing-results-in-igv" class="level2">
+<h2>8.1 Viewing results in IGV</h2>
+<ol>
+<li>Open the copied FASTA from the IGV folder as the IGV reference genome.</li>
+<li>Load the copied GFF, GFF3, or GTF annotation from the IGV folder as the gene track.</li>
+<li>Load IGV/&lt;project&gt; predicted operons.bedgraph to display the predicted operon intervals. Positive values are forward-strand predictions and negative values are reverse-strand predictions.</li>
+<li>If <strong>Copy BAM and BAI to IGV folder</strong> was selected, load each copied IGV/&lt;replicate&gt;.bam file and keep its matching &lt;replicate&gt;.bam.bai beside it. Otherwise, load the BAM/BAI from the internal results or another retained alignment location.</li>
+<li>Open &lt;replicate&gt; fastp.html from the top-level result folder in a web browser to review read quality and filtering before interpreting the predictions.</li>
+</ol>
+<div class="table-wrap callout"><table>
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Coordinates:</strong> BED and bedGraph use zero-based, half-open coordinates. GFF/GFF3 uses one-based inclusive coordinates. The converter handles this difference automatically; do not manually shift generated tracks.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div></section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="interpreting-replicate-aware-results" class="level1">
+<h1>9. Interpreting Replicate-Aware Results</h1>
+<section id="important-prediction-columns" class="level2">
+<h2>9.1 Important prediction columns</h2>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 31%">
+<col style="width: 68%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Column concept</strong></th>
+<th><strong>Interpretation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mean probability</td>
+<td>Average OpDetect model score across the ten folds and replicate-channel arrangements. It is not a statistical p-value and is not a guaranteed probability that the biological prediction is correct.</td>
+</tr>
+<tr class="even">
+<td>Model-fold variability</td>
+<td>Variation caused by the ten trained OpDetect folds.</td>
+</tr>
+<tr class="odd">
+<td>Replicate-order variability</td>
+<td>Variation caused by alternate balanced channel arrangements when fewer than six replicates are available.</td>
+</tr>
+<tr class="even">
+<td>Support fraction</td>
+<td>Fraction of model/arrangement predictions supporting the pair as an operon.</td>
+</tr>
+<tr class="odd">
+<td>Prediction</td>
+<td>Thresholded mean-probability classification.</td>
+</tr>
+<tr class="even">
+<td>Robust prediction</td>
+<td>More conservative classification requiring probability and consensus support.</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+<section id="recommended-review-sequence" class="level2">
+<h2>9.2 Recommended review sequence</h2>
+<p><strong>1.</strong> Check fastp and HISAT2 QC before interpreting any operon predictions.</p>
+<p><strong>2.</strong> Review replicate correlations. Investigate low-agreement replicates rather than automatically accepting the consensus.</p>
+<p>3. Open the signed predicted-operon bedGraph, the sample-named BAM/BAI files, the FASTA, and the matching annotation in IGV.</p>
+<p><strong>4.</strong> Inspect continuity across gene bodies and intergenic regions, abrupt coverage changes and strand-consistent annotation.</p>
+<p><strong>5.</strong> Prioritize robust predictions with strong support and low variability; treat borderline pairs as hypotheses.</p>
+<p><strong>6.</strong> Confirm biologically important operons with independent evidence such as RT-PCR, long-read RNA sequencing, promoter/terminator mapping or curated databases.</p>
+</section>
+<section id="conditions-and-biological-context" class="level2">
+<h2>9.3 Conditions and biological context</h2>
+<p>An operon may be active only under particular conditions. Lack of continuous coverage in one experiment does not prove that genes can never be co-transcribed, and strong bulk coverage can hide alternative promoters, terminators or subpopulation-specific expression. Run biologically distinct conditions as separate projects and compare their results.</p>
+</section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="limitations-and-responsible-use" class="level1">
+<h1>10. Limitations and Responsible Use</h1>
+<ul>
+<li><p>Predictions are model-based and are not experimental confirmation of an operon.</p></li>
+<li><p>The model depends on RNA-seq depth, mapping quality, annotation accuracy and whether the investigated condition expresses the relevant genes.</p></li>
+<li><p>The original input architecture has six RNA-seq sample channels. The Windows replicate-arrangement strategy for fewer than six samples is an added consensus method and has not been independently benchmarked in the published OpDetect paper.</p></li>
+<li><p>The default 0.50 threshold may not be optimal for every organism or special operon structure.</p></li>
+<li><p>Promoter and terminator data are not direct model features. The paper identifies their inclusion as a future improvement.</p></li>
+<li><p>Published operon labels are incomplete. Apparent false positives can include real relationships that have not yet been experimentally verified.</p></li>
+<li><p>Complex noncontiguous operons remain difficult: the published antisense-jumping case study detected only 5 of 18 such gene pairs.</p></li>
+<li><p>Grouping positive adjacent pairs into multi-gene candidate operons is a Windows post-processing step. Errors in one edge can split or join a candidate group.</p></li>
+<li><p>Species-agnostic performance means broad demonstrated applicability, not guaranteed accuracy for every bacterium, archaeon, eukaryote or draft assembly.</p></li>
+<li><p>Multi-contig and circular-origin handling require correct sequence identifiers and topology. Wrong topology can create an artificial last-to-first pair.</p></li>
+<li><p>CPU-only TensorFlow works but may be slower. CUDA warnings can be ignored when the run completes in CPU mode.</p></li>
+<li><p>The tool should not be used as the sole basis for clinical, regulatory or safety-critical decisions.</p></li>
+</ul>
+<div class="table-wrap callout"><table>
+<colgroup>
+<col style="width: 100%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Best practice:</strong> Use OpDetect as a prioritization and visualization tool. Archive the run report, inspect QC and tracks, report the selected threshold, number of replicates and software version, and validate key findings independently.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div><a href="#top" class="back-top">Back to top</a></section>
+<section id="troubleshooting-and-uninstallation" class="level1">
+<h1>11. Troubleshooting and Environment Removal</h1>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 30%">
+<col style="width: 69%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Problem</strong></th>
+<th><strong>Recommended action</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The main suite or OpDetect workspace does not open</td>
+<td>Keep the complete extracted package together and start only <span class="file">Bacterial RNA Analysis.exe</span>. Inspect <span class="file">User Data\Logs\launcher.log</span> and <span class="file">User Data\RuntimeData\state-&lt;id&gt;\native-runtime-data\gui\gui-startup.log</span>. Do not launch the internal PowerShell script directly.</td>
+</tr>
+<tr class="even">
+<td>Readiness status is not Ready</td>
+<td>Run <strong>Readiness check</strong>, then <strong>Install or repair</strong>. When setup finishes, return to the embedded OpDetect workspace and repeat the check.</td>
+</tr>
+<tr class="odd">
+<td>Paired-end files were selected incorrectly</td>
+<td>Use Add paired-end, choose mate 1 first and mate 2 second, and ensure they are different files. Their filenames may use any convention.</td>
+</tr>
+<tr class="even">
+<td>FASTA and GFF IDs disagree</td>
+<td>Make column 1 of GFF/GFF3 match the first FASTA-header token exactly.</td>
+</tr>
+<tr class="odd">
+<td>Run stops during models</td>
+<td>Run <strong>Readiness check</strong> and use <strong>Install or repair</strong> if the model runtime is incomplete. Then rerun the same configuration and result location so verified checkpoints can be reused safely.</td>
+</tr>
+<tr class="even">
+<td>Linux finished but Windows export was not verified</td>
+<td>Keep the same result location, inspect <span class="file">live_run.log</span>, confirm that the Windows folder is writable and rerun the same configuration. Verified checkpoints are reused where safe. Advanced recovery scripts remain under the internal OpDetect App folder and should be used only after reviewing the log.</td>
+</tr>
+<tr class="odd">
+<td>Need files from an older run</td>
+<td>Open the original Windows result location. The verified export contains the Excel tables, operon bedGraph, fastp HTML, sample-named BAM/BAI files, archived FASTA/annotation inputs when available, Word report, persistent log containing the complete code and command trace.</td>
+</tr>
+<tr class="even">
+<td>The interface still says Running after Linux finishes</td>
+<td>Wait for Windows export verification. The embedded interface completes only after the 100% marker and required exported files are confirmed. If it remains unchanged, inspect <span class="file">live_run.log</span> and use Stop Run only after confirming that no export is still active.</td>
+</tr>
+<tr class="odd">
+<td>Correlation files are not visible</td>
+<td>They are generated only for runs with at least two biological replicates. Open Replicate correlations.xlsx in the top-level result folder; Pearson and Spearman are separate worksheets.</td>
+</tr>
+</tbody>
+</table>
+</div><section id="uninstalling-opdetect" class="level2">
+<h2>11.1 Removing the OpDetect environment</h2>
+<ul>
+<li><p>From the main Bacterial RNA Analysis environment page, select <strong>Uninstall environments</strong>, or open <span class="file">Application\Maintenance\Uninstall Bacterial RNA Analysis.bat</span>.</p></li>
+<li><p>Select <strong>OpDetect Conda environment (opdetect-pipeline)</strong> to remove only the OpDetect analysis environment while keeping the rest of the suite.</p></li>
+<li><p>Select <strong>Entire OpDetect Miniforge folder (~/miniforge3)</strong> only when no other software uses that Miniforge installation.</p></li>
+<li><p>Do not unregister the complete WSL distribution unless you intend to delete every Linux file and environment stored in it.</p></li>
+<li><p>Analysis results saved outside the extracted application folder and the original FASTQ, FASTA and annotation files are not removed by the environment-only choices.</p></li>
+</ul>
+<div class="table-wrap callout"><table>
+<colgroup><col style="width: 100%"></colgroup>
+<thead><tr class="header"><th><strong>Destructive action:</strong> Removing the complete Miniforge folder or unregistering a WSL distribution can permanently delete environments and unexported Linux files. Verify that important results have been copied to a Windows result folder before confirming.</th></tr></thead><tbody></tbody>
+</table></div>
+</section>
+<a href="#top" class="back-top">Back to top</a></section>
+<section id="authors-citation-and-official-sources" class="level1">
+<h1>12. Authors, Citation and Official Sources</h1>
+<section id="special-thanks-and-authorship" class="level2">
+<h2>12.1 Special thanks and authorship</h2>
+<p>Special thanks are extended to Rezvan Karaji and Lourdes Peña-Castillo for creating OpDetect and publishing the deep-learning framework on which this graphical workflow depends. Their work made species-agnostic operon prediction from per-base RNA-seq signals available to the research community.</p>
+<p><strong>Authorship clarification:</strong> Nguyen Hoang An is credited as the author of this Windows graphical interface and integrated workflow. The original OpDetect algorithm, training data design, pretrained models and scientific methodology remain credited to Karaji and Peña-Castillo.</p>
+</section>
+<section id="recommended-citation" class="level2">
+<h2>12.2 Recommended citation</h2>
+<p><em>Karaji, R., &amp; Peña-Castillo, L. (2025).</em> OpDetect: A convolutional and recurrent neural network classifier for precise and sensitive operon detection from RNA-seq data. PLOS ONE, 20(8), e0329355.</p>
+<p><strong>DOI:</strong> <a href="https://doi.org/10.1371/journal.pone.0329355"><u>https://doi.org/10.1371/journal.pone.0329355</u></a></p>
+</section>
+<section id="official-source-code-repository" class="level2">
+<h2>12.3 Official source-code repository</h2>
+<p>The official repository contains the original Python source, pretrained models, dependency information, data-preparation commands, example workflow and GNU General Public License. This Windows package synchronizes its runtime around that public source.</p>
+<p><a href="https://github.com/BioinformaticsLabAtMUN/OpDetect"><u>https://github.com/BioinformaticsLabAtMUN/OpDetect</u></a></p>
+<div class="table-wrap"><table>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><p class="figure"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASgAAAEoAQAAAADDfFG0AAAB50lEQVR4nO1a2Y4CMQyzV/z/L3sfnPSAReKpDdoUgWaoJawoh+uBwgfr5xNQoxr1upQJJkASoLydO6rK/jzqgYgQAfkDogCCGjtV2d+J1whT5BZF3+ZOWfZXUQRIkBDAQryqoqL8ooeJf6PO8yqFegCjxQNOLL+17FRlf3c+vr4SUpX9lfwa2RUD0ZUozoCVZX8nv0J0yddZh8ovOr+W5f7FmVhu9QwRJrD1xBNKAGgFYSVBCaKjBbH16rIs5UPIp8Cnxq4zrCr7iygCIOe4JFO06gvYn0RRiA8JDG1PdzGXY2X2N1ACRTf3LMmYkJFwpdkfRfn4swqJMHJCSQBS64kNpXAiIpfc9aPn8yKvsijrhvkdBQh0rNT+1yuKErXYOBFAESJ7Pu4oWtdzyHmBUtw77wqzP4x6AMh8EuGAxaTMUNZlf6t/cVQjxcVclaNYmv1ZFDTFxOZ8KXfbn3hGMbyckVfpV4S6r83+LIoaTcoWTur7eXi8wqsqilov6Tnp/LJ10fNxW489kzSFK4dBXZf9pXr0xVqVi3vYfs62NGZjTMTt0RDU5+13KFtgFBSKP4RG6683qPn/ibBz8sT9FezPoJbn26JfGE+5fdhu/35ZHDLVQiK6fjR9sefjvhb9degXG/WfUL8tOhrm2TajJwAAAABJRU5ErkJggg==" style="width:1.35in;height:1.35in"></p>
+<p><strong>Official OpDetect GitHub</strong></p>
+<p>Source code and documentation</p></th>
+<th><p class="figure"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASgAAAEoAQAAAADDfFG0AAAB90lEQVR4nO2a0WosMQxDj8r+/y+rD7aTDKXQp7EvNy7MThPBCpPIirMyf4ivv4Au6qJ+xAcUbwZheT/3zFT2LfnCAAJZkTMs42NmKvuefKFcXQBGCGN5zYxl35SvDINyZQnQLgVT2feihFnaZf+Cep/XJNQHUqbILRhKb7aAzWXfky+dA7Ks2pk1M5X9+6hDpITX8xxv4TUVhZ2bzqVYBudfjnsq+779GJIVK8xrU2KBrl/dkS4rPWqOyKX58TaWfU++Ml0AO2vU4PWrP1BZCr12IKFiy1GMZv8qKi1X6FU6CG+L4diQU9m36b1CqXL7pXrtxsVU9n0oW7UDhdHysLr69Qg7rZaB9RluzDl9/deKT/VssjBWmXxWzansu1ArMZEwG2Tvc/ds9m+ilqw7ner5ryAW3lT2LShjx7Iq62WQFD0wq4vXSNQHFEmKxkRoliFKZErYVPZt/YkqhtkldC66eL31cUf0V/flWWWsLj10z4+PUPYhIHo6Ko+/x+556Iizv+r63P2dPFhOZd/lVyGrYo56dQq5/usRx/22XMfsvKndjYqp7Jv0vtoS1c4JV6+0q1e/jnjcb8srY+tXJ7r+6zeUyt0rfhRg1R3Iv8D+HdRxv11PWZm6aK+28JqKOtqoyi5OXQotSzGXfav/eukbL+p/Qn0DbWwTHBUEYCQAAAAASUVORK5CYII=" style="width:1.35in;height:1.35in"></p>
+<p><strong>OpDetect research article</strong></p>
+<p>Scientific method and evaluation</p></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div><p class="caption"><em>Figure 2. QR codes for the official OpDetect repository and peer-reviewed article.</em></p>
+</section>
+<section id="source-notes" class="level2">
+<h2>12.4 Source notes</h2>
+<ul>
+<li><p>Original repository: BioinformaticsLabAtMUN/OpDetect, default branch main.</p></li>
+<li><p>Paper: PLOS ONE 20(8): e0329355; PMCID PMC12316264; PMID 40748965.</p></li>
+<li><p>Original repository license: GNU General Public License as stated in the repository README.</p></li>
+<li><p>The Windows package is not an official release from the original authors unless they explicitly adopt it.</p></li>
+</ul>
+</section>
+<a href="#top" class="back-top">Back to top</a></section>
+  </main>
+</div>
+<footer>OpDetect Operon Predictor · self-contained user guide</footer>
+</body>
+</html>
+

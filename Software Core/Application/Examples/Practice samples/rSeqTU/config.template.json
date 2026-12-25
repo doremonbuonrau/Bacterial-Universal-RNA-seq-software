@@ -1,0 +1,10 @@
+{
+  "BAM": "synthetic.bam",
+  "GFF": "two-strand.gff3",
+  "FASTA": "reference.fasta",
+  "OUTPUT": "PREPARE_WITH_HELPER",
+  "CHROMOSOME": "",
+  "MIN_MAPQ": 15,
+  "MIN_BASE_QUALITY": 10,
+  "COPY_BAM_BAI_TO_IGV": false
+}

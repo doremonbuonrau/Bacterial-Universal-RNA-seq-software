@@ -1,0 +1,11 @@
+{
+  "package": "@swissprot/swissbiopics-visualizer",
+  "version": "0.0.29",
+  "source": "https://registry.npmjs.org/@swissprot/swissbiopics-visualizer/-/swissbiopics-visualizer-0.0.29.tgz",
+  "homepage": "https://www.swissbiopics.org/",
+  "retrieved_utc": "2026-09-23",
+  "javascript_sha256": "dba79450a9f6f59b1d25295aae57a6986e0a50865648e95e945342b63713e7d7",
+  "package_license": "ISC",
+  "image_content_license": "CC BY 4.0",
+  "publication_doi": "10.1093/database/baac026"
+}

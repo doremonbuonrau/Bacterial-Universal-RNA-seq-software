@@ -1,0 +1,32 @@
+{
+  "engine": "edger",
+  "gene_column": "gene_id",
+  "sample_column": "sample_id",
+  "condition_column": "condition",
+  "batch_column": "batch",
+  "reference_level": "Control",
+  "test_level": "DrugA",
+  "test_levels": [
+    "DrugA",
+    "DrugB"
+  ],
+  "multi_contrast": true,
+  "min_count": 10,
+  "min_samples": 3,
+  "padj_cutoff": 0.05,
+  "lfc_cutoff": 1.0,
+  "advanced_package_options": {
+    "edger_calc_norm_factors": "{\"method\":\"RLE\"}"
+  },
+  "plots": [],
+  "kegg_map_enabled": false,
+  "kegg_map_mode": "global",
+  "kegg_map_pathway_ids": "",
+  "kegg_map_gene_mapping": "",
+  "kegg_map_offline": true,
+  "integrated_kegg_organism": "",
+  "count_file": "raw counts.tsv",
+  "metadata_file": "sample metadata.tsv",
+  "annotation_file": "annotation.tsv",
+  "output_dir": "PREPARE_WITH_HELPER"
+}

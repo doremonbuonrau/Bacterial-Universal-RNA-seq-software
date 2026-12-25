@@ -1,0 +1,35 @@
+#!/usr/bin/env Rscript
+# CORE-ONLY genuine-GO ORA: direct evidence, native ancestors, tested universe.
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) != 3L || file.exists(args[[3]])) stop("Usage: Rscript go_ora_core.R DE.tsv GO_mapping.tsv NEW_OUTPUT")
+for (package in c("clusterProfiler", "GO.db", "AnnotationDbi")) {
+  if (!requireNamespace(package, quietly = TRUE)) stop("Missing installed package: ", package)
+}
+result <- read.delim(args[[1]], check.names = FALSE, stringsAsFactors = FALSE, colClasses = c(gene_id = "character"))
+mapping <- read.delim(args[[2]], check.names = FALSE, stringsAsFactors = FALSE, colClasses = "character")
+if (!all(c("gene_id","padj","log2FoldChange") %in% names(result))) stop("DE headers: gene_id,padj,log2FoldChange")
+if (!all(c("gene_id","term_id") %in% names(mapping))) stop("Mapping headers: gene_id,term_id")
+if (anyNA(result$gene_id) || any(!nzchar(result$gene_id)) || anyDuplicated(result$gene_id)) stop("Unique nonblank gene IDs required")
+if (anyNA(mapping$gene_id) || any(!nzchar(mapping$gene_id)) || anyNA(mapping$term_id) || any(!grepl("^GO:[0-9]{7}$",mapping$term_id))) stop("Nonblank gene IDs and genuine seven-digit GO IDs required")
+for (column in c("padj","log2FoldChange")) if (!is.numeric(result[[column]])) stop("Numeric ",column," required")
+valid <- AnnotationDbi::keys(GO.db::GO.db, keytype = "GOID")
+if (!all(mapping$term_id %in% valid)) stop("Some GO IDs are absent from this installed GO.db")
+direct <- unique(mapping[c("term_id","gene_id")])
+propagated <- clusterProfiler::buildGOmap(setNames(direct,c("GO","gene")))
+effective <- unique(rbind(direct,setNames(propagated,c("term_id","gene_id"))))
+universe <- intersect(unique(result$gene_id),unique(mapping$gene_id))
+selected <- intersect(result$gene_id[!is.na(result$padj)&result$padj<=.05&!is.na(result$log2FoldChange)&abs(result$log2FoldChange)>=1],universe)
+if (!length(selected) || length(universe)<2L) stop("Too few eligible tested/selected genes")
+term_names <- AnnotationDbi::select(GO.db::GO.db, keys=unique(effective$term_id),keytype="GOID",columns="TERM")
+term_names <- unique(term_names[c("GOID","TERM")])
+native <- clusterProfiler::enricher(gene=selected,universe=universe,
+  TERM2GENE=effective,TERM2NAME=term_names,pAdjustMethod="BH",
+  pvalueCutoff=1,qvalueCutoff=1,minGSSize=3,maxGSSize=500)
+if (!dir.create(args[[3]], recursive=TRUE)) stop("Cannot create NEW output")
+write_table <- function(value,name) write.table(value,file.path(args[[3]],name),sep="\t",quote=FALSE,row.names=FALSE,na="")
+write_table(as.data.frame(native),"native_go_ora.tsv")
+write_table(direct,"direct_go_mapping.tsv");write_table(effective,"effective_go_mapping.tsv")
+write_table(data.frame(gene_id=universe),"gene_universe_used.tsv")
+write_table(data.frame(gene_id=selected),"selected_genes.tsv")
+capture.output(sessionInfo(),file=file.path(args[[3]],"R_session_info.txt"))
+message("CORE-ONLY GO ORA complete; original evidence/ancestor mapping retained; no semantic/online/report stages")

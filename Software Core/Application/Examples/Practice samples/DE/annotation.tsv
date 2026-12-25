@@ -1,0 +1,321 @@
+gene_id	seqid	start	end	strand	gene_name	product
+G0001	contig_A	1	300	+		fictional β enzyme
+G0002	contig_A	501	800	-	G0002	hypothetical protein
+G0003	contig_A	1001	1300	+	G0003	
+G0004	contig_A	1501	1800	-	G0004	fictional β enzyme
+G0005	contig_A	2001	2300	+	G0005	hypothetical protein
+G0006	contig_A	2501	2800	-		
+G0007	contig_A	3001	3300	+	G0007	fictional β enzyme
+G0008	contig_A	3501	3800	-	G0008	hypothetical protein
+G0009	contig_A	4001	4300	+	G0009	
+G0010	contig_A	4501	4800	-	G0010	fictional β enzyme
+G0011	contig_A	5001	5300	+		hypothetical protein
+G0012	contig_A	5501	5800	-	G0012	
+G0013	contig_A	6001	6300	+	G0013	fictional β enzyme
+G0014	contig_A	6501	6800	-	G0014	hypothetical protein
+G0015	contig_A	7001	7300	+	G0015	
+G0016	contig_A	7501	7800	-		fictional β enzyme
+G0017	contig_A	8001	8300	+	G0017	hypothetical protein
+G0018	contig_A	8501	8800	-	G0018	
+G0019	contig_A	9001	9300	+	G0019	fictional β enzyme
+G0020	contig_A	9501	9800	-	G0020	hypothetical protein
+G0021	contig_A	10001	10300	+		
+G0022	contig_A	10501	10800	-	G0022	fictional β enzyme
+G0023	contig_A	11001	11300	+	G0023	hypothetical protein
+G0024	contig_A	11501	11800	-	G0024	
+G0025	contig_A	12001	12300	+	G0025	fictional β enzyme
+G0026	contig_A	12501	12800	-		hypothetical protein
+G0027	contig_A	13001	13300	+	G0027	
+G0028	contig_A	13501	13800	-	G0028	fictional β enzyme
+G0029	contig_A	14001	14300	+	G0029	hypothetical protein
+G0030	contig_A	14501	14800	-	G0030	
+G0031	contig_A	15001	15300	+		fictional β enzyme
+G0032	contig_A	15501	15800	-	G0032	hypothetical protein
+G0033	contig_A	16001	16300	+	G0033	
+G0034	contig_A	16501	16800	-	G0034	fictional β enzyme
+G0035	contig_A	17001	17300	+	G0035	hypothetical protein
+G0036	contig_A	17501	17800	-		
+G0037	contig_A	18001	18300	+	G0037	fictional β enzyme
+G0038	contig_A	18501	18800	-	G0038	hypothetical protein
+G0039	contig_A	19001	19300	+	G0039	
+G0040	contig_A	19501	19800	-	G0040	fictional β enzyme
+G0041	contig_A	20001	20300	+		hypothetical protein
+G0042	contig_A	20501	20800	-	G0042	
+G0043	contig_A	21001	21300	+	G0043	fictional β enzyme
+G0044	contig_A	21501	21800	-	G0044	hypothetical protein
+G0045	contig_A	22001	22300	+	G0045	
+G0046	contig_A	22501	22800	-		fictional β enzyme
+G0047	contig_A	23001	23300	+	G0047	hypothetical protein
+G0048	contig_A	23501	23800	-	G0048	
+G0049	contig_A	24001	24300	+	G0049	fictional β enzyme
+G0050	contig_A	24501	24800	-	G0050	hypothetical protein
+G0051	contig_A	25001	25300	+		
+G0052	contig_A	25501	25800	-	G0052	fictional β enzyme
+G0053	contig_A	26001	26300	+	G0053	hypothetical protein
+G0054	contig_A	26501	26800	-	G0054	
+G0055	contig_A	27001	27300	+	G0055	fictional β enzyme
+G0056	contig_A	27501	27800	-		hypothetical protein
+G0057	contig_A	28001	28300	+	G0057	
+G0058	contig_A	28501	28800	-	G0058	fictional β enzyme
+G0059	contig_A	29001	29300	+	G0059	hypothetical protein
+G0060	contig_A	29501	29800	-	G0060	
+G0061	contig_A	30001	30300	+		fictional β enzyme
+G0062	contig_A	30501	30800	-	G0062	hypothetical protein
+G0063	contig_A	31001	31300	+	G0063	
+G0064	contig_A	31501	31800	-	G0064	fictional β enzyme
+G0065	contig_A	32001	32300	+	G0065	hypothetical protein
+G0066	contig_A	32501	32800	-		
+G0067	contig_A	33001	33300	+	G0067	fictional β enzyme
+G0068	contig_A	33501	33800	-	G0068	hypothetical protein
+G0069	contig_A	34001	34300	+	G0069	
+G0070	contig_A	34501	34800	-	G0070	fictional β enzyme
+G0071	contig_A	35001	35300	+		hypothetical protein
+G0072	contig_A	35501	35800	-	G0072	
+G0073	contig_A	36001	36300	+	G0073	fictional β enzyme
+G0074	contig_A	36501	36800	-	G0074	hypothetical protein
+G0075	contig_A	37001	37300	+	G0075	
+G0076	contig_A	37501	37800	-		fictional β enzyme
+G0077	contig_A	38001	38300	+	G0077	hypothetical protein
+G0078	contig_A	38501	38800	-	G0078	
+G0079	contig_A	39001	39300	+	G0079	fictional β enzyme
+G0080	contig_A	39501	39800	-	G0080	hypothetical protein
+G0081	contig_A	40001	40300	+		
+G0082	contig_A	40501	40800	-	G0082	fictional β enzyme
+G0083	contig_A	41001	41300	+	G0083	hypothetical protein
+G0084	contig_A	41501	41800	-	G0084	
+G0085	contig_A	42001	42300	+	G0085	fictional β enzyme
+G0086	contig_A	42501	42800	-		hypothetical protein
+G0087	contig_A	43001	43300	+	G0087	
+G0088	contig_A	43501	43800	-	G0088	fictional β enzyme
+G0089	contig_A	44001	44300	+	G0089	hypothetical protein
+G0090	contig_A	44501	44800	-	G0090	
+G0091	contig_A	45001	45300	+		fictional β enzyme
+G0092	contig_A	45501	45800	-	G0092	hypothetical protein
+G0093	contig_A	46001	46300	+	G0093	
+G0094	contig_A	46501	46800	-	G0094	fictional β enzyme
+G0095	contig_A	47001	47300	+	G0095	hypothetical protein
+G0096	contig_A	47501	47800	-		
+G0097	contig_A	48001	48300	+	G0097	fictional β enzyme
+G0098	contig_A	48501	48800	-	G0098	hypothetical protein
+G0099	contig_A	49001	49300	+	G0099	
+G0100	contig_A	49501	49800	-	G0100	fictional β enzyme
+G0101	contig_A	50001	50300	+		hypothetical protein
+G0102	contig_A	50501	50800	-	G0102	
+G0103	contig_A	51001	51300	+	G0103	fictional β enzyme
+G0104	contig_A	51501	51800	-	G0104	hypothetical protein
+G0105	contig_A	52001	52300	+	G0105	
+G0106	contig_A	52501	52800	-		fictional β enzyme
+G0107	contig_A	53001	53300	+	G0107	hypothetical protein
+G0108	contig_A	53501	53800	-	G0108	
+G0109	contig_A	54001	54300	+	G0109	fictional β enzyme
+G0110	contig_A	54501	54800	-	G0110	hypothetical protein
+G0111	contig_A	55001	55300	+		
+G0112	contig_A	55501	55800	-	G0112	fictional β enzyme
+G0113	contig_A	56001	56300	+	G0113	hypothetical protein
+G0114	contig_A	56501	56800	-	G0114	
+G0115	contig_A	57001	57300	+	G0115	fictional β enzyme
+G0116	contig_A	57501	57800	-		hypothetical protein
+G0117	contig_A	58001	58300	+	G0117	
+G0118	contig_A	58501	58800	-	G0118	fictional β enzyme
+G0119	contig_A	59001	59300	+	G0119	hypothetical protein
+G0120	contig_A	59501	59800	-	G0120	
+G0121	contig_A	60001	60300	+		fictional β enzyme
+G0122	contig_A	60501	60800	-	G0122	hypothetical protein
+G0123	contig_A	61001	61300	+	G0123	
+G0124	contig_A	61501	61800	-	G0124	fictional β enzyme
+G0125	contig_A	62001	62300	+	G0125	hypothetical protein
+G0126	contig_A	62501	62800	-		
+G0127	contig_A	63001	63300	+	G0127	fictional β enzyme
+G0128	contig_A	63501	63800	-	G0128	hypothetical protein
+G0129	contig_A	64001	64300	+	G0129	
+G0130	contig_A	64501	64800	-	G0130	fictional β enzyme
+G0131	contig_A	65001	65300	+		hypothetical protein
+G0132	contig_A	65501	65800	-	G0132	
+G0133	contig_A	66001	66300	+	G0133	fictional β enzyme
+G0134	contig_A	66501	66800	-	G0134	hypothetical protein
+G0135	contig_A	67001	67300	+	G0135	
+G0136	contig_A	67501	67800	-		fictional β enzyme
+G0137	contig_A	68001	68300	+	G0137	hypothetical protein
+G0138	contig_A	68501	68800	-	G0138	
+G0139	contig_A	69001	69300	+	G0139	fictional β enzyme
+G0140	contig_A	69501	69800	-	G0140	hypothetical protein
+G0141	contig_A	70001	70300	+		
+G0142	contig_A	70501	70800	-	G0142	fictional β enzyme
+G0143	contig_A	71001	71300	+	G0143	hypothetical protein
+G0144	contig_A	71501	71800	-	G0144	
+G0145	contig_A	72001	72300	+	G0145	fictional β enzyme
+G0146	contig_A	72501	72800	-		hypothetical protein
+G0147	contig_A	73001	73300	+	G0147	
+G0148	contig_A	73501	73800	-	G0148	fictional β enzyme
+G0149	contig_A	74001	74300	+	G0149	hypothetical protein
+G0150	contig_A	74501	74800	-	G0150	
+G0151	contig_A	75001	75300	+		fictional β enzyme
+G0152	contig_A	75501	75800	-	G0152	hypothetical protein
+G0153	contig_A	76001	76300	+	G0153	
+G0154	contig_A	76501	76800	-	G0154	fictional β enzyme
+G0155	contig_A	77001	77300	+	G0155	hypothetical protein
+G0156	contig_A	77501	77800	-		
+G0157	contig_A	78001	78300	+	G0157	fictional β enzyme
+G0158	contig_A	78501	78800	-	G0158	hypothetical protein
+G0159	contig_A	79001	79300	+	G0159	
+G0160	contig_A	79501	79800	-	G0160	fictional β enzyme
+G0161	contig_B	1	300	+		hypothetical protein
+G0162	contig_B	501	800	-	G0162	
+G0163	contig_B	1001	1300	+	G0163	fictional β enzyme
+G0164	contig_B	1501	1800	-	G0164	hypothetical protein
+G0165	contig_B	2001	2300	+	G0165	
+G0166	contig_B	2501	2800	-		fictional β enzyme
+G0167	contig_B	3001	3300	+	G0167	hypothetical protein
+G0168	contig_B	3501	3800	-	G0168	
+G0169	contig_B	4001	4300	+	G0169	fictional β enzyme
+G0170	contig_B	4501	4800	-	G0170	hypothetical protein
+G0171	contig_B	5001	5300	+		
+G0172	contig_B	5501	5800	-	G0172	fictional β enzyme
+G0173	contig_B	6001	6300	+	G0173	hypothetical protein
+G0174	contig_B	6501	6800	-	G0174	
+G0175	contig_B	7001	7300	+	G0175	fictional β enzyme
+G0176	contig_B	7501	7800	-		hypothetical protein
+G0177	contig_B	8001	8300	+	G0177	
+G0178	contig_B	8501	8800	-	G0178	fictional β enzyme
+G0179	contig_B	9001	9300	+	G0179	hypothetical protein
+G0180	contig_B	9501	9800	-	G0180	
+G0181	contig_B	10001	10300	+		fictional β enzyme
+G0182	contig_B	10501	10800	-	G0182	hypothetical protein
+G0183	contig_B	11001	11300	+	G0183	
+G0184	contig_B	11501	11800	-	G0184	fictional β enzyme
+G0185	contig_B	12001	12300	+	G0185	hypothetical protein
+G0186	contig_B	12501	12800	-		
+G0187	contig_B	13001	13300	+	G0187	fictional β enzyme
+G0188	contig_B	13501	13800	-	G0188	hypothetical protein
+G0189	contig_B	14001	14300	+	G0189	
+G0190	contig_B	14501	14800	-	G0190	fictional β enzyme
+G0191	contig_B	15001	15300	+		hypothetical protein
+G0192	contig_B	15501	15800	-	G0192	
+G0193	contig_B	16001	16300	+	G0193	fictional β enzyme
+G0194	contig_B	16501	16800	-	G0194	hypothetical protein
+G0195	contig_B	17001	17300	+	G0195	
+G0196	contig_B	17501	17800	-		fictional β enzyme
+G0197	contig_B	18001	18300	+	G0197	hypothetical protein
+G0198	contig_B	18501	18800	-	G0198	
+G0199	contig_B	19001	19300	+	G0199	fictional β enzyme
+G0200	contig_B	19501	19800	-	G0200	hypothetical protein
+G0201	contig_B	20001	20300	+		
+G0202	contig_B	20501	20800	-	G0202	fictional β enzyme
+G0203	contig_B	21001	21300	+	G0203	hypothetical protein
+G0204	contig_B	21501	21800	-	G0204	
+G0205	contig_B	22001	22300	+	G0205	fictional β enzyme
+G0206	contig_B	22501	22800	-		hypothetical protein
+G0207	contig_B	23001	23300	+	G0207	
+G0208	contig_B	23501	23800	-	G0208	fictional β enzyme
+G0209	contig_B	24001	24300	+	G0209	hypothetical protein
+G0210	contig_B	24501	24800	-	G0210	
+G0211	contig_B	25001	25300	+		fictional β enzyme
+G0212	contig_B	25501	25800	-	G0212	hypothetical protein
+G0213	contig_B	26001	26300	+	G0213	
+G0214	contig_B	26501	26800	-	G0214	fictional β enzyme
+G0215	contig_B	27001	27300	+	G0215	hypothetical protein
+G0216	contig_B	27501	27800	-		
+G0217	contig_B	28001	28300	+	G0217	fictional β enzyme
+G0218	contig_B	28501	28800	-	G0218	hypothetical protein
+G0219	contig_B	29001	29300	+	G0219	
+G0220	contig_B	29501	29800	-	G0220	fictional β enzyme
+G0221	contig_B	30001	30300	+		hypothetical protein
+G0222	contig_B	30501	30800	-	G0222	
+G0223	contig_B	31001	31300	+	G0223	fictional β enzyme
+G0224	contig_B	31501	31800	-	G0224	hypothetical protein
+G0225	contig_B	32001	32300	+	G0225	
+G0226	contig_B	32501	32800	-		fictional β enzyme
+G0227	contig_B	33001	33300	+	G0227	hypothetical protein
+G0228	contig_B	33501	33800	-	G0228	
+G0229	contig_B	34001	34300	+	G0229	fictional β enzyme
+G0230	contig_B	34501	34800	-	G0230	hypothetical protein
+G0231	contig_B	35001	35300	+		
+G0232	contig_B	35501	35800	-	G0232	fictional β enzyme
+G0233	contig_B	36001	36300	+	G0233	hypothetical protein
+G0234	contig_B	36501	36800	-	G0234	
+G0235	contig_B	37001	37300	+	G0235	fictional β enzyme
+G0236	contig_B	37501	37800	-		hypothetical protein
+G0237	contig_B	38001	38300	+	G0237	
+G0238	contig_B	38501	38800	-	G0238	fictional β enzyme
+G0239	contig_B	39001	39300	+	G0239	hypothetical protein
+G0240	contig_B	39501	39800	-	G0240	
+G0241	contig_B	40001	40300	+		fictional β enzyme
+G0242	contig_B	40501	40800	-	G0242	hypothetical protein
+G0243	contig_B	41001	41300	+	G0243	
+G0244	contig_B	41501	41800	-	G0244	fictional β enzyme
+G0245	contig_B	42001	42300	+	G0245	hypothetical protein
+G0246	contig_B	42501	42800	-		
+G0247	contig_B	43001	43300	+	G0247	fictional β enzyme
+G0248	contig_B	43501	43800	-	G0248	hypothetical protein
+G0249	contig_B	44001	44300	+	G0249	
+G0250	contig_B	44501	44800	-	G0250	fictional β enzyme
+G0251	contig_B	45001	45300	+		hypothetical protein
+G0252	contig_B	45501	45800	-	G0252	
+G0253	contig_B	46001	46300	+	G0253	fictional β enzyme
+G0254	contig_B	46501	46800	-	G0254	hypothetical protein
+G0255	contig_B	47001	47300	+	G0255	
+G0256	contig_B	47501	47800	-		fictional β enzyme
+G0257	contig_B	48001	48300	+	G0257	hypothetical protein
+G0258	contig_B	48501	48800	-	G0258	
+G0259	contig_B	49001	49300	+	G0259	fictional β enzyme
+G0260	contig_B	49501	49800	-	G0260	hypothetical protein
+G0261	contig_B	50001	50300	+		
+G0262	contig_B	50501	50800	-	G0262	fictional β enzyme
+G0263	contig_B	51001	51300	+	G0263	hypothetical protein
+G0264	contig_B	51501	51800	-	G0264	
+G0265	contig_B	52001	52300	+	G0265	fictional β enzyme
+G0266	contig_B	52501	52800	-		hypothetical protein
+G0267	contig_B	53001	53300	+	G0267	
+G0268	contig_B	53501	53800	-	G0268	fictional β enzyme
+G0269	contig_B	54001	54300	+	G0269	hypothetical protein
+G0270	contig_B	54501	54800	-	G0270	
+G0271	contig_B	55001	55300	+		fictional β enzyme
+G0272	contig_B	55501	55800	-	G0272	hypothetical protein
+G0273	contig_B	56001	56300	+	G0273	
+G0274	contig_B	56501	56800	-	G0274	fictional β enzyme
+G0275	contig_B	57001	57300	+	G0275	hypothetical protein
+G0276	contig_B	57501	57800	-		
+G0277	contig_B	58001	58300	+	G0277	fictional β enzyme
+G0278	contig_B	58501	58800	-	G0278	hypothetical protein
+G0279	contig_B	59001	59300	+	G0279	
+G0280	contig_B	59501	59800	-	G0280	fictional β enzyme
+G0281	contig_B	60001	60300	+		hypothetical protein
+G0282	contig_B	60501	60800	-	G0282	
+G0283	contig_B	61001	61300	+	G0283	fictional β enzyme
+G0284	contig_B	61501	61800	-	G0284	hypothetical protein
+G0285	contig_B	62001	62300	+	G0285	
+G0286	contig_B	62501	62800	-		fictional β enzyme
+G0287	contig_B	63001	63300	+	G0287	hypothetical protein
+G0288	contig_B	63501	63800	-	G0288	
+G0289	contig_B	64001	64300	+	G0289	fictional β enzyme
+G0290	contig_B	64501	64800	-	G0290	hypothetical protein
+G0291	contig_B	65001	65300	+		
+G0292	contig_B	65501	65800	-	G0292	fictional β enzyme
+G0293	contig_B	66001	66300	+	G0293	hypothetical protein
+G0294	contig_B	66501	66800	-	G0294	
+G0295	contig_B	67001	67300	+	G0295	fictional β enzyme
+G0296	contig_B	67501	67800	-		hypothetical protein
+G0297	contig_B	68001	68300	+	G0297	
+G0298	contig_B	68501	68800	-	G0298	fictional β enzyme
+G0299	contig_B	69001	69300	+	G0299	hypothetical protein
+G0300	contig_B	69501	69800	-	G0300	
+G0301	contig_B	70001	70300	+		fictional β enzyme
+G0302	contig_B	70501	70800	-	G0302	hypothetical protein
+G0303	contig_B	71001	71300	+	G0303	
+G0304	contig_B	71501	71800	-	G0304	fictional β enzyme
+G0305	contig_B	72001	72300	+	G0305	hypothetical protein
+G0306	contig_B	72501	72800	-		
+G0307	contig_B	73001	73300	+	G0307	fictional β enzyme
+G0308	contig_B	73501	73800	-	G0308	hypothetical protein
+G0309	contig_B	74001	74300	+	G0309	
+G0310	contig_B	74501	74800	-	G0310	fictional β enzyme
+G0311	contig_B	75001	75300	+		hypothetical protein
+G0312	contig_B	75501	75800	-	G0312	
+G0313	contig_B	76001	76300	+	G0313	fictional β enzyme
+G0314	contig_B	76501	76800	-	G0314	hypothetical protein
+G0315	contig_B	77001	77300	+	G0315	
+G0316	contig_B	77501	77800	-		fictional β enzyme
+G0317	contig_B	78001	78300	+	G0317	hypothetical protein
+G0318	contig_B	78501	78800	-	G0318	
+G0319	contig_B	79001	79300	+	G0319	fictional β enzyme
+G0320	contig_B	79501	79800	-	G0320	hypothetical protein

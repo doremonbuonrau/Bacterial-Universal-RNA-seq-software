@@ -1,0 +1,30 @@
+{
+  "PROJECT_ID": "Practice_OpDetect",
+  "REFERENCE_FA": "fictional reference.fasta",
+  "ANNOTATION_GFF": "fictional genes.gff3",
+  "SAMPLES": [
+    {
+      "replicate": "rep1",
+      "r1": "replicate 1.fastq",
+      "r2": "NA"
+    },
+    {
+      "replicate": "rep2",
+      "r1": "replicate 2.fastq",
+      "r2": "NA"
+    },
+    {
+      "replicate": "rep3",
+      "r1": "replicate 3.fastq",
+      "r2": "NA"
+    }
+  ],
+  "THREADS": 2,
+  "ANNOTATION_FEATURE": "CDS",
+  "HISAT2_EXTRA": "--no-spliced-alignment",
+  "PREDICTION_THRESHOLD": 0.5,
+  "MIN_REPLICATE_SUPPORT": 0.6,
+  "REPLICON_TOPOLOGY": "auto",
+  "COPY_BAM_BAI_TO_IGV": false,
+  "OUTPUT": "PREPARE_WITH_HELPER"
+}

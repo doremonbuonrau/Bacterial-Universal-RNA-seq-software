@@ -1,0 +1,107 @@
+{
+  "Status": "PASS_SYNTHETIC_POD5_CONTAINER_ROUNDTRIP_AND_PAIRED_INPUT_VALIDATION",
+  "Files": [
+    {
+      "path": "POD5-format-only/Control_cDNA_1/synthetic-signal.pod5",
+      "sha256": "e9d4c0286ec2498cce9e57e43a0113282da1379ccbb3e9c5c7a920a39e2a98cf",
+      "bytes": 27176,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Control_cDNA_1",
+      "condition": "Control",
+      "platform": "ont_cdna"
+    },
+    {
+      "path": "POD5-format-only/Control_cDNA_2/synthetic-signal.pod5",
+      "sha256": "0324b2ab21f834718cdd2e57944439add9e34ec77d8d2ce6f58f357d45390983",
+      "bytes": 27144,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Control_cDNA_2",
+      "condition": "Control",
+      "platform": "ont_cdna"
+    },
+    {
+      "path": "POD5-format-only/Control_DirectRNA_3/synthetic-signal.pod5",
+      "sha256": "7c00e9ce3a8be2e7f7ecb22cce1fb8da9a0d49523f9004c2d189218b4c217ed4",
+      "bytes": 27176,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Control_DirectRNA_3",
+      "condition": "Control",
+      "platform": "ont_direct_rna"
+    },
+    {
+      "path": "POD5-format-only/Control_DirectRNA_4/synthetic-signal.pod5",
+      "sha256": "eac6309b9e113da6934dd26c9d0e8c1010bca7a44ce31a3762a604d75f8120e0",
+      "bytes": 27160,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Control_DirectRNA_4",
+      "condition": "Control",
+      "platform": "ont_direct_rna"
+    },
+    {
+      "path": "POD5-format-only/Treatment_cDNA_1/synthetic-signal.pod5",
+      "sha256": "b875b810de0750d249dccc474111796c40a0d72785edff71b62102a98b1a872a",
+      "bytes": 27152,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Treatment_cDNA_1",
+      "condition": "Treatment",
+      "platform": "ont_cdna"
+    },
+    {
+      "path": "POD5-format-only/Treatment_cDNA_2/synthetic-signal.pod5",
+      "sha256": "f1ec4b4eecc5f92d624d5265099ff502d8ed6fe9c1549fada2d89e4f0e6accf8",
+      "bytes": 27104,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Treatment_cDNA_2",
+      "condition": "Treatment",
+      "platform": "ont_cdna"
+    },
+    {
+      "path": "POD5-format-only/Treatment_DirectRNA_3/synthetic-signal.pod5",
+      "sha256": "2b8c9033161db7dc0b02310e938e2f5f47e4e0fa08567d2352d95b5d6d29b15e",
+      "bytes": 27136,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Treatment_DirectRNA_3",
+      "condition": "Treatment",
+      "platform": "ont_direct_rna"
+    },
+    {
+      "path": "POD5-format-only/Treatment_DirectRNA_4/synthetic-signal.pod5",
+      "sha256": "735e50feb738038e25c1f0d506935c080184fad32bc291fbe5de1cd4aa022b69",
+      "bytes": 27144,
+      "reads": 2,
+      "signal_samples_per_read": 12800,
+      "sample_id": "Treatment_DirectRNA_4",
+      "condition": "Treatment",
+      "platform": "ont_direct_rna"
+    }
+  ],
+  "SignalDigests": {
+    "611ee923-0f0a-55af-89e8-8e95cd3b0aef": "673f9b473d9d3c9c8492b724030567ae974222d0426aa4ba53867228a2ed57a3",
+    "1b4f68f9-755a-5bf9-b833-9832601a4a8b": "720eef972ae7e58b76c8f6280c6648100cc59470090c5af6ac85b7c3343b17d6",
+    "524d66b9-d0c0-56c1-b0d3-c5f8752f6e90": "56aae336ec253cd74e4e902a0189c575514dd04696e59479c58ea2e74aaf1f26",
+    "9f373eda-aeb4-52fe-b021-61c1e786c329": "136f3dcf1e1946487111b7026009e5731022ae5d97761fc0033174c610637949",
+    "ec2eb7d4-d9c9-5929-b3fc-0eccb25d298f": "9d8a2a5698bac9014385ca2ae98bee158c35adc92a1fff962ce302974472a119",
+    "6c4efb4f-d7f4-5a6a-91ea-4dee33fa41ff": "5bf43473a562cb33e75a0cb8778bbf56b8629f73fbe485247668a8ad13a348a0",
+    "86bcbe05-4881-523b-871f-1ab406c3ef01": "67780487642f5c01d35ae57abdb52d76d715b1237f1aafd02c2501093e254545",
+    "fc1e3cda-01bc-5e9f-b320-0cc4c9a07ff9": "4d06b903b94a7a47f21b9fb93011e65140c53dbf6d5c3d02f5b88ffa7a4b849f",
+    "94b71858-9ba6-5150-a570-116bab60608d": "5722660c44d7db0a8f07344d61cab17dd32ae8d4692c55ecb64384bc0f4e2f7d",
+    "e4bdea13-3d8f-50db-a8f4-08b0dc8cc6b9": "a8dac4f4ecd5bf989d33e354b877e10d4e2cef12a9578c10759a0d0d8c9a0e7b",
+    "8ed6cdce-7f1a-5d3e-8fa4-129c27d7e224": "e92f12f03535884f9a936d2f4b12d39a1d9e57d7e2f647cede4202a9363c295f",
+    "6a003fca-4f1c-569c-bb08-562415b6b943": "f9a769d9f4761af30624b87828debe8580b7b9b38ae751e313dbe0a1965d3c97",
+    "4edb4c4c-10c6-57a5-91a8-0b21b5d4b546": "94ed88e8373c27e798c3788e766dff5a983dbf09d3e353120e3fc40f10eb94cd",
+    "ff223392-983f-5d0f-9101-ea3ebe28761d": "429151361247adf818193c914b32ae36550e408b9c80f781e0db66e76bcea180",
+    "640d69f3-7971-55c5-b64a-600af7eb86be": "91a4b6b2920b688aad22b8d4b49437c3a167b6970526e478e17a6cb9444f8f84",
+    "fd20a667-2e9d-5517-a4d9-c772fd32846c": "53d6a5131a37f6c0a6aff163936b038c7bce076ee1cfdaea378cd0b0da66c8ed"
+  },
+  "Reads": 16,
+  "ExactAdcSamples": 204800,
+  "BiologicalOrBasecallingAccuracyQualified": false,
+  "OfficialWriterVersion": "0.3.49"
+}

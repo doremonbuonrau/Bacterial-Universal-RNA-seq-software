@@ -1,0 +1,157 @@
+{
+  "schema_version": 2,
+  "project": {
+    "name": "RNA_Practice_8samples",
+    "output_dir": "PREPARE_WITH_HELPER",
+    "analysis_type": "long",
+    "threads": 2,
+    "min_mapq": 10,
+    "resume": false,
+    "strict_strand_audit": true
+  },
+  "reference": {
+    "fasta": "reference.fasta",
+    "annotation": "annotation.gff3",
+    "feature_type": "gene",
+    "id_attribute": "ID"
+  },
+  "library": {
+    "strand": "auto",
+    "short_strand": "forward",
+    "long_strand": "auto"
+  },
+  "methods": {
+    "short_qc": "fastqc_fastp_multiqc",
+    "short_alignment": "dual_bowtie2_bwa",
+    "long_basecalling": "already_basecalled",
+    "long_qc": "nanoplot",
+    "long_alignment": "dual_minimap2_winnowmap",
+    "quantification": "featurecounts",
+    "coverage": "raw_unstranded",
+    "adapter_r1": "",
+    "adapter_r2": ""
+  },
+  "options": {
+    "short_quality": 20,
+    "short_unqualified_percent": 40,
+    "short_min_length": 30,
+    "filter_long_reads": false,
+    "long_min_quality": 10,
+    "long_min_length": 200,
+    "strand_audit_min_assigned": 1000,
+    "strand_audit_dominance": 0.8,
+    "dorado_model": "sup",
+    "dorado_path": "dorado",
+    "bowtie2_preset": "sensitive",
+    "bowtie2_mode": "end-to-end",
+    "additional_qc": {
+      "gene_body": false,
+      "saturation": false,
+      "allocation": false,
+      "gene_body_min_length": 100,
+      "saturation_fractions": [
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "saturation_seed": 47,
+      "detection_threshold": 1,
+      "fail_on_error": false
+    },
+    "tool_arguments": {},
+    "tool_option_values": {},
+    "tool_custom_arguments": {}
+  },
+  "samples": [
+    {
+      "sample_id": "Control_ont_cdna",
+      "condition": "Control",
+      "replicate": "1",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Control_ont_cdna.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "ont_cdna"
+    },
+    {
+      "sample_id": "Control_ont_direct_rna",
+      "condition": "Control",
+      "replicate": "2",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Control_ont_direct_rna.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "ont_direct_rna"
+    },
+    {
+      "sample_id": "Control_pacbio_hifi",
+      "condition": "Control",
+      "replicate": "3",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Control_pacbio_hifi.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "pacbio_hifi"
+    },
+    {
+      "sample_id": "Control_pacbio_clr",
+      "condition": "Control",
+      "replicate": "4",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Control_pacbio_clr.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "pacbio_clr"
+    },
+    {
+      "sample_id": "Treatment_ont_cdna",
+      "condition": "Treatment",
+      "replicate": "1",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Treatment_ont_cdna.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "ont_cdna"
+    },
+    {
+      "sample_id": "Treatment_ont_direct_rna",
+      "condition": "Treatment",
+      "replicate": "2",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Treatment_ont_direct_rna.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "ont_direct_rna"
+    },
+    {
+      "sample_id": "Treatment_pacbio_hifi",
+      "condition": "Treatment",
+      "replicate": "3",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Treatment_pacbio_hifi.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "pacbio_hifi"
+    },
+    {
+      "sample_id": "Treatment_pacbio_clr",
+      "condition": "Treatment",
+      "replicate": "4",
+      "include": true,
+      "short_r1": "",
+      "short_r2": "",
+      "long_reads": "Treatment_pacbio_clr.fastq.gz",
+      "pod5_dir": "",
+      "long_platform": "pacbio_clr"
+    }
+  ]
+}

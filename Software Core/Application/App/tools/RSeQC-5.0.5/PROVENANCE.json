@@ -1,0 +1,20 @@
+{
+  "package": "RSeQC",
+  "version": "5.0.5",
+  "source": "https://pypi.org/project/RSeQC/5.0.5/",
+  "artifacts": [
+    {
+      "file": "rseqc-5.0.5-py3-none-any.whl",
+      "sha256": "a1fca6d455886b19bc2d58aa1e13b233977a2c835f676ef93bd0c6f4099b8452",
+      "url": "https://files.pythonhosted.org/packages/3e/ab/006316611cf2b28e62b79057ed6bad311443616513e4bb5a0d308e029a53/rseqc-5.0.5-py3-none-any.whl",
+      "bytes": 204772
+    },
+    {
+      "file": "rseqc-5.0.5.tar.gz",
+      "sha256": "c3f757e5f384004678c10cbc830355e841f5d5db850fc5b131c2e872afe9d516",
+      "url": "https://files.pythonhosted.org/packages/ca/45/21da17c7e0779b642993f1dae82c6535648f6f6fc589204d257fb9bfb69a/rseqc-5.0.5.tar.gz",
+      "bytes": 168211
+    }
+  ],
+  "modifications": "Upstream wheel and complete source archive are unchanged. The hash-verifying launcher offers an explicit pipeline-only raw-coverage adapter using original native percentile/pileup functions, omitting undefined plotting statistics. Standard CLI mode stays unchanged."
+}

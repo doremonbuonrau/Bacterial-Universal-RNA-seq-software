@@ -1,0 +1,1822 @@
+{
+  "schema": 3,
+  "source_catalogue": "builtin:swissbiopics-bacterial-v1",
+  "created_utc": "2026-10-01T21:29:26.975077+00:00",
+  "updated_utc": "2026-10-11T05:21:44.479107+00:00",
+  "image_license": "CC BY 4.0",
+  "package_license": "ISC",
+  "doi": "10.1093/database/baac026",
+  "catalogue_count": 6,
+  "available_count": 6,
+  "assets": [
+    {
+      "image_id": "bacteria-rod-one-membrane",
+      "source_url": "https://www.swissbiopics.org/api/224308/go/GO:0005737",
+      "taxids": [
+        "224308"
+      ],
+      "go_ids": [],
+      "sl_ids": [],
+      "name": "Rod-shaped bacteria: one membrane (Gram+)",
+      "page_id": "bacteria-rod-one-membrane",
+      "morphology": "rod",
+      "membrane_class": "one membrane",
+      "gram_class": "Gram+",
+      "organism": "Bacillus subtilis",
+      "category": "",
+      "local_path": "images/bacteria-rod-one-membrane.svg",
+      "sha256": "51192aec0b9b50789ca4d3177083ef5a575ba9333d10fbe7e8cd04f32eebbaaf",
+      "bytes": 1204881,
+      "retrieved_utc": "2026-10-01T21:29:26.975077+00:00",
+      "image_license": "CC BY 4.0",
+      "package_license": "ISC",
+      "native_components": [
+        {
+          "sl_id": "SL0243",
+          "name": "Secreted",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 0
+        },
+        {
+          "sl_id": "SL0112",
+          "name": "Extracellular space",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 1
+        },
+        {
+          "sl_id": "SL0499",
+          "name": "Extracellular vesicle",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 2
+        },
+        {
+          "sl_id": "SL0086",
+          "name": "Cytoplasm",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 3
+        },
+        {
+          "sl_id": "SL0091",
+          "name": "Cytosol",
+          "parent_sl_id": "SL0086",
+          "depth": 1,
+          "document_order": 4
+        },
+        {
+          "sl_id": "SL0036",
+          "name": "Cell envelope",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 5
+        },
+        {
+          "sl_id": "SL0033",
+          "name": "Capsule",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 6
+        },
+        {
+          "sl_id": "SL0041",
+          "name": "Cell wall",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 7
+        },
+        {
+          "sl_id": "SL0039",
+          "name": "Cell membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 8
+        },
+        {
+          "sl_id": "SL0262",
+          "name": "S-layer",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 9
+        },
+        {
+          "sl_id": "SL0113",
+          "name": "Fimbrium",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 10
+        },
+        {
+          "sl_id": "SL0090",
+          "name": "Cytoskeleton",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 11
+        },
+        {
+          "sl_id": "SL0187",
+          "name": "Nucleoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 12
+        },
+        {
+          "sl_id": "SL0307",
+          "name": "Bacterial flagellum",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 13
+        },
+        {
+          "sl_id": "SL0510",
+          "name": "Magnetosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 14
+        },
+        {
+          "sl_id": "SL0450",
+          "name": "Thylakoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 15
+        },
+        {
+          "sl_id": "SL0491",
+          "name": "Anammoxosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 16
+        },
+        {
+          "sl_id": "SL0059",
+          "name": "Chlorosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 17
+        },
+        {
+          "sl_id": "SL0125",
+          "name": "Gas vesicle",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 18
+        },
+        {
+          "sl_id": "SL0544",
+          "name": "Bacterial microcompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 19
+        },
+        {
+          "sl_id": "SL0034",
+          "name": "Carboxysome",
+          "parent_sl_id": "SL0544",
+          "depth": 1,
+          "document_order": 20
+        },
+        {
+          "sl_id": "SL0550",
+          "name": "Encapsulin nanocompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 21
+        },
+        {
+          "sl_id": "SL0539",
+          "name": "Spore",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 22
+        },
+        {
+          "sl_id": "SL0253",
+          "name": "Spore core",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 23
+        },
+        {
+          "sl_id": "SL0363",
+          "name": "Spore membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 24
+        },
+        {
+          "sl_id": "SL0254",
+          "name": "Spore wall",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 25
+        },
+        {
+          "sl_id": "SL0364",
+          "name": "Spore cortex",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 26
+        },
+        {
+          "sl_id": "SL0365",
+          "name": "Spore outer membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 27
+        },
+        {
+          "sl_id": "SL0366",
+          "name": "Spore coat",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 28
+        },
+        {
+          "sl_id": "SL0367",
+          "name": "Perispore",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 29
+        }
+      ]
+    },
+    {
+      "image_id": "bacteria-rod-two-membranes",
+      "source_url": "https://www.swissbiopics.org/api/83333/go/GO:0005737",
+      "taxids": [
+        "83333"
+      ],
+      "go_ids": [],
+      "sl_ids": [],
+      "name": "Rod-shaped bacteria: two membranes (Gram-)",
+      "page_id": "bacteria-rod-two-membranes",
+      "morphology": "rod",
+      "membrane_class": "two membranes",
+      "gram_class": "Gram-",
+      "organism": "Escherichia coli",
+      "category": "",
+      "local_path": "images/bacteria-rod-two-membranes.svg",
+      "sha256": "13d0d3cf6fc0fda7c4a003294d402efffe17936dafeb3a36a49e41374b16c5a1",
+      "bytes": 1250258,
+      "retrieved_utc": "2026-10-01T21:29:26.975077+00:00",
+      "image_license": "CC BY 4.0",
+      "package_license": "ISC",
+      "native_components": [
+        {
+          "sl_id": "SL0243",
+          "name": "Secreted",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 0
+        },
+        {
+          "sl_id": "SL0112",
+          "name": "Extracellular space",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 1
+        },
+        {
+          "sl_id": "SL0499",
+          "name": "Extracellular vesicle",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 2
+        },
+        {
+          "sl_id": "SL0086",
+          "name": "Cytoplasm",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 3
+        },
+        {
+          "sl_id": "SL0091",
+          "name": "Cytosol",
+          "parent_sl_id": "SL0086",
+          "depth": 1,
+          "document_order": 4
+        },
+        {
+          "sl_id": "SL0036",
+          "name": "Cell envelope",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 5
+        },
+        {
+          "sl_id": "SL0033",
+          "name": "Capsule",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 6
+        },
+        {
+          "sl_id": "SL0200",
+          "name": "Periplasm",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 7
+        },
+        {
+          "sl_id": "SL0041",
+          "name": "Cell wall",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 8
+        },
+        {
+          "sl_id": "SL0037",
+          "name": "Cell inner membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 9
+        },
+        {
+          "sl_id": "SL0040",
+          "name": "Cell outer membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 10
+        },
+        {
+          "sl_id": "SL0262",
+          "name": "S-layer",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 11
+        },
+        {
+          "sl_id": "SL0113",
+          "name": "Fimbrium",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 12
+        },
+        {
+          "sl_id": "SL0090",
+          "name": "Cytoskeleton",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 13
+        },
+        {
+          "sl_id": "SL0187",
+          "name": "Nucleoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 14
+        },
+        {
+          "sl_id": "SL0307",
+          "name": "Bacterial flagellum",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 15
+        },
+        {
+          "sl_id": "SL0510",
+          "name": "Magnetosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 16
+        },
+        {
+          "sl_id": "SL0450",
+          "name": "Thylakoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 17
+        },
+        {
+          "sl_id": "SL0491",
+          "name": "Anammoxosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 18
+        },
+        {
+          "sl_id": "SL0059",
+          "name": "Chlorosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 19
+        },
+        {
+          "sl_id": "SL0125",
+          "name": "Gas vesicle",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 20
+        },
+        {
+          "sl_id": "SL0544",
+          "name": "Bacterial microcompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 21
+        },
+        {
+          "sl_id": "SL0034",
+          "name": "Carboxysome",
+          "parent_sl_id": "SL0544",
+          "depth": 1,
+          "document_order": 22
+        },
+        {
+          "sl_id": "SL0550",
+          "name": "Encapsulin nanocompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 23
+        },
+        {
+          "sl_id": "SL0539",
+          "name": "Spore",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 24
+        },
+        {
+          "sl_id": "SL0253",
+          "name": "Spore core",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 25
+        },
+        {
+          "sl_id": "SL0363",
+          "name": "Spore membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 26
+        },
+        {
+          "sl_id": "SL0254",
+          "name": "Spore wall",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 27
+        },
+        {
+          "sl_id": "SL0364",
+          "name": "Spore cortex",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 28
+        },
+        {
+          "sl_id": "SL0365",
+          "name": "Spore outer membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 29
+        },
+        {
+          "sl_id": "SL0366",
+          "name": "Spore coat",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 30
+        },
+        {
+          "sl_id": "SL0367",
+          "name": "Perispore",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 31
+        }
+      ]
+    },
+    {
+      "image_id": "bacteria-filamentous-one-membrane",
+      "source_url": "https://www.swissbiopics.org/api/100226/go/GO:0005737",
+      "taxids": [
+        "100226"
+      ],
+      "go_ids": [],
+      "sl_ids": [],
+      "name": "Filamentous bacteria: one membrane (Gram+)",
+      "page_id": "bacteria-filamentous-one-membrane",
+      "morphology": "filamentous",
+      "membrane_class": "one membrane",
+      "gram_class": "Gram+",
+      "organism": "Streptomyces coelicolor",
+      "category": "",
+      "local_path": "images/bacteria-filamentous-one-membrane.svg",
+      "sha256": "e64944ac251385618064882084c5bbe26a0dd3a6b1e3fbcae92a127bacd85af0",
+      "bytes": 1228637,
+      "retrieved_utc": "2026-10-01T21:29:26.975077+00:00",
+      "image_license": "CC BY 4.0",
+      "package_license": "ISC",
+      "native_components": [
+        {
+          "sl_id": "SL0243",
+          "name": "Secreted",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 0
+        },
+        {
+          "sl_id": "SL0112",
+          "name": "Extracellular space",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 1
+        },
+        {
+          "sl_id": "SL0499",
+          "name": "Extracellular vesicle",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 2
+        },
+        {
+          "sl_id": "SL0086",
+          "name": "Cytoplasm",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 3
+        },
+        {
+          "sl_id": "SL0091",
+          "name": "Cytosol",
+          "parent_sl_id": "SL0086",
+          "depth": 1,
+          "document_order": 4
+        },
+        {
+          "sl_id": "SL0036",
+          "name": "Cell envelope",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 5
+        },
+        {
+          "sl_id": "SL0033",
+          "name": "Capsule",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 6
+        },
+        {
+          "sl_id": "SL0041",
+          "name": "Cell wall",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 7
+        },
+        {
+          "sl_id": "SL0039",
+          "name": "Cell membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 8
+        },
+        {
+          "sl_id": "SL0262",
+          "name": "S-layer",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 9
+        },
+        {
+          "sl_id": "SL0113",
+          "name": "Fimbrium",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 10
+        },
+        {
+          "sl_id": "SL0090",
+          "name": "Cytoskeleton",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 11
+        },
+        {
+          "sl_id": "SL0187",
+          "name": "Nucleoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 12
+        },
+        {
+          "sl_id": "SL0510",
+          "name": "Magnetosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 13
+        },
+        {
+          "sl_id": "SL0450",
+          "name": "Thylakoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 14
+        },
+        {
+          "sl_id": "SL0491",
+          "name": "Anammoxosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 15
+        },
+        {
+          "sl_id": "SL0059",
+          "name": "Chlorosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 16
+        },
+        {
+          "sl_id": "SL0544",
+          "name": "Bacterial microcompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 17
+        },
+        {
+          "sl_id": "SL0034",
+          "name": "Carboxysome",
+          "parent_sl_id": "SL0544",
+          "depth": 1,
+          "document_order": 18
+        },
+        {
+          "sl_id": "SL0550",
+          "name": "Encapsulin nanocompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 19
+        },
+        {
+          "sl_id": "SL0125",
+          "name": "Gas vesicle",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 20
+        },
+        {
+          "sl_id": "SL0539",
+          "name": "Spore",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 21
+        },
+        {
+          "sl_id": "SL0253",
+          "name": "Spore core",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 22
+        },
+        {
+          "sl_id": "SL0363",
+          "name": "Spore membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 23
+        },
+        {
+          "sl_id": "SL0254",
+          "name": "Spore wall",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 24
+        },
+        {
+          "sl_id": "SL0364",
+          "name": "Spore cortex",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 25
+        },
+        {
+          "sl_id": "SL0365",
+          "name": "Spore outer membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 26
+        },
+        {
+          "sl_id": "SL0366",
+          "name": "Spore coat",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 27
+        },
+        {
+          "sl_id": "SL0367",
+          "name": "Perispore",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 28
+        }
+      ]
+    },
+    {
+      "image_id": "bacteria-coccus-one-membrane",
+      "source_url": "https://www.swissbiopics.org/api/1280/go/GO:0005737",
+      "taxids": [
+        "1280"
+      ],
+      "go_ids": [],
+      "sl_ids": [],
+      "name": "Coccus bacteria: one membrane (Gram+)",
+      "page_id": "bacteria-coccus-one-membrane",
+      "morphology": "coccus",
+      "membrane_class": "one membrane",
+      "gram_class": "Gram+",
+      "organism": "Staphylococcus aureus",
+      "category": "",
+      "local_path": "images/bacteria-coccus-one-membrane.svg",
+      "sha256": "beb3e2a3afe7ed0366ec33b17fcd6a3bcd9dbce0113141551b5eac3f00ad8f5e",
+      "bytes": 1178605,
+      "retrieved_utc": "2026-10-01T21:29:26.975077+00:00",
+      "image_license": "CC BY 4.0",
+      "package_license": "ISC",
+      "native_components": [
+        {
+          "sl_id": "SL0243",
+          "name": "Secreted",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 0
+        },
+        {
+          "sl_id": "SL0112",
+          "name": "Extracellular space",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 1
+        },
+        {
+          "sl_id": "SL0499",
+          "name": "Extracellular vesicle",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 2
+        },
+        {
+          "sl_id": "SL0086",
+          "name": "Cytoplasm",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 3
+        },
+        {
+          "sl_id": "SL0091",
+          "name": "Cytosol",
+          "parent_sl_id": "SL0086",
+          "depth": 1,
+          "document_order": 4
+        },
+        {
+          "sl_id": "SL0036",
+          "name": "Cell envelope",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 5
+        },
+        {
+          "sl_id": "SL0033",
+          "name": "Capsule",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 6
+        },
+        {
+          "sl_id": "SL0041",
+          "name": "Cell wall",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 7
+        },
+        {
+          "sl_id": "SL0039",
+          "name": "Cell membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 8
+        },
+        {
+          "sl_id": "SL0262",
+          "name": "S-layer",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 9
+        },
+        {
+          "sl_id": "SL0113",
+          "name": "Fimbrium",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 10
+        },
+        {
+          "sl_id": "SL0090",
+          "name": "Cytoskeleton",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 11
+        },
+        {
+          "sl_id": "SL0187",
+          "name": "Nucleoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 12
+        },
+        {
+          "sl_id": "SL0307",
+          "name": "Bacterial flagellum",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 13
+        },
+        {
+          "sl_id": "SL0510",
+          "name": "Magnetosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 14
+        },
+        {
+          "sl_id": "SL0450",
+          "name": "Thylakoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 15
+        },
+        {
+          "sl_id": "SL0491",
+          "name": "Anammoxosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 16
+        },
+        {
+          "sl_id": "SL0059",
+          "name": "Chlorosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 17
+        },
+        {
+          "sl_id": "SL0544",
+          "name": "Bacterial microcompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 18
+        },
+        {
+          "sl_id": "SL0034",
+          "name": "Carboxysome",
+          "parent_sl_id": "SL0544",
+          "depth": 1,
+          "document_order": 19
+        },
+        {
+          "sl_id": "SL0125",
+          "name": "Gas vesicle",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 20
+        },
+        {
+          "sl_id": "SL0550",
+          "name": "Encapsulin nanocompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 21
+        },
+        {
+          "sl_id": "SL0539",
+          "name": "Spore",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 22
+        },
+        {
+          "sl_id": "SL0253",
+          "name": "Spore core",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 23
+        },
+        {
+          "sl_id": "SL0363",
+          "name": "Spore membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 24
+        },
+        {
+          "sl_id": "SL0254",
+          "name": "Spore wall",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 25
+        },
+        {
+          "sl_id": "SL0364",
+          "name": "Spore cortex",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 26
+        },
+        {
+          "sl_id": "SL0365",
+          "name": "Spore outer membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 27
+        },
+        {
+          "sl_id": "SL0366",
+          "name": "Spore coat",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 28
+        },
+        {
+          "sl_id": "SL0367",
+          "name": "Perispore",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 29
+        }
+      ]
+    },
+    {
+      "image_id": "bacteria-coccus-two-membranes",
+      "source_url": "https://www.swissbiopics.org/api/813/go/GO:0005737",
+      "taxids": [
+        "813"
+      ],
+      "go_ids": [],
+      "sl_ids": [],
+      "name": "Coccus bacteria: two membranes (Gram-)",
+      "page_id": "bacteria-coccus-two-membranes",
+      "morphology": "coccus",
+      "membrane_class": "two membranes",
+      "gram_class": "Gram-",
+      "organism": "Chlamydia trachomatis",
+      "category": "",
+      "local_path": "images/bacteria-coccus-two-membranes.svg",
+      "sha256": "a9a14d45ea407c838492e036dc6312025789aab3b8dd3ef1782d54ea5ec470ac",
+      "bytes": 1183071,
+      "retrieved_utc": "2026-10-01T21:29:26.975077+00:00",
+      "image_license": "CC BY 4.0",
+      "package_license": "ISC",
+      "native_components": [
+        {
+          "sl_id": "SL0243",
+          "name": "Secreted",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 0
+        },
+        {
+          "sl_id": "SL0112",
+          "name": "Extracellular space",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 1
+        },
+        {
+          "sl_id": "SL0499",
+          "name": "Extracellular vesicle",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 2
+        },
+        {
+          "sl_id": "SL0086",
+          "name": "Cytoplasm",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 3
+        },
+        {
+          "sl_id": "SL0091",
+          "name": "Cytosol",
+          "parent_sl_id": "SL0086",
+          "depth": 1,
+          "document_order": 4
+        },
+        {
+          "sl_id": "SL0036",
+          "name": "Cell envelope",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 5
+        },
+        {
+          "sl_id": "SL0033",
+          "name": "Capsule",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 6
+        },
+        {
+          "sl_id": "SL0200",
+          "name": "Periplasm",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 7
+        },
+        {
+          "sl_id": "SL0037",
+          "name": "Cell inner membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 8
+        },
+        {
+          "sl_id": "SL0041",
+          "name": "Cell wall",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 9
+        },
+        {
+          "sl_id": "SL0040",
+          "name": "Cell outer membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 10
+        },
+        {
+          "sl_id": "SL0262",
+          "name": "S-layer",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 11
+        },
+        {
+          "sl_id": "SL0113",
+          "name": "Fimbrium",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 12
+        },
+        {
+          "sl_id": "SL0090",
+          "name": "Cytoskeleton",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 13
+        },
+        {
+          "sl_id": "SL0307",
+          "name": "Bacterial flagellum",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 14
+        },
+        {
+          "sl_id": "SL0510",
+          "name": "Magnetosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 15
+        },
+        {
+          "sl_id": "SL0450",
+          "name": "Thylakoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 16
+        },
+        {
+          "sl_id": "SL0125",
+          "name": "Gas vesicle",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 17
+        },
+        {
+          "sl_id": "SL0491",
+          "name": "Anammoxosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 18
+        },
+        {
+          "sl_id": "SL0059",
+          "name": "Chlorosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 19
+        },
+        {
+          "sl_id": "SL0187",
+          "name": "Nucleoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 20
+        },
+        {
+          "sl_id": "SL0544",
+          "name": "Bacterial microcompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 21
+        },
+        {
+          "sl_id": "SL0034",
+          "name": "Carboxysome",
+          "parent_sl_id": "SL0544",
+          "depth": 1,
+          "document_order": 22
+        },
+        {
+          "sl_id": "SL0550",
+          "name": "Encapsulin nanocompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 23
+        },
+        {
+          "sl_id": "SL0539",
+          "name": "Spore",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 24
+        },
+        {
+          "sl_id": "SL0253",
+          "name": "Spore core",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 25
+        },
+        {
+          "sl_id": "SL0363",
+          "name": "Spore membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 26
+        },
+        {
+          "sl_id": "SL0254",
+          "name": "Spore wall",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 27
+        },
+        {
+          "sl_id": "SL0364",
+          "name": "Spore cortex",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 28
+        },
+        {
+          "sl_id": "SL0365",
+          "name": "Spore outer membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 29
+        },
+        {
+          "sl_id": "SL0366",
+          "name": "Spore coat",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 30
+        },
+        {
+          "sl_id": "SL0367",
+          "name": "Perispore",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 31
+        }
+      ]
+    },
+    {
+      "image_id": "bacteria-comma-two-membranes",
+      "source_url": "https://www.swissbiopics.org/api/666/go/GO:0005737",
+      "taxids": [
+        "666"
+      ],
+      "go_ids": [],
+      "sl_ids": [],
+      "name": "Comma-shaped bacteria: two membranes (Gram-)",
+      "page_id": "bacteria-comma-two-membranes",
+      "morphology": "comma shaped",
+      "membrane_class": "two membranes",
+      "gram_class": "Gram-",
+      "organism": "Vibrio cholerae",
+      "category": "",
+      "local_path": "images/bacteria-comma-two-membranes.svg",
+      "sha256": "30028aecfe8ebcfa130244f2fb64e816b7c76cd54cf9e0415961fb3e6841478a",
+      "bytes": 1340568,
+      "retrieved_utc": "2026-10-01T21:29:26.975077+00:00",
+      "image_license": "CC BY 4.0",
+      "package_license": "ISC",
+      "native_components": [
+        {
+          "sl_id": "SL0243",
+          "name": "Secreted",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 0
+        },
+        {
+          "sl_id": "SL0112",
+          "name": "Extracellular space",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 1
+        },
+        {
+          "sl_id": "SL0499",
+          "name": "Extracellular vesicle",
+          "parent_sl_id": "SL0243",
+          "depth": 1,
+          "document_order": 2
+        },
+        {
+          "sl_id": "SL0086",
+          "name": "Cytoplasm",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 3
+        },
+        {
+          "sl_id": "SL0091",
+          "name": "Cytosol",
+          "parent_sl_id": "SL0086",
+          "depth": 1,
+          "document_order": 4
+        },
+        {
+          "sl_id": "SL0036",
+          "name": "Cell envelope",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 5
+        },
+        {
+          "sl_id": "SL0033",
+          "name": "Capsule",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 6
+        },
+        {
+          "sl_id": "SL0200",
+          "name": "Periplasm",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 7
+        },
+        {
+          "sl_id": "SL0037",
+          "name": "Cell inner membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 8
+        },
+        {
+          "sl_id": "SL0041",
+          "name": "Cell wall",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 9
+        },
+        {
+          "sl_id": "SL0040",
+          "name": "Cell outer membrane",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 10
+        },
+        {
+          "sl_id": "SL0262",
+          "name": "S-layer",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 11
+        },
+        {
+          "sl_id": "SL0113",
+          "name": "Fimbrium",
+          "parent_sl_id": "SL0036",
+          "depth": 1,
+          "document_order": 12
+        },
+        {
+          "sl_id": "SL0090",
+          "name": "Cytoskeleton",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 13
+        },
+        {
+          "sl_id": "SL0187",
+          "name": "Nucleoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 14
+        },
+        {
+          "sl_id": "SL0307",
+          "name": "Bacterial flagellum",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 15
+        },
+        {
+          "sl_id": "SL0510",
+          "name": "Magnetosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 16
+        },
+        {
+          "sl_id": "SL0450",
+          "name": "Thylakoid",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 17
+        },
+        {
+          "sl_id": "SL0491",
+          "name": "Anammoxosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 18
+        },
+        {
+          "sl_id": "SL0059",
+          "name": "Chlorosome",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 19
+        },
+        {
+          "sl_id": "SL0125",
+          "name": "Gas vesicle",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 20
+        },
+        {
+          "sl_id": "SL0544",
+          "name": "Bacterial microcompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 21
+        },
+        {
+          "sl_id": "SL0034",
+          "name": "Carboxysome",
+          "parent_sl_id": "SL0544",
+          "depth": 1,
+          "document_order": 22
+        },
+        {
+          "sl_id": "SL0550",
+          "name": "Encapsulin nanocompartment",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 23
+        },
+        {
+          "sl_id": "SL0539",
+          "name": "Spore",
+          "parent_sl_id": "",
+          "depth": 0,
+          "document_order": 24
+        },
+        {
+          "sl_id": "SL0253",
+          "name": "Spore core",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 25
+        },
+        {
+          "sl_id": "SL0363",
+          "name": "Spore membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 26
+        },
+        {
+          "sl_id": "SL0254",
+          "name": "Spore wall",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 27
+        },
+        {
+          "sl_id": "SL0364",
+          "name": "Spore cortex",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 28
+        },
+        {
+          "sl_id": "SL0365",
+          "name": "Spore outer membrane",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 29
+        },
+        {
+          "sl_id": "SL0366",
+          "name": "Spore coat",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 30
+        },
+        {
+          "sl_id": "SL0367",
+          "name": "Perispore",
+          "parent_sl_id": "SL0539",
+          "depth": 1,
+          "document_order": 31
+        }
+      ]
+    }
+  ],
+  "resolved_snapshots": [
+    {
+      "cache_key": "tax31958-bbe08ad2c0cd358021a5",
+      "image_id": "tax31958-bbe08ad2c0cd358021a5",
+      "source_url": "https://www.swissbiopics.org/api/31958/go/GO:0000015,GO:0000323,GO:0000428,GO:0000502,GO:0000932,GO:0001518,GO:0002189,GO:0005575,GO:0005576,GO:0005615,GO:0005622,GO:0005657,GO:0005694,GO:0005737,GO:0005764,GO:0005765,GO:0005773,GO:0005774,GO:0005811,GO:0005829,GO:0005839,GO:0005840,GO:0005886,GO:0005945,GO:0005948,GO:0005960,GO:0008305,GO:0009295,GO:0009316,GO:0009317,GO:0009318,GO:0009328,GO:0009330,GO:0009331,GO:0009341,GO:0009349,GO:0009358,GO:0009360,GO:0009361,GO:0009366,GO:0009368,GO:0009376,GO:0009379,GO:0009380,GO:0009898,GO:0009986,GO:0012505,GO:0015627,GO:0015934,GO:0015935,GO:0016020,GO:0016469,GO:0017101,GO:0019774,GO:0022625,GO:0022626,GO:0022627,GO:0030076,GO:0030077,GO:0030112,GO:0030288,GO:0030312,GO:0030313,GO:0030428,GO:0030880,GO:0030894,GO:0030956,GO:0030964,GO:0031090,GO:0031410,GO:0031515,GO:0031522,GO:0031597,GO:0031982,GO:0032153,GO:0032299,GO:0032991,GO:0032993,GO:0033177,GO:0033202,GO:0033281,GO:0034702,GO:0034703,GO:0034706,GO:0034708,GO:0035550,GO:0035657,GO:0035770,GO:0036464,GO:0042575,GO:0042597,GO:0042603,GO:0042709,GO:0042716,GO:0043190,GO:0043226,GO:0043227,GO:0043228,GO:0043229,GO:0043230,GO:0043231,GO:0043232,GO:0043235,GO:0043527,GO:0043590,GO:0044391,GO:0045239,GO:0045259,GO:0045271,GO:0048476,GO:0048500,GO:0055052,GO:0055087,GO:0061695,GO:0065010,GO:0070062,GO:0070069,GO:0071513,GO:0071944,GO:0097268,GO:0097708,GO:0098533,GO:0098552,GO:0098562,GO:0098588,GO:0098636,GO:0098796,GO:0098797,GO:0098802,GO:0098803,GO:0098852,GO:0099080,GO:0099081,GO:0099512,GO:0110165,GO:0140535,GO:1902494,GO:1902495,GO:1902503,GO:1903561,GO:1903600,GO:1905202,GO:1905347,GO:1905348,GO:1905368,GO:1905369,GO:1990077,GO:1990133,GO:1990204,GO:1990234,GO:1990351,GO:1990391,GO:1990742,GO:1990904",
+      "taxid": "31958",
+      "go_ids": [
+        "GO:0000015",
+        "GO:0000323",
+        "GO:0000428",
+        "GO:0000502",
+        "GO:0000932",
+        "GO:0001518",
+        "GO:0002189",
+        "GO:0005575",
+        "GO:0005576",
+        "GO:0005615",
+        "GO:0005622",
+        "GO:0005657",
+        "GO:0005694",
+        "GO:0005737",
+        "GO:0005764",
+        "GO:0005765",
+        "GO:0005773",
+        "GO:0005774",
+        "GO:0005811",
+        "GO:0005829",
+        "GO:0005839",
+        "GO:0005840",
+        "GO:0005886",
+        "GO:0005945",
+        "GO:0005948",
+        "GO:0005960",
+        "GO:0008305",
+        "GO:0009295",
+        "GO:0009316",
+        "GO:0009317",
+        "GO:0009318",
+        "GO:0009328",
+        "GO:0009330",
+        "GO:0009331",
+        "GO:0009341",
+        "GO:0009349",
+        "GO:0009358",
+        "GO:0009360",
+        "GO:0009361",
+        "GO:0009366",
+        "GO:0009368",
+        "GO:0009376",
+        "GO:0009379",
+        "GO:0009380",
+        "GO:0009898",
+        "GO:0009986",
+        "GO:0012505",
+        "GO:0015627",
+        "GO:0015934",
+        "GO:0015935",
+        "GO:0016020",
+        "GO:0016469",
+        "GO:0017101",
+        "GO:0019774",
+        "GO:0022625",
+        "GO:0022626",
+        "GO:0022627",
+        "GO:0030076",
+        "GO:0030077",
+        "GO:0030112",
+        "GO:0030288",
+        "GO:0030312",
+        "GO:0030313",
+        "GO:0030428",
+        "GO:0030880",
+        "GO:0030894",
+        "GO:0030956",
+        "GO:0030964",
+        "GO:0031090",
+        "GO:0031410",
+        "GO:0031515",
+        "GO:0031522",
+        "GO:0031597",
+        "GO:0031982",
+        "GO:0032153",
+        "GO:0032299",
+        "GO:0032991",
+        "GO:0032993",
+        "GO:0033177",
+        "GO:0033202",
+        "GO:0033281",
+        "GO:0034702",
+        "GO:0034703",
+        "GO:0034706",
+        "GO:0034708",
+        "GO:0035550",
+        "GO:0035657",
+        "GO:0035770",
+        "GO:0036464",
+        "GO:0042575",
+        "GO:0042597",
+        "GO:0042603",
+        "GO:0042709",
+        "GO:0042716",
+        "GO:0043190",
+        "GO:0043226",
+        "GO:0043227",
+        "GO:0043228",
+        "GO:0043229",
+        "GO:0043230",
+        "GO:0043231",
+        "GO:0043232",
+        "GO:0043235",
+        "GO:0043527",
+        "GO:0043590",
+        "GO:0044391",
+        "GO:0045239",
+        "GO:0045259",
+        "GO:0045271",
+        "GO:0048476",
+        "GO:0048500",
+        "GO:0055052",
+        "GO:0055087",
+        "GO:0061695",
+        "GO:0065010",
+        "GO:0070062",
+        "GO:0070069",
+        "GO:0071513",
+        "GO:0071944",
+        "GO:0097268",
+        "GO:0097708",
+        "GO:0098533",
+        "GO:0098552",
+        "GO:0098562",
+        "GO:0098588",
+        "GO:0098636",
+        "GO:0098796",
+        "GO:0098797",
+        "GO:0098802",
+        "GO:0098803",
+        "GO:0098852",
+        "GO:0099080",
+        "GO:0099081",
+        "GO:0099512",
+        "GO:0110165",
+        "GO:0140535",
+        "GO:1902494",
+        "GO:1902495",
+        "GO:1902503",
+        "GO:1903561",
+        "GO:1903600",
+        "GO:1905202",
+        "GO:1905347",
+        "GO:1905348",
+        "GO:1905368",
+        "GO:1905369",
+        "GO:1990077",
+        "GO:1990133",
+        "GO:1990204",
+        "GO:1990234",
+        "GO:1990351",
+        "GO:1990391",
+        "GO:1990742",
+        "GO:1990904"
+      ],
+      "local_path": "resolved/tax31958-bbe08ad2c0cd358021a5.svg",
+      "sha256": "cace46cc20e19dd8e4681e1358c5d0f6cf1c5e835c5426a18e124863f8e80622",
+      "bytes": 1187581,
+      "retrieved_utc": "2026-10-02T08:23:22.983736+00:00"
+    },
+    {
+      "cache_key": "tax2861750-16be07532062a2a5f9af",
+      "image_id": "tax2861750-16be07532062a2a5f9af",
+      "source_url": "https://www.swissbiopics.org/api/2861750/go/GO:0000015,GO:0000428,GO:0000502,GO:0000932,GO:0001518,GO:0002189,GO:0005576,GO:0005615,GO:0005694,GO:0005737,GO:0005764,GO:0005765,GO:0005811,GO:0005829,GO:0005840,GO:0005886,GO:0005945,GO:0005948,GO:0005960,GO:0008305,GO:0009295,GO:0009316,GO:0009317,GO:0009318,GO:0009328,GO:0009330,GO:0009331,GO:0009341,GO:0009349,GO:0009358,GO:0009360,GO:0009361,GO:0009366,GO:0009368,GO:0009376,GO:0009379,GO:0009380,GO:0009898,GO:0009986,GO:0012505,GO:0015627,GO:0015934,GO:0015935,GO:0016020,GO:0017101,GO:0019774,GO:0022625,GO:0022627,GO:0030077,GO:0030288,GO:0030313,GO:0030428,GO:0030894,GO:0030956,GO:0030964,GO:0031410,GO:0031515,GO:0031522,GO:0032153,GO:0032299,GO:0032993,GO:0033177,GO:0033202,GO:0033281,GO:0035550,GO:0035657,GO:0042597,GO:0042603,GO:0042709,GO:0043190,GO:0043527,GO:0043590,GO:0045259,GO:0045271,GO:0048476,GO:0048500,GO:0055052,GO:0055087,GO:0070062,GO:0070069,GO:0071513,GO:0097268,GO:0098552,GO:0098796,GO:1903600,GO:1905202,GO:1990077,GO:1990133,GO:1990742,GO:1990904",
+      "taxid": "2861750",
+      "go_ids": [
+        "GO:0000015",
+        "GO:0000428",
+        "GO:0000502",
+        "GO:0000932",
+        "GO:0001518",
+        "GO:0002189",
+        "GO:0005576",
+        "GO:0005615",
+        "GO:0005694",
+        "GO:0005737",
+        "GO:0005764",
+        "GO:0005765",
+        "GO:0005811",
+        "GO:0005829",
+        "GO:0005840",
+        "GO:0005886",
+        "GO:0005945",
+        "GO:0005948",
+        "GO:0005960",
+        "GO:0008305",
+        "GO:0009295",
+        "GO:0009316",
+        "GO:0009317",
+        "GO:0009318",
+        "GO:0009328",
+        "GO:0009330",
+        "GO:0009331",
+        "GO:0009341",
+        "GO:0009349",
+        "GO:0009358",
+        "GO:0009360",
+        "GO:0009361",
+        "GO:0009366",
+        "GO:0009368",
+        "GO:0009376",
+        "GO:0009379",
+        "GO:0009380",
+        "GO:0009898",
+        "GO:0009986",
+        "GO:0012505",
+        "GO:0015627",
+        "GO:0015934",
+        "GO:0015935",
+        "GO:0016020",
+        "GO:0017101",
+        "GO:0019774",
+        "GO:0022625",
+        "GO:0022627",
+        "GO:0030077",
+        "GO:0030288",
+        "GO:0030313",
+        "GO:0030428",
+        "GO:0030894",
+        "GO:0030956",
+        "GO:0030964",
+        "GO:0031410",
+        "GO:0031515",
+        "GO:0031522",
+        "GO:0032153",
+        "GO:0032299",
+        "GO:0032993",
+        "GO:0033177",
+        "GO:0033202",
+        "GO:0033281",
+        "GO:0035550",
+        "GO:0035657",
+        "GO:0042597",
+        "GO:0042603",
+        "GO:0042709",
+        "GO:0043190",
+        "GO:0043527",
+        "GO:0043590",
+        "GO:0045259",
+        "GO:0045271",
+        "GO:0048476",
+        "GO:0048500",
+        "GO:0055052",
+        "GO:0055087",
+        "GO:0070062",
+        "GO:0070069",
+        "GO:0071513",
+        "GO:0097268",
+        "GO:0098552",
+        "GO:0098796",
+        "GO:1903600",
+        "GO:1905202",
+        "GO:1990077",
+        "GO:1990133",
+        "GO:1990742",
+        "GO:1990904"
+      ],
+      "local_path": "resolved/tax2861750-16be07532062a2a5f9af.svg",
+      "sha256": "d94f851b0d585b90b2ac94fdc14bc112a1c82763066c5b54b497031d96ceb5f4",
+      "bytes": 1185371,
+      "retrieved_utc": "2026-10-03T19:15:41.728234+00:00"
+    },
+    {
+      "cache_key": "tax31958-f5f62a75dc01f82beddb",
+      "image_id": "tax31958-f5f62a75dc01f82beddb",
+      "source_url": "https://www.swissbiopics.org/api/31958/go/GO:0000015,GO:0000502,GO:0000932,GO:0001518,GO:0002189,GO:0005576,GO:0005694,GO:0005737,GO:0005829,GO:0005840,GO:0005886,GO:0005938,GO:0005945,GO:0005948,GO:0005960,GO:0005971,GO:0008305,GO:0009295,GO:0009316,GO:0009317,GO:0009318,GO:0009328,GO:0009330,GO:0009331,GO:0009341,GO:0009349,GO:0009358,GO:0009360,GO:0009361,GO:0009368,GO:0009376,GO:0009379,GO:0009380,GO:0009898,GO:0009986,GO:0015627,GO:0015934,GO:0015935,GO:0016020,GO:0019773,GO:0019774,GO:0022625,GO:0022627,GO:0030077,GO:0030288,GO:0030313,GO:0030428,GO:0030677,GO:0030894,GO:0030956,GO:0030964,GO:0031012,GO:0031515,GO:0031522,GO:0032153,GO:0032299,GO:0032993,GO:0033177,GO:0033202,GO:0033281,GO:0035550,GO:0035657,GO:0042597,GO:0042603,GO:0042709,GO:0043190,GO:0043527,GO:0043590,GO:0045252,GO:0045259,GO:0045271,GO:0048476,GO:0048500,GO:0055052,GO:0055087,GO:0070013,GO:0070062,GO:0070069,GO:0071513,GO:0097268,GO:0098552,GO:0098796,GO:1903600,GO:1905202,GO:1990077,GO:1990281,GO:1990742,GO:1990904",
+      "taxid": "31958",
+      "go_ids": [
+        "GO:0000015",
+        "GO:0000502",
+        "GO:0000932",
+        "GO:0001518",
+        "GO:0002189",
+        "GO:0005576",
+        "GO:0005694",
+        "GO:0005737",
+        "GO:0005829",
+        "GO:0005840",
+        "GO:0005886",
+        "GO:0005938",
+        "GO:0005945",
+        "GO:0005948",
+        "GO:0005960",
+        "GO:0005971",
+        "GO:0008305",
+        "GO:0009295",
+        "GO:0009316",
+        "GO:0009317",
+        "GO:0009318",
+        "GO:0009328",
+        "GO:0009330",
+        "GO:0009331",
+        "GO:0009341",
+        "GO:0009349",
+        "GO:0009358",
+        "GO:0009360",
+        "GO:0009361",
+        "GO:0009368",
+        "GO:0009376",
+        "GO:0009379",
+        "GO:0009380",
+        "GO:0009898",
+        "GO:0009986",
+        "GO:0015627",
+        "GO:0015934",
+        "GO:0015935",
+        "GO:0016020",
+        "GO:0019773",
+        "GO:0019774",
+        "GO:0022625",
+        "GO:0022627",
+        "GO:0030077",
+        "GO:0030288",
+        "GO:0030313",
+        "GO:0030428",
+        "GO:0030677",
+        "GO:0030894",
+        "GO:0030956",
+        "GO:0030964",
+        "GO:0031012",
+        "GO:0031515",
+        "GO:0031522",
+        "GO:0032153",
+        "GO:0032299",
+        "GO:0032993",
+        "GO:0033177",
+        "GO:0033202",
+        "GO:0033281",
+        "GO:0035550",
+        "GO:0035657",
+        "GO:0042597",
+        "GO:0042603",
+        "GO:0042709",
+        "GO:0043190",
+        "GO:0043527",
+        "GO:0043590",
+        "GO:0045252",
+        "GO:0045259",
+        "GO:0045271",
+        "GO:0048476",
+        "GO:0048500",
+        "GO:0055052",
+        "GO:0055087",
+        "GO:0070013",
+        "GO:0070062",
+        "GO:0070069",
+        "GO:0071513",
+        "GO:0097268",
+        "GO:0098552",
+        "GO:0098796",
+        "GO:1903600",
+        "GO:1905202",
+        "GO:1990077",
+        "GO:1990281",
+        "GO:1990742",
+        "GO:1990904"
+      ],
+      "local_path": "resolved/tax31958-f5f62a75dc01f82beddb.svg",
+      "sha256": "99b53396813e0b229035ac9aa6501169578ae8a15454de2ae9c7d50f14f80d34",
+      "bytes": 1183847,
+      "retrieved_utc": "2026-10-03T19:34:46.745745+00:00"
+    }
+  ]
+}

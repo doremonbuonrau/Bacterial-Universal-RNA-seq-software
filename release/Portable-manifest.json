@@ -1,0 +1,3791 @@
+{
+  "schema": 1,
+  "kind": "Bacterial RNA Analysis Core-only split ZIP",
+  "release": "BRA-Portable-20261225-5203312bc48d",
+  "archive": "Bacterial-RNA-Analysis-Portable-20261225.zip",
+  "archive_bytes": 4866437803,
+  "archive_sha256": "21287f22546734835d583c11bd966f9c34a3cf5869be113794d16229a673888c",
+  "unpacked_bytes": 4996718640,
+  "parts": [
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.001",
+      "bytes": 1800000000,
+      "sha256": "9ef1e017e2b88b73c0562df8677b6ba9c1a332c42736b1ecd1f067e7321c2c8e"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.002",
+      "bytes": 1800000000,
+      "sha256": "c3ca14797660d81e407a1d20cc03145117a50416a241447ad55abfbecb5e2d5b"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.003",
+      "bytes": 1266437803,
+      "sha256": "f66d23150c68feea3c15040aaa7c5c38d49afeae2ad2c897b5264aecc0b0a8ea"
+    }
+  ],
+  "members": [
+    {
+      "path": "Bacterial RNA Analysis.exe",
+      "bytes": 33792,
+      "sha256": "360eaa5f7e8dadd9e98c8422e4bb2c6b1a284b12e228fcef1cec36d313c62e0c"
+    },
+    {
+      "path": "Software Core/Application/App/assets/bacterial_cell_component_base.png",
+      "bytes": 1545913,
+      "sha256": "42fa789715a8f51cbc2b023757a51ed7e8585ef8a30b65daa0bed9c9fc179215"
+    },
+    {
+      "path": "Software Core/Application/App/assets/rnaseq_suite.ico",
+      "bytes": 26126,
+      "sha256": "48d0787c4f5c653aa37ce6be4108a216f37e9b50930dd575dba4fb4317f3f73e"
+    },
+    {
+      "path": "Software Core/Application/App/assets/rnaseq_suite.png",
+      "bytes": 257074,
+      "sha256": "42f78e68d2dea9c5eb79f50dac5b24d6c1e7f0567c75403ce57d6aa547dc56e0"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/LICENSE-ISC.txt",
+      "bytes": 810,
+      "sha256": "7abc36827057c8f88b4c7882b8358ec446429060729ffa355373aa1371d73df0"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/package.json",
+      "bytes": 957,
+      "sha256": "56fdaacabf99f01dc8c71c0c02b1575739c32dbd30f3b56ae49e567344c47902"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/README.upstream.md",
+      "bytes": 7403,
+      "sha256": "f8eb5b69e6ef1c109c1651e26940bd2f87d29c1845bf6453620a242e0cd5012b"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/SOURCE.json",
+      "bytes": 479,
+      "sha256": "6838852997e599e28c06704fe15ddee3c88069cf118f3aad7cfb41f6de86c2ce"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/swissbiopics.js",
+      "bytes": 9017,
+      "sha256": "dba79450a9f6f59b1d25295aae57a6986e0a50865648e95e945342b63713e7d7"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/__init__.py",
+      "bytes": 90,
+      "sha256": "5b69d0f2b2142a756dc8d1487f5ca9342b323d8545bdd5d420cce2fd6c82d22b"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/__main__.py",
+      "bytes": 197,
+      "sha256": "16e1ed1b9270bb1870cf226ac5315badbdcce40f6f6ed904087e75e6606d4a76"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/additional_qc.py",
+      "bytes": 37371,
+      "sha256": "ff176da192e5be4f23a7da1551ffdb058d8821711bd2fe6c4cbf29222cd91736"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/annotation.py",
+      "bytes": 19981,
+      "sha256": "b2bb6296e4bdeeac3c02608e788aea3a4a6231d6f10e2fc56f97f494487d183d"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/compact_export.py",
+      "bytes": 26283,
+      "sha256": "44dad07f836528e894bfbf7c7ea6a62b189a86362679e4bb00c7df78574f3efa"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/config.py",
+      "bytes": 25133,
+      "sha256": "6f966cd5b203c641782a88cc34914322f7fc9130be65d8094af27b67347d59ab"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/events.py",
+      "bytes": 6602,
+      "sha256": "d1ada05c65e6ea7e4ff8da48b842e899f0141885c57d851cdeebad3b0f9551d7"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/nanoplot_compat.py",
+      "bytes": 1513,
+      "sha256": "465b92bd4c68c70a06e50f7aac23e8af631c6d0a64fc38d8d3fb8c940f994ee9"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/parsers.py",
+      "bytes": 13229,
+      "sha256": "33663bb6967960f473c9cbf4c3d087936744bc40ec4246d50fc1290a7d6ab3d3"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/paths.py",
+      "bytes": 1564,
+      "sha256": "cc38e92e6177fa489130ea35813fce7680ce95a782dc71cb1cf0c2217dddb3ec"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/pipeline.py",
+      "bytes": 141712,
+      "sha256": "d3633ded592f9e8ec50d2b9bc8d2ba5ae6e7e2e02ff711d1d439405c2c0adcc3"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/qc_workspace.html",
+      "bytes": 35827,
+      "sha256": "23999fe7032f1accaed546fb1c1fcd363369e2fff47cd77d414f17488649ed99"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/report.py",
+      "bytes": 24555,
+      "sha256": "a02431f81c690b4a57b8139ce3e8d5336695605afabd7221e7d588a3ce01940e"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/rseqc.py",
+      "bytes": 594,
+      "sha256": "2011471d53f13a31f767fd3deddec7492a6654db2371ca994e46e122031e28c3"
+    },
+    {
+      "path": "Software Core/Application/App/backend/rnaseq_suite/runner.py",
+      "bytes": 16113,
+      "sha256": "b605aa14c8feff9c3bf5dbd7d03e027300fee7e0fdf43c8e024e85d15fa7dab3"
+    },
+    {
+      "path": "Software Core/Application/App/backend/scripts/check_environment.py",
+      "bytes": 10341,
+      "sha256": "c7397c922081243d25c7fbad719223d40594190840763f95d4d470d2f6b54737"
+    },
+    {
+      "path": "Software Core/Application/App/backend/scripts/request_stop.py",
+      "bytes": 604,
+      "sha256": "c8a155f575e475fa49a46913d188bada836bbce44c1d915f60b25b6a6329a766"
+    },
+    {
+      "path": "Software Core/Application/App/backend/scripts/run_pipeline.py",
+      "bytes": 5745,
+      "sha256": "530ed4e830dcf4f49a4b8088fb603d34a2bf61d37c75f795ffc5f49ef343abfa"
+    },
+    {
+      "path": "Software Core/Application/App/environment/check_environment.sh",
+      "bytes": 1173,
+      "sha256": "9235ad61c3baf7b650796ff44513ef029a34d371a2f0e303d85b2552621497b3"
+    },
+    {
+      "path": "Software Core/Application/App/environment/environment-core.yml",
+      "bytes": 800,
+      "sha256": "3a7cb2d35e80c0ab78d733d45f167d2f5d97042cdf018ec651a1a09cad3c50d8"
+    },
+    {
+      "path": "Software Core/Application/App/environment/install_optional_tools.sh",
+      "bytes": 2092,
+      "sha256": "d4a36583181a87e1dae78e79cf05eb3d3ff5d15325f599cbd83ca4b6cec2f71f"
+    },
+    {
+      "path": "Software Core/Application/App/environment/module_storage_planning.ps1",
+      "bytes": 7954,
+      "sha256": "4ccac4da1ff86152270f752e386f56e77823ca2f28a0a5b4be62b85f1d037ff6"
+    },
+    {
+      "path": "Software Core/Application/App/environment/processing_logs.ps1",
+      "bytes": 557,
+      "sha256": "2b22373d7ec591545d4741f0f91010792a92de3ee5b1b0db8a9462d8616a8b35"
+    },
+    {
+      "path": "Software Core/Application/App/environment/repair_core_python_packages.sh",
+      "bytes": 1905,
+      "sha256": "e5a65b3e8f0648632dc1fff8a70b9d5bd5b5de07230522d1e28f7e11dad296e9"
+    },
+    {
+      "path": "Software Core/Application/App/environment/result_output_guard.ps1",
+      "bytes": 890,
+      "sha256": "5bc67ff6c0c1835519087d502841a19b6e7f5408553307d37031ce09d5024391"
+    },
+    {
+      "path": "Software Core/Application/App/environment/run_in_environment.sh",
+      "bytes": 933,
+      "sha256": "1025e78903cd835d6e5f45404607b15dc51908e003d442452c036680b8542d54"
+    },
+    {
+      "path": "Software Core/Application/App/environment/run_pipeline_windows.ps1",
+      "bytes": 5694,
+      "sha256": "44894c6e4717c67ed1c78319ba56422bfe7564dc3840c238cc9036225fc788ed"
+    },
+    {
+      "path": "Software Core/Application/App/environment/run_supervised_job.sh",
+      "bytes": 1430,
+      "sha256": "14128e586766fd6097332b2599f01938173bd9fc2d288af2f72d1d28b58c096e"
+    },
+    {
+      "path": "Software Core/Application/App/environment/runtime_resources.ps1",
+      "bytes": 13734,
+      "sha256": "4e28a8b417d6a54e1b91dde4945864291244de1bc4b27076e2e02f780fed79dc"
+    },
+    {
+      "path": "Software Core/Application/App/environment/setup_linux.sh",
+      "bytes": 4137,
+      "sha256": "6b95aba365e0cdf50f7ebc575b92c4d8951e28479189ea6ac64789a4328d36da"
+    },
+    {
+      "path": "Software Core/Application/App/environment/setup_windows_wsl.ps1",
+      "bytes": 23858,
+      "sha256": "1242ff6f25a385b19d04561f9eb928c50ceaf3a4ab45d1d3e9de167263de5d56"
+    },
+    {
+      "path": "Software Core/Application/App/environment/stop_supervised_job.sh",
+      "bytes": 727,
+      "sha256": "f84592b19ee7caf7dfc1b3a4e0e6d698fdd12a73c159c37ed751f55b5443c0f4"
+    },
+    {
+      "path": "Software Core/Application/App/method_catalog.json",
+      "bytes": 24047,
+      "sha256": "a2d215fcdfe8a41ee9cf41706a2dac6d032986abd171ec0fcf164ba98fb0b0ff"
+    },
+    {
+      "path": "Software Core/Application/App/rnaseq_gui.ps1",
+      "bytes": 385759,
+      "sha256": "faa783608cb050b7b613ff3a0d7073ca0f3819202dd8cd5b8f08f8680afb1820"
+    },
+    {
+      "path": "Software Core/Application/App/tool_option_catalog.json",
+      "bytes": 48345,
+      "sha256": "a346a9a4aa96d7c5aac5c3340ff8259150f81444c8121509e7a720154c67d88f"
+    },
+    {
+      "path": "Software Core/Application/App/tools/RSeQC-5.0.5/geneBody_coverage.py",
+      "bytes": 7822,
+      "sha256": "725e6e64b3f0c4a03f2326f30c47774ab13990c7cf881d5cd308e9121f8cd90e"
+    },
+    {
+      "path": "Software Core/Application/App/tools/RSeQC-5.0.5/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "Software Core/Application/App/tools/RSeQC-5.0.5/PROVENANCE.json",
+      "bytes": 1041,
+      "sha256": "92753425b709b1a78599851205a1266633f23af9c7207ecccc4a6c7fa911ca39"
+    },
+    {
+      "path": "Software Core/Application/App/tools/RSeQC-5.0.5/rseqc-5.0.5-py3-none-any.whl",
+      "bytes": 204772,
+      "sha256": "a1fca6d455886b19bc2d58aa1e13b233977a2c835f676ef93bd0c6f4099b8452"
+    },
+    {
+      "path": "Software Core/Application/App/tools/RSeQC-5.0.5/rseqc-5.0.5.tar.gz",
+      "bytes": 168211,
+      "sha256": "c3f757e5f384004678c10cbc830355e841f5d5db850fc5b131c2e872afe9d516"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Additional annotation databases.md",
+      "bytes": 15319,
+      "sha256": "431e8e96073f935d83379895e483ec4867de27e0558826c00c06bddd6625695b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Additional bacterial QC.md",
+      "bytes": 9845,
+      "sha256": "d6bd137423737397bdae3c4cb03543161cce8e4656b848c60046f9c3eff41a62"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Advanced command-line tool options.md",
+      "bytes": 2899,
+      "sha256": "2e2204d2071c54fd7ab47ce714ce650cec808f6e8cbc2f5b385a7c1857edeff2"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Advanced statistical package options.md",
+      "bytes": 6645,
+      "sha256": "1c2c1ebdd85c6177d0e6915a0f333026bb14633eaaf4ac03b3e322932665302b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Archify license.txt",
+      "bytes": 1102,
+      "sha256": "b799ab081703e7821ae5096d2c1abdf14bbdc75e8ea1c4045998c36ed6db9706"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-comparisons.png",
+      "bytes": 12993,
+      "sha256": "75ba78b7e765fd55404ae0e7dc34c1cb94ad357b25a468698dc7ddc720dacea6"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-design.png",
+      "bytes": 18070,
+      "sha256": "32ca72f67ea114bca9adca448e16c5144b717c0ab104f4796dd5857b96bd44e1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-inputs.png",
+      "bytes": 9747,
+      "sha256": "71d651a5ac33212daee5a50bcf877abb0731b4e9cd4d83e9089bba5b0979ebf8"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-manual-0.png",
+      "bytes": 44300,
+      "sha256": "7583fa2bb741cddc408bb48f2452a4343730ae12017b6350b9ccb4fd366240a4"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-manual-1.png",
+      "bytes": 35895,
+      "sha256": "f0fb4e81229ac6a5cef863fa11bb40ab8db6c3b53248084179c7aede24022b03"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-overview.png",
+      "bytes": 58690,
+      "sha256": "6e8f98ad99820e07c26aa3d450d80f032263491f2815d8bc7f2648f026f69405"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-package-options.png",
+      "bytes": 36230,
+      "sha256": "277d76c70ec530bd0d7e08eb2e8693c3eb475f37f3bb9ae8ccb34e5d58167513"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-run.png",
+      "bytes": 8379,
+      "sha256": "587e2f7aa8f3216ba6360dd04d6d41fd198dac021e02b1c5af457e4833aceb77"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-additional-databases.png",
+      "bytes": 41096,
+      "sha256": "11f80e652e4c466446175543ba79a53d1e5182ca6e160fc52d730fafc407a78a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-enrichInputGroup.png",
+      "bytes": 10548,
+      "sha256": "6ede63fc222e019e82858d48dcc55cd9d39f0201737fab4858712b9e3eaf74d3"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-enrichMethodGroup.png",
+      "bytes": 20573,
+      "sha256": "f435b890dc0c91c0e3497adcb3baf5ee5a43582a81a4408791aa4ae132641254"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-mapping.png",
+      "bytes": 22544,
+      "sha256": "699387a7c17792f5f2405964052c8dc1c33f0e81a73466ae575db095bade0622"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-network-method.png",
+      "bytes": 13289,
+      "sha256": "251787bb93325755e5109865e2f82869c77a47db8a73f42858fb349d9a124491"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-nsea-mesh.png",
+      "bytes": 22752,
+      "sha256": "31df2cc6bc177d93628a951b1062e10757d9ca6272708687cfc0737ed9b8895e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-overview.png",
+      "bytes": 70487,
+      "sha256": "08fbc95a3e161f444c438bf78647bdf5d92a992e53dbce48f36e122ee306c6fa"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-package-options.png",
+      "bytes": 51148,
+      "sha256": "772ad1613c411f285fbb354d17312ec7cd896edcecf2331d25f840725f90b5a7"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/functional-run.png",
+      "bytes": 3080,
+      "sha256": "e8e59fe9857496790e889537f12e21cd79b9dfd89eb573609b571574ce645617"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/de-ma-current.png",
+      "bytes": 254755,
+      "sha256": "fed04828e37f9a01c1361319135e671bd98a66b674d3b30b563f265c116e128c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/de-numbered-overview.svg",
+      "bytes": 83410,
+      "sha256": "46a6b9bf97b7fbde5b4fe5c159f6cf5820ec288cbdf1870cfa0069147fe1c351"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/de-region-current.png",
+      "bytes": 207124,
+      "sha256": "2d1043d9d34f9e77d4376f67a64854ab0a16bda996b1dccede46c9ec2ecaee60"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/functional-cellular-current.png",
+      "bytes": 363879,
+      "sha256": "d29839b7744d589e53de87946313bfd83be6c442ae96d515ad03a6d24393a872"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/functional-gsea-current.png",
+      "bytes": 209844,
+      "sha256": "e1108915dc60722f7f26849af9d2959a99739034fbc9dcd1c9ca7d3e5d7d44a9"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/functional-network-current.png",
+      "bytes": 432189,
+      "sha256": "589aa8a92366df4f8d45f10a6a47739e78e3446f7b7fadc67b9fe50be684a67b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/functional-numbered-overview.svg",
+      "bytes": 129030,
+      "sha256": "5bff33efd9228f6e3ad1cf45f8fc6ff46267c003dc505baaf28c6da8403f2b09"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/home-current.png",
+      "bytes": 73796,
+      "sha256": "a97523e78521536e7c4492e31666f356c4363dade4e764647adb22f18ac7128e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/local-updater-current.png",
+      "bytes": 13477,
+      "sha256": "4956fa21216b426a77b5e8c1fc59c1ab802c10c5531e6c6d2b2993a5036be969"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/manual-annotations-2.png",
+      "bytes": 37831,
+      "sha256": "7779bb8548253cf381677de24ab8ff0d66303fe52b8382b44073bb0ae2b48f17"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/opdetect-numbered-overview.svg",
+      "bytes": 92706,
+      "sha256": "95add73dc657a6fe9499b55c85cdfc49ccfe2c635a3f1c1f0347b76c508d3830"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/package-check-online.png",
+      "bytes": 692,
+      "sha256": "2cad597ec13f3625c0b59b789935e9e670bd0f89ec53532bcb482529ad2b7e2b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/pathway-report-current.png",
+      "bytes": 603867,
+      "sha256": "0981fc88dfaeb7422aeae07baff8814883fe173ed554b6c0251c4eef19fc828e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/rna-numbered-overview.svg",
+      "bytes": 78791,
+      "sha256": "6bfac126389ef025602f9bf9d6fbc1f86a48a1246e810da081a05caf973b0949"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/rseqtu-numbered-overview.svg",
+      "bytes": 97311,
+      "sha256": "b433873307de2389af2a95a1c68e8fc4f1f469f75202d5c6af4100cd865d2338"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/transcript-numbered-overview.svg",
+      "bytes": 78116,
+      "sha256": "09995fdfbb0990a0732a8167c670253693c770aef7125aff9510468f69ee8a26"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-audit-20261205/tu-numbered-overview.svg",
+      "bytes": 79596,
+      "sha256": "e3b4418d2d284ffd67cfdd75d4f471138f9ff2c2b749124acccdb642ee2841eb"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-overview.png",
+      "bytes": 66192,
+      "sha256": "4fee32604dfc29de4685aeb5a31c623fc492417e9dde1a97c100a524c3f1b5e7"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-progress.png",
+      "bytes": 15264,
+      "sha256": "ab49d267b7734e30a9d90580e50e40d361e1254c911b8645efdeaf88cbfcc599"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-readiness.png",
+      "bytes": 8349,
+      "sha256": "386109d9b7e75332c86862b4c6c6fbb67338222fd47333536f3002b805867d10"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/opdetect-run-button.png",
+      "bytes": 932,
+      "sha256": "b8ddc6f224ebb40fe2cdbce0c2145093bc6c84017f2ef6dd5143e0241f9bac8e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-environment.png",
+      "bytes": 39396,
+      "sha256": "05b82c8b3e715c191064032abe9470a5d34818c59da73052385c6f966bfa834c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-guided-options.png",
+      "bytes": 49633,
+      "sha256": "3b95933be7201d2bbfa1df9f25770a043cb253630aceacbce6f632b2e4f97320"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-methods.png",
+      "bytes": 93857,
+      "sha256": "4934a4ea7bdebeb0de34c2fdca915831bca4f9ce64e0fa3a53359f6fcece01fe"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-read-type.png",
+      "bytes": 56298,
+      "sha256": "581e8a641760eff6a409530e952268a8c0fae65e255b8739c428fc3be2ffbadc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-references.png",
+      "bytes": 9758,
+      "sha256": "2d461accd1545e9eaba854c115f97e662d036f289e64e43d6d19a892caf19e6a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-review-run.png",
+      "bytes": 55771,
+      "sha256": "0b475443e00c628589a3784b2cec4f593268c34dfb44e714d2455659e4ccc8aa"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-run-actions.png",
+      "bytes": 2605,
+      "sha256": "312748683edeed0b64e847dc0c3ddf9f233e6a6499a1fec0284a1bbc01a83239"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rna-samples.png",
+      "bytes": 20661,
+      "sha256": "a27b4eb2e1f43f539c033513c66c2a807b9dc93eb1f096832c4755ad064b6f3e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rseqtu-inputs-run.png",
+      "bytes": 18241,
+      "sha256": "6a7037dc69fc8d55ad54f15955280832a44aabb427c82232059386dbc7a5e081"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rseqtu-overview.png",
+      "bytes": 70019,
+      "sha256": "8e46c379f8d5af777cfe4ea8b9b5f5a7d22e11cd65a9fa842f4ce4a4b3d8b47d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rseqtu-parameters.png",
+      "bytes": 5103,
+      "sha256": "8cbc8a565001fcd81ec0e9a28ef0c2b16174bc38b318d782a366c80cc76ce972"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/rseqtu-run-button.png",
+      "bytes": 667,
+      "sha256": "e9b4ded4bf504883b9cbaf8332d2f74961608e5263c2b4a97c2e1edfede0d73b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/tu-inputs-evidence.png",
+      "bytes": 20608,
+      "sha256": "392a1cab205aa996e22fd99423d0235add117a9c91d6739c293f6711989821d5"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/tu-review.png",
+      "bytes": 7113,
+      "sha256": "d33a78f0a3ea626ae51a049cc4609887e9cd2723266a95823751f599082f4423"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/gui/refresh-rna-operon-20261205/tu-run-button.png",
+      "bytes": 716,
+      "sha256": "a963e6e1e79598598e54865a689cf3021c81656264d6e33e32b9b4a4c77c39b7"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/guide.css",
+      "bytes": 3334,
+      "sha256": "7f1fc2be7b1ff6cfa611abead69f5d7863c88ec27712661d5c7f517e4049b4e9"
+    },
+    {
+      "path": "Software Core/Application/Documentation/assets/guide.js",
+      "bytes": 883,
+      "sha256": "2320a890b0b95cd73b0a4e0c85d7344a9ecbe6f7b78a1410f95165d5a82bb5d1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Differential expression plots and IGV.md",
+      "bytes": 5492,
+      "sha256": "69a36d560ddad10b04305a77d94fc9c16cfdb1e356dcc2f9da8a8d8732ed16e3"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Dorado SUP setup.md",
+      "bytes": 3817,
+      "sha256": "1d6f60548bb47746985ae8dc3318d7d0ab451e370c606f7b9c3b44082488ee98"
+    },
+    {
+      "path": "Software Core/Application/Documentation/GO_knowledge_mining.md",
+      "bytes": 22474,
+      "sha256": "ad93dfd5d6d4249a70b98d50cfd9da8bef304f7fddcd66449a6150946eebadfc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/KEGG_pathway_expression_maps.md",
+      "bytes": 13592,
+      "sha256": "d62d614e05696135b7faa689801c68de91f75c693d491b1c0210ce5c64f6505e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Linked interactive spreadsheets.md",
+      "bytes": 3098,
+      "sha256": "3c171a399c8bf1828e6c1080e41fbc2550846be66075c0c762f22ecc8c9604d5"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Local Updates.html",
+      "bytes": 4744,
+      "sha256": "dc3bad633ea23d9f46a146333d0e803624e308f45988caba78ce2c0447f40408"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual DE annotations.html",
+      "bytes": 7696,
+      "sha256": "66cd10d062edd876df0622b580758e0dfb0cf2ddd4d722a7ab200b6d14221f34"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/de_core.R",
+      "bytes": 5872,
+      "sha256": "8ca38d912df8ca60fd77f34526f69c4f901491a74c2426caad1f941dbbaf54ef"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/de_example_inputs.R",
+      "bytes": 1273,
+      "sha256": "ffa842a772ca46d517b38413356dba0dce1c1ba29ebbc2e476240cbe71edc12d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/functional_core.R",
+      "bytes": 4062,
+      "sha256": "2d27740f54a14d58a833251ac89aea068711716de28f4ab098e6e6bb26740ed6"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/functional_example_inputs.py",
+      "bytes": 2415,
+      "sha256": "fd94728e86956e65a4397574b63493f3040e0a807be596f60b7153602ee32d7f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/go_ora_core.R",
+      "bytes": 3005,
+      "sha256": "939a4b23698e43fa7ca6c3d65d5a475e80462662b210604f9953880289fe15ab"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/go_semantic_core.R",
+      "bytes": 3864,
+      "sha256": "7650a3f9086b2ed327b32d03853440a04bca6f4adcd4d7ffd60d2b8ffa40171d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/network_core.R",
+      "bytes": 4580,
+      "sha256": "1ff40cda00351ef04c9b00eecc8be2d4c367f8e4b0e467d4740a6ba70e51387b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/network_example_inputs.R",
+      "bytes": 1246,
+      "sha256": "b86faedfa8813829878dc05fa5bd5e6e2d418c8e9c279b899d67ba28b9e84ad2"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/pathway_core.py",
+      "bytes": 3122,
+      "sha256": "18396d2e2ed6947747e1ab95c471a97d2cfdf79cbe4599ae8bb0d9f9faa78049"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/processing_example.py",
+      "bytes": 3584,
+      "sha256": "050fbef25d6c0d96efe1c687ae56c4131c2f76b90f39ff1fbea7b35906f9943e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/README.html",
+      "bytes": 5953,
+      "sha256": "3d43d51f00eeb79d300c605db2e4d480351ef9febb4ade0fc9528843c8814e98"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/topgo_core.R",
+      "bytes": 4419,
+      "sha256": "2eae514ddb86a848ce94d1887dc7d31f39ce8c2b1279c77e92cc810f5a84a3b5"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Official documentation availability.html",
+      "bytes": 19279,
+      "sha256": "39304739aa684caa4888ff9eda1418312438502d7630545073acbb7b9d9396fd"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Functional annotation/DIAMOND.html",
+      "bytes": 3258,
+      "sha256": "1dea0203cd85e63c26dd378e4de223dc4ec85147e3206815c9cb772dc6b3f41a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Functional annotation/UniProtKB.html",
+      "bytes": 2643,
+      "sha256": "2e32a023fe372fae986c43ee28fa3b6e9f7aa20e490b256714c6888c0ebdf412"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Offline manual index.html",
+      "bytes": 4658,
+      "sha256": "05ccac9ff394031bb3784ee424a8391b09cb888bd26a4e9e64861ccfbd3c96f7"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bamcoverage.html",
+      "bytes": 2868,
+      "sha256": "0ffcb4dacbc5b10c7c8a834dfa5017cf56debf3976e9e7cc14eae25480830997"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bowtie2.html",
+      "bytes": 3612,
+      "sha256": "500baed8873675b509b6e9c76740651bd41ba59877d12eb23b6bec9d2badd182"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bowtie2_build.html",
+      "bytes": 2442,
+      "sha256": "44140a2372ba4b03079412ce3416f2192fa3b5bbbde05f29d2213cc50d5dfe63"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bwa_mem2.html",
+      "bytes": 2687,
+      "sha256": "dafdad3ee433260f5fa368f1f20ccac01d9e7de94abf71531eae9de9159e1fd5"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bwa_mem2_index.html",
+      "bytes": 1827,
+      "sha256": "1c490ca33ee4dfd5d0816abbcb726263c67236a3f7149c1feecc1bdc7825fa4a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/chopper.html",
+      "bytes": 2177,
+      "sha256": "5cb68df19a960af727e597858f42ce3db8b25fead9a75dba0b2daebc7d2d2769"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/cutadapt.html",
+      "bytes": 2948,
+      "sha256": "60c2bab6fe3e248f1cc7c24bddb8fcb20b673e54d05f53808780b5040285584c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/dorado.html",
+      "bytes": 2761,
+      "sha256": "77ae0c44122c8078d1ff2596f716774374bc4d09ef8b84ec2a0f84d1c6807c7b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fadu.html",
+      "bytes": 1832,
+      "sha256": "ec69b1f33eece5f9d0185cab9c1b88a76e0b483194ff96804b6254f1cab45026"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fastp.html",
+      "bytes": 2655,
+      "sha256": "ffddedfdd614b01a989b547d82b28a58ceefd2598a188e4381e6d20bf04cd7e1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fastqc.html",
+      "bytes": 2311,
+      "sha256": "c91dc9665f380e6c2d58d076b7e86775036f5fe940d9ad2352beafff5d7ba767"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/featurecounts.html",
+      "bytes": 2871,
+      "sha256": "8204cef3836f911b613fd169fac72d51001e90f61c041ff79545652605e44de3"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/hisat2.html",
+      "bytes": 2819,
+      "sha256": "555105dadd324ed8b0cd6a97dfda1810bd76775188548289610f69dda1de67a4"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/hisat2_build.html",
+      "bytes": 2427,
+      "sha256": "bc5cd4e1726aff0c19ce3ef214030a5a798f95de1f4b503b697c9e4b8bcd41d8"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/htseq_count.html",
+      "bytes": 2646,
+      "sha256": "e222844f04616b4ccfc00efd546292691868436d7f020f4e89d193d9fb64cd17"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/longqc.html",
+      "bytes": 1857,
+      "sha256": "866646c15b5adbf641f5c6c763a4dbc6da71f676e7b12f9bcdfecf2689eb590f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/meryl_count.html",
+      "bytes": 2071,
+      "sha256": "cebf4724fb056f456486e5052b14d53d641572461be72584976a6b291ca0915a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/meryl_print.html",
+      "bytes": 1830,
+      "sha256": "771a08e91f34ba1c91ab238bd8e7fa7c607b5bffeaff33080625dcebb595089c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/minimap2.html",
+      "bytes": 2870,
+      "sha256": "6bc5539ac3a8e0f804d63e1b67bbd24ffc1d9cfffc40b2bc39e157c751df1a5e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/multiqc.html",
+      "bytes": 2447,
+      "sha256": "e2ba4382e5e7abd31a05331e44983d92359898e36fc1d1a56f516f098528bdc1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/nanoplot.html",
+      "bytes": 2576,
+      "sha256": "0546536fee98564da41021b1546f8af42a4c8da6ee176d0b21b56ab8ee525b9e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/pigz.html",
+      "bytes": 2500,
+      "sha256": "ef551670b3c9bcc0ab1092134898215c9c85f83abc76791d035433a2c711350e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_faidx.html",
+      "bytes": 1836,
+      "sha256": "236bdf3891d0d17ab3f80eb910441bc27e79058b0a64e39979b602e5c2926c06"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_fastq.html",
+      "bytes": 2418,
+      "sha256": "2e124ed17a9f54aaf4c03092cfd8b58cc8114860bbceff0bea5f658e15d5b952"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_flagstat.html",
+      "bytes": 1925,
+      "sha256": "1c37bc97d25190ebb0129df8ef940124949d601db9b6eab665407b29efabc498"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_idxstats.html",
+      "bytes": 1844,
+      "sha256": "71891cba2f390ca34f33cc81e08b9572e98bc82083957d129f6a45fbe165e3cc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_index.html",
+      "bytes": 1834,
+      "sha256": "caf882ee98c632ea13faf5b4b2a58f012615f3df08e15a03da5ebe5c05817ff8"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_merge.html",
+      "bytes": 2301,
+      "sha256": "050460ecb634a43479cd92fc1b1bdf845cc7e4f0c398de8dff8ae3221f67c4d9"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_quickcheck.html",
+      "bytes": 1862,
+      "sha256": "b0d97f334f58f2391e81be05e87e9e9edf9fc8327f4e6b45916773e9e4679b1c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_sort.html",
+      "bytes": 2359,
+      "sha256": "50801294aa307e65342b8c5f1944b684628c678cf3dec6f3fd637f7b76a790fa"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_stats.html",
+      "bytes": 2314,
+      "sha256": "8a0faa1af121c59b0402ca3a9e720c8f14490e83422c5ab7bfcacd7a5848958d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/winnowmap.html",
+      "bytes": 2797,
+      "sha256": "10924165be6f2cc40692eababfe744da0f6c53b22a23e5a407ff86bf002ee163"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/CEMiTool.html",
+      "bytes": 2162,
+      "sha256": "4c4d99a7d88c29707d8b2bcc4fe861424f88c85e8d07b8677fce9c086fa3b1b4"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/clusterProfiler.html",
+      "bytes": 2009,
+      "sha256": "f90c54a65beb6f1a0fffed0f37ff40cacababe895e0690f5d66aead0481880ed"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/DESeq2.html",
+      "bytes": 2211,
+      "sha256": "3eebbee70d6cfb79aabcb04258bc79f6f59a26367f0ecbf1c0877726f34966d1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/edgeR.html",
+      "bytes": 3847,
+      "sha256": "cadb06784b065e83d0823c5cbc0fd65414e6556cb9c1bb18450ce53a4f8acabe"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/fgsea.html",
+      "bytes": 1931,
+      "sha256": "37bed7022dac79347a1595a65e06a88f8e34523b903fea30c6087ac3ad93a083"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/GENIE3.html",
+      "bytes": 2053,
+      "sha256": "bc6c6c6c229b5e475e1e477dda3e915d943ae9cac194c33b3a5c2e6b26bef2fc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/limma.html",
+      "bytes": 2466,
+      "sha256": "74d251f4b2c3069aca5152d192c6d006f99160cefc6e8cc679e429a1f7839145"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/topGO.html",
+      "bytes": 2531,
+      "sha256": "8785fe2931e28d1a8154d87f58ae3680c57c12a4ddeb56a4f9f6618c8112f516"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/WGCNA.html",
+      "bytes": 2558,
+      "sha256": "7b3587745413a955b1997cfc88097c1b165fe8e26cb4b7c76e708b4c8449b8ae"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Optional Workflows and Reproducibility.html",
+      "bytes": 6120,
+      "sha256": "468190d155eb11764e6e76da76e81880ada4829de3f9d3c07ae62ac4ad859ef4"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Output files.md",
+      "bytes": 11193,
+      "sha256": "589955d993eab1bc44874a542bae3e516c904ccce4daead2ec488fe99f7e2b79"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Package layout.md",
+      "bytes": 2845,
+      "sha256": "ab6546f65fd3f7e8a2776ebb706c7a7de4cd212b285d8d6977a95f314cabb9ed"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Package Updates.html",
+      "bytes": 8313,
+      "sha256": "8150f86bda38a73d42d6203a506c8eb2cfd57402fe5ada9f582db74128a33c66"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Portable current workflows.md",
+      "bytes": 4869,
+      "sha256": "6e8dbeb7a960e0d6e0a229367ded60c64336a4712bcedea7cd45d2b87b4a3224"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Portable Runtime Guide.html",
+      "bytes": 12263,
+      "sha256": "9602e9cd9adfeb6b0cf4fe4a1ff18a35aea003841779322358207ed307573408"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Publication bundle.md",
+      "bytes": 4503,
+      "sha256": "68e216aa45283affc2923ff121c846a44cdb317ff255ed1bd2bef26380017f80"
+    },
+    {
+      "path": "Software Core/Application/Documentation/RNA-seq Processing Guide.html",
+      "bytes": 50916,
+      "sha256": "acf351fe0f36a7dba3bacd17c615ba798c45863c404ea2095da8ea999fc0ce66"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Scientific rationale.md",
+      "bytes": 5394,
+      "sha256": "2c7671ca5f2f29075c3a8f50f498582f564e3c433c6a37504d0d2fd60a133404"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Shared Database Library.md",
+      "bytes": 6556,
+      "sha256": "07e1d0d2a34af6b307b45cda52f1abb85cc50bee761f74bf6b37e7e4714c0e3f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/SnapGene and GenBank references.md",
+      "bytes": 4121,
+      "sha256": "48e971dbebd4a304adcb93c5f1f4d21033eed61be7629eefc64727d58c0c3d8a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Software Workflow Map.html",
+      "bytes": 851294,
+      "sha256": "bd49dc8f10c572356a3f8e3e1f09775e29884ae31a3bed9573d547771431538e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/STRING and manual Excel update.txt",
+      "bytes": 7585,
+      "sha256": "9925852dc3ff0cecc16254d93b82f30c6ca390f5f1cffa15ad7d2202a5b6e9a2"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Third-party tools.md",
+      "bytes": 5446,
+      "sha256": "7446d2f369fc604ee265af2b40a47da8e59b58efda8b41ded006b4001fb3c27f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/TOmicsVis and Shiny-Seq comparison.md",
+      "bytes": 8323,
+      "sha256": "d1be5dc63964da55d10fc9152cac18aad5a313ebc7c77682ef5b48585aeb1d15"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Troubleshooting.md",
+      "bytes": 9010,
+      "sha256": "fe66f077a005fa3cd6bbf1fb45da802e816ef4152a7a50bee8450322cfecf5f9"
+    },
+    {
+      "path": "Software Core/Application/Documentation/User Guide.html",
+      "bytes": 34058,
+      "sha256": "e239f1d2c61056e0e74f419623c91c65763d62c26d1bf1ab98682393781e5dcc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Visualization typography controls.md",
+      "bytes": 2812,
+      "sha256": "afb245a5a79ea0b3922d54e8711e3697ab4cf5cc9ad2453765bdc3ddc8ca9f4d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Workflow and result maps.md",
+      "bytes": 4297,
+      "sha256": "5d4fdd093b3b7544e726006a8b34570e5fdf1979a596dc4217dcc4eb138ba25e"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/DE/annotation.tsv",
+      "bytes": 15330,
+      "sha256": "339782f5c07f442057b91198ea87174579847c37fada8a1f13e105f36836d623"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/DE/config.template.json",
+      "bytes": 832,
+      "sha256": "2c98110b992171e141d8bafc6b3aff9f3d9085206d56dc9b12408cfe0ace6e1b"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/DE/raw counts.tsv",
+      "bytes": 11873,
+      "sha256": "8437d8beb9821f546e46328602dc3a19be44147ca90dceaa22e2f7416e7ffa06"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/DE/sample metadata.tsv",
+      "bytes": 219,
+      "sha256": "c4091dcae4a6d4a5726d494c8b8bcd320ac68450741155e0cf1e664691441cb5"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/config.template.json",
+      "bytes": 1386,
+      "sha256": "1061938196d9cadc648d0f8ca8067b86eefd46c98d85f20562c9117fa0e48091"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/custom mapping.tsv",
+      "bytes": 19061,
+      "sha256": "5b410c83b3d168391ca0e108c469ae30fdecc82af7485c489f7f5d3d44dbe4ed"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/custom universe.tsv",
+      "bytes": 1806,
+      "sha256": "bf09da62d47213233dff2e6129aafa9507670a545679a55bcb7b0b7b02902a06"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/DrugA vs Control.tsv",
+      "bytes": 34373,
+      "sha256": "54bb80ffc8c13f8a9e83f73bb55a6c23f671422a29d948108246afc844ce0df2"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/DrugB config.template.json",
+      "bytes": 1386,
+      "sha256": "e5e7159e94f3c934bff77a71a2235123bd8ff112498b891fbfb61e8e17b8708e"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/DrugB vs Control.tsv",
+      "bytes": 34374,
+      "sha256": "932dd1bbfe8406c4f4c5117e12cf0034796b88e4876b89e94c4851ac6239e6fb"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/EXPECTED DrugA mapped down genes.tsv",
+      "bytes": 499,
+      "sha256": "09db8246a6a678bec650bce511366f254edd11d35614ea0a386154ed2062913e"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/EXPECTED DrugB mapped down genes.tsv",
+      "bytes": 471,
+      "sha256": "61c01b6cadb63044fb5898b796434b8f36a306a56cc5d409b96aaf452cfa0e81"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/normalized counts.tsv",
+      "bytes": 47462,
+      "sha256": "ddf33907f71d290a4ba6143eb8fe12d0817527fd07eba3e8150007184a82bd1f"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/sample metadata.tsv",
+      "bytes": 324,
+      "sha256": "4bda3f4777aed6e71a846d4680c3744785270426c5bc23e02a81e2208fea13f7"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Guide images/de.jpg",
+      "bytes": 875760,
+      "sha256": "fb2618b524d68ee66290be0233a7d9be6e2dc667db7e297f005b3b4cbd67160c"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Guide images/functional.jpg",
+      "bytes": 967069,
+      "sha256": "19ae0f7286b537f25a701c26671675a377079361a6ddf90bbac2a84826ccb851"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Guide images/opdetect-current.png",
+      "bytes": 997658,
+      "sha256": "217f9d00ae056dee283546de493d66a213e526667c2e19faf7c86fa33e4eac43"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Guide images/opdetect.jpg",
+      "bytes": 946683,
+      "sha256": "ee60ada52ad54c72ae7b6341ea06dbcfa61d254cca4b6dac11064906d22d5d19"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Guide images/rseqtu.jpg",
+      "bytes": 873137,
+      "sha256": "4abec1cc57a628df725c13eb517bd5797b344cd1cede97c2357dd50fa2ee9363"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/config.template.json",
+      "bytes": 700,
+      "sha256": "5dae9808fde0addbaf623f77221c796af93e952e9f7b69ed5c83cb918312d731"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/fictional genes.gff3",
+      "bytes": 451,
+      "sha256": "be4a073c01685677192ade5a0c4b9716798c3864ae6e9d310f28e0b019ec477f"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/fictional reference.fasta",
+      "bytes": 6169,
+      "sha256": "a2dfd50b92b766598689494fc8c4f0a7ef831b0d5295ef7d9d851615ada1ad1b"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/replicate 1.fastq",
+      "bytes": 32210,
+      "sha256": "e179d3f186cdb7ac8929377ad8d4b32723648e3e7f87d243254084d61a3ec12a"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/replicate 2.fastq",
+      "bytes": 30594,
+      "sha256": "bcad13b2b5fff4f2440152986fc70094663eb8bb10d6c417c1eacda45587c3f4"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/replicate 3.fastq",
+      "bytes": 28978,
+      "sha256": "2385aa139e6e9726ccdcfe88262654fcf355e2cfb2e49f16a9eb1a562f370099"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/Retained example results/Gene pair predictions.xlsx",
+      "bytes": 5043,
+      "sha256": "f17c16bd9f05305d5ff346e968bebc7068e886b7b25b52ca5dab1aa80864f786"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/Retained example results/Predicted operons.xlsx",
+      "bytes": 3618,
+      "sha256": "1082ce9b30d2ca280f65aba809573496b59d368062d0469911b44c311b535a66"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_cDNA_1/synthetic-signal.pod5",
+      "bytes": 27176,
+      "sha256": "e9d4c0286ec2498cce9e57e43a0113282da1379ccbb3e9c5c7a920a39e2a98cf"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_cDNA_2/synthetic-signal.pod5",
+      "bytes": 27144,
+      "sha256": "0324b2ab21f834718cdd2e57944439add9e34ec77d8d2ce6f58f357d45390983"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_DirectRNA_3/synthetic-signal.pod5",
+      "bytes": 27176,
+      "sha256": "7c00e9ce3a8be2e7f7ecb22cce1fb8da9a0d49523f9004c2d189218b4c217ed4"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_DirectRNA_4/synthetic-signal.pod5",
+      "bytes": 27160,
+      "sha256": "eac6309b9e113da6934dd26c9d0e8c1010bca7a44ce31a3762a604d75f8120e0"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/samples.template.csv",
+      "bytes": 643,
+      "sha256": "1eb8fc64766f65ef5ab3151ac9603cca09d5207ae0392ce5594304628fdb3237"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/SIGNAL TRUTH.json",
+      "bytes": 4999,
+      "sha256": "7b30a231ce80f9c16d1dcae8425c192e5861e0899eb3bfa13cab6d4814b21146"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_cDNA_1/synthetic-signal.pod5",
+      "bytes": 27152,
+      "sha256": "b875b810de0750d249dccc474111796c40a0d72785edff71b62102a98b1a872a"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_cDNA_2/synthetic-signal.pod5",
+      "bytes": 27104,
+      "sha256": "f1ec4b4eecc5f92d624d5265099ff502d8ed6fe9c1549fada2d89e4f0e6accf8"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_DirectRNA_3/synthetic-signal.pod5",
+      "bytes": 27136,
+      "sha256": "2b8c9033161db7dc0b02310e938e2f5f47e4e0fa08567d2352d95b5d6d29b15e"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_DirectRNA_4/synthetic-signal.pod5",
+      "bytes": 27144,
+      "sha256": "735e50feb738038e25c1f0d506935c080184fad32bc291fbe5de1cd4aa022b69"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/PRACTICE FILES.json",
+      "bytes": 10142,
+      "sha256": "046e9a080ecbd57a900188f03731f493a6e4e514062cc142697934f83505a8bb"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/PRACTICE GUIDE.html",
+      "bytes": 13778,
+      "sha256": "cbbd48c6485011e5dd1e2bc32cc40b2910381d1802a4bdf8c2b9441fe09e696e"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Prepare practice inputs.cmd",
+      "bytes": 103,
+      "sha256": "053176712b1b8c86a591c29fa0f19afd99523ee69bf27333b9fc5298113e218e"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Prepare-Practice.ps1",
+      "bytes": 4673,
+      "sha256": "dd1a260406d46a30c9a57fa6c933a55e2817ce5cab80f0cdc998945a039f4c15"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/README.txt",
+      "bytes": 701,
+      "sha256": "c0aeadd145ac676eb627989b6a31a25b5a6e5b76bce7fbf640cd72a8ec2156a5"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/annotation.gff3",
+      "bytes": 4369,
+      "sha256": "dd4e28c9900de1fe2415e7e304b79c75a7c443e53ac3bcd2064c4b6d73348a76"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Control_ont_cdna.fastq.gz",
+      "bytes": 15620,
+      "sha256": "a34372decefea886d59220b9a71826178bf969bdd081c81bebc5d36b66675bf4"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Control_ont_direct_rna.fastq.gz",
+      "bytes": 16586,
+      "sha256": "de8a305dad64044aacfb8329595cc6bd3a2af6422cf35576c6d0e8fb65d2ae53"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Control_pacbio_clr.fastq.gz",
+      "bytes": 15401,
+      "sha256": "c5a8186aadaf825da0cde5794d5dde0b5ac687b61c8db14ff8fbdad2ff97c26d"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Control_pacbio_hifi.fastq.gz",
+      "bytes": 15762,
+      "sha256": "d58d6faa9e432dfa50fd9b22ab21be29cca0d64ec943c47f58e4242034da66cb"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/EXPECTED primary raw counts.tsv",
+      "bytes": 1218,
+      "sha256": "a4b0ad9b443b8aedbb3d5836b2f9d3dcc4c1810cb6b85d1b48e724ee68705390"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/project.template.json",
+      "bytes": 4143,
+      "sha256": "a45e194604d24fd46ae77e092f1080ec9a60b7e6c8cfb70c76fc4b08dfb410a4"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/reference.fasta",
+      "bytes": 36475,
+      "sha256": "dd7ec1d7c473ffe49ecf4c98ea0316521dc0b27ffb02e46690b1678910d022dd"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Treatment_ont_cdna.fastq.gz",
+      "bytes": 16125,
+      "sha256": "bc4051ab31d3e2ea5d0dc921d2c3667bbee6593cbb0bd213336104d728c86be4"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Treatment_ont_direct_rna.fastq.gz",
+      "bytes": 18309,
+      "sha256": "eff0684642300c2f57987721268f3d30c61844d6ef20b6fc1d8b79ef1ebdb26b"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Treatment_pacbio_clr.fastq.gz",
+      "bytes": 17759,
+      "sha256": "0b19d5e80a18ebfa4e4c41f23117d2a70ce994dee818fa1649a2cd42ff1fd185"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Treatment_pacbio_hifi.fastq.gz",
+      "bytes": 18337,
+      "sha256": "55c714a62b838b961cec01bc80935066b8170c2cb11acf87653555123cded001"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/config.template.json",
+      "bytes": 226,
+      "sha256": "a7d9e369424518afc0c55108ae42efe91a27083210fa33e4d0df63c84abdafdf"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/reference.fasta",
+      "bytes": 24614,
+      "sha256": "d24d2af147edd401d18803009b476e7d4078af7450c563f00a05c4deb739ddc7"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/Retained example results/Final TU Table.xlsx",
+      "bytes": 8211,
+      "sha256": "017e6b3406feacfd3b0db199c1600ae4782d32313f7ac3ab84a2ea0b6273a030"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/synthetic.bam",
+      "bytes": 7501,
+      "sha256": "e8a710b5181c27b9f207f69b101f840ddae8b5052601ba6018c1ea5a837c7f10"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/synthetic.bam.bai",
+      "bytes": 104,
+      "sha256": "d87735d38b60ade012c42d50618e7af776800445a760d6a1e6387074ebe7a6f4"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/two-strand.gff3",
+      "bytes": 5139,
+      "sha256": "b0f4a832e4f389208e3d673fe2c0485b78cb0e7009c4f78a6ccf45525eb2e983"
+    },
+    {
+      "path": "Software Core/Application/Examples/project_config.example.json",
+      "bytes": 3595,
+      "sha256": "c7db03768a9df2888e94b85f60c87880cdc00dc8fd468637574290c54f91e0a1"
+    },
+    {
+      "path": "Software Core/Application/Examples/samples_template.csv",
+      "bytes": 696,
+      "sha256": "6f93c64f8f5da3e3d4345284cf489baf27d2fe6588e3f97b11092186bf2c57dc"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/Check Environment.bat",
+      "bytes": 387,
+      "sha256": "fa771f6aae7dc99b45e9c80cb4d1b63204b28d7d901557600f49b7f955b1e63d"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/Check-BundledRuntime.ps1",
+      "bytes": 1078,
+      "sha256": "ed1630fb9f4ad46aaba0ee1ecef7e56ef1acffe574639dab05541379400c62b6"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/Debug Bacterial RNA Analysis.bat",
+      "bytes": 134,
+      "sha256": "6e67c4c7c44321e484cbe1e5c355bed4ae6ad4653ed0b3095c8e44dc50ecc32e"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/Install or Repair.bat",
+      "bytes": 468,
+      "sha256": "ea88a557fc0f2456854063bf67a19ffb76cd3427b57d0f640f28ff26abbea62e"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/maintenance_wsl.ps1",
+      "bytes": 1408,
+      "sha256": "ffde85497b96b05b5fe17d0dbc6d7ac32bb6b2f4fa9db5c218c6214a0f16485f"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/Open Linux Terminal.bat",
+      "bytes": 478,
+      "sha256": "d5ce600e0b34270965a606bd2b4dc83601a610b451d92838c2b63389e96c0966"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/Uninstall Bacterial RNA Analysis.bat",
+      "bytes": 433,
+      "sha256": "607776a430169e4b7b42627fdd6665b04a065f8228ad404339fdd6ec6ed02981"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/uninstall_environment.ps1",
+      "bytes": 15163,
+      "sha256": "ac674430dbd83faad32b7746245278b61c535b9e209a1269728b647baaa91db4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Co-expression and Networks/App/network_gui.ps1",
+      "bytes": 1836,
+      "sha256": "aa8309db56e6a089849af385df26c0a539c37f68b2ec54f430cb64455c09d39c"
+    },
+    {
+      "path": "Software Core/Application/Modules/Co-expression and Networks/App/string_ppi_gui.ps1",
+      "bytes": 29784,
+      "sha256": "996f05d3dc61b5b2f855e7c9c4a5cdfe733de8f00ca0cd35cc5a14c8929fda98"
+    },
+    {
+      "path": "Software Core/Application/Modules/Co-expression and Networks/Documentation/Instructions.html",
+      "bytes": 14446,
+      "sha256": "90be91aa72e24f220c5ce4797af3932593e0ee545f7e42d5e0595156bda82c9b"
+    },
+    {
+      "path": "Software Core/Application/Modules/Co-expression and Networks/Documentation/STRING Protein Associations Instructions.html",
+      "bytes": 5649,
+      "sha256": "2ec4faf5866a2b909a5181a099ac6e64c771a3c36598bd4068699179adc629b0"
+    },
+    {
+      "path": "Software Core/Application/Modules/Co-expression and Networks/Open Co-expression and Networks.bat",
+      "bytes": 120,
+      "sha256": "dc7195c8aa696bd417f92209faa79363891ec3048e269695bec0e446baff5a50"
+    },
+    {
+      "path": "Software Core/Application/Modules/Co-expression and Networks/README.md",
+      "bytes": 2331,
+      "sha256": "97724f300cf239333d0ecd4f2c707878ebf1f18f352fcd04c22cfd31ca202bf2"
+    },
+    {
+      "path": "Software Core/Application/Modules/Differential Expression/App/differential_expression_gui.ps1",
+      "bytes": 1753,
+      "sha256": "54c788833895298258334b85b11a519de7e4601d28c7b6dbf627771ac3481c29"
+    },
+    {
+      "path": "Software Core/Application/Modules/Differential Expression/Documentation/Instructions.html",
+      "bytes": 55578,
+      "sha256": "65fa2a9d65a3fe2985ff3a854b5f57b1e98087feb35be23767e75e5d7b762538"
+    },
+    {
+      "path": "Software Core/Application/Modules/Differential Expression/Open Differential Expression.bat",
+      "bytes": 136,
+      "sha256": "3c28a3e92dbb2c1fa5fbed7801c91b8a41333ead1cf4b05a623f1a0d249c56e4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Differential Expression/README.md",
+      "bytes": 3996,
+      "sha256": "0f2813ea51659412f6c506a0dea05008fe7e086a8b94d9b912223dc1b36ea8aa"
+    },
+    {
+      "path": "Software Core/Application/Modules/GO Enrichment and Pathways/App/enrichment_gui.ps1",
+      "bytes": 1802,
+      "sha256": "8a2a8a27c4c2bdd5b86bcc3884af338dbc7a21490c049e46ff11c97774509b76"
+    },
+    {
+      "path": "Software Core/Application/Modules/GO Enrichment and Pathways/App/pathway_expansion_gui.ps1",
+      "bytes": 27203,
+      "sha256": "53853840a282c9eb4f166f784f15e20c9058256f586f4845ddc5b983f5cda753"
+    },
+    {
+      "path": "Software Core/Application/Modules/GO Enrichment and Pathways/Documentation/Instructions.html",
+      "bytes": 62909,
+      "sha256": "ed61ace7de2a74b8e618907e144a2991ef7eca5181ed69e1d1f92ec6c1581804"
+    },
+    {
+      "path": "Software Core/Application/Modules/GO Enrichment and Pathways/Documentation/Pathway Database Analysis Instructions.html",
+      "bytes": 7200,
+      "sha256": "f2f0af3a8fb1a716997c6f6fbe1005d52a8c55b24761c9f2a7f45d41870969f0"
+    },
+    {
+      "path": "Software Core/Application/Modules/GO Enrichment and Pathways/Open GO Enrichment and Pathways.bat",
+      "bytes": 123,
+      "sha256": "b8759393d10f0755bc508f026ce5a449febad8fd3ab1cf4fa15b0fb975b9afe7"
+    },
+    {
+      "path": "Software Core/Application/Modules/GO Enrichment and Pathways/README.md",
+      "bytes": 3045,
+      "sha256": "612f99ce33431d0698b64bcc4ceafa4f7111dac76eef40337d15964daa3237b5"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/assets/opdetect.ico",
+      "bytes": 26126,
+      "sha256": "48d0787c4f5c653aa37ce6be4108a216f37e9b50930dd575dba4fb4317f3f73e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/assets/opdetect_icon.png",
+      "bytes": 257074,
+      "sha256": "42f78e68d2dea9c5eb79f50dac5b24d6c1e7f0567c75403ce57d6aa547dc56e0"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/check_wsl_environment.sh",
+      "bytes": 1514,
+      "sha256": "c0adc58df586efcf81d1ede3d6cf0f9601f74f7fdf0e7c3f6defcc1747e4bd24"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/config.example.env",
+      "bytes": 1112,
+      "sha256": "b8b92ece8fb53695b40b619761bbf3fe033e5ef696afdb2a3e8960e95a1a6735"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/config.wsl.example.env",
+      "bytes": 490,
+      "sha256": "b9c91d2532f507c38f4fb8f9865dd8253d81dab041b89740f16cdbb844a483f5"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/environment.yml",
+      "bytes": 438,
+      "sha256": "d0e8fa70dd38a626cfe42bbb549ea2373e8f000b2ed1d92cc6f38ea6bdb8bf97"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/environment_ready.sh",
+      "bytes": 2416,
+      "sha256": "f71b8de2874445b05c0e7b5a563b2943b9e2207222d0428fc99eaf12fe89dfd4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/export_simplified_last_run.sh",
+      "bytes": 9069,
+      "sha256": "c55e5d92fd95e4ecf1c5e66379c4748621d60a37bdee840fdc4f1aa27a86b17d"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/generate_tracks_for_last_run.sh",
+      "bytes": 1752,
+      "sha256": "555f1a3ae629556163a1350cc10aa31eabc283b36c342c98163a6f1fc69e04ac"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/normalize_after_copy.sh",
+      "bytes": 431,
+      "sha256": "32c473fc20dc2e01c1348c6cf1d02d23dde73598ca28a8ca3ad5724856221188"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/opdetect.ps1",
+      "bytes": 183868,
+      "sha256": "3a2b09e06dfb4db485e4c7bac67b32d766ed4ff352549671ba04c3ba46e8d8da"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/opdetect_native_gui.ps1",
+      "bytes": 15365,
+      "sha256": "711b77a603fcc1e3964a1f903f5dd02e50c3918f37fd97249b7364771e0d8459"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/open_opdetect_terminal.ps1",
+      "bytes": 1272,
+      "sha256": "3caf02393513edf4d415ab64497ccae062ab924988cbe2f2a060d20c2e5477bb"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/quick_environment_status.sh",
+      "bytes": 3891,
+      "sha256": "2b100cf372f924ef012bae7908fda63e57cb39b14ce6a9d3132deb02afbf7f95"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/resume_last_model_step.sh",
+      "bytes": 4716,
+      "sha256": "60a3d7d683a7b77961d4eab3cdd02b5cfaecf9433528827e763d328df629858b"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/run_opdetect_pipeline.sh",
+      "bytes": 16474,
+      "sha256": "ec7702933ac342286294c9878f0d6f73f59cbec34acb942bb1653f9bcaeb8426"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/samples.example.tsv",
+      "bytes": 268,
+      "sha256": "7fc189cd7f3f6b164d23757932251745acbc4a82da3ec6e2487fa89ba5f783ee"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/samples.wsl.example.tsv",
+      "bytes": 292,
+      "sha256": "72518cdb4f7342abdd6317ebb2625fd3716c627e5020a709524a2532566e0ade"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/build_topology.py",
+      "bytes": 2060,
+      "sha256": "9ff7af297eeb46170cbb02a0796ce6b0d8fecf8c6fddb0cd3ce062d71bdcb0dd"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/correlations_to_xlsx.py",
+      "bytes": 10655,
+      "sha256": "ccfaa538785ad1a5030fb31d133fb0af02c2702f225b1b155bebc6091f0d133d"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/coverage_to_bedgraph.py",
+      "bytes": 6227,
+      "sha256": "880823900cc443a0dd5866e92d05f32056249380928cd2369eeb58a3ed88d285"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/gff_to_opdetect_bed.py",
+      "bytes": 4004,
+      "sha256": "ec1f6d17b8bf94fa8ffdc7cccce9ae7023966adf0af2a9292664f516f6e3db39"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/integrate_multicontig.py",
+      "bytes": 10455,
+      "sha256": "4e1047cd9950c6a8d61078bcb2278411dc343ec33615f6fcbba1d42019d8688c"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/operons_to_bed.py",
+      "bytes": 5449,
+      "sha256": "d0a3a9c5b72858c1c4721fb01d4cad55b8e3166ab64b8fe73d80f055dc71d709"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/operons_to_bedgraph.py",
+      "bytes": 4175,
+      "sha256": "85282ac99b24f6f3d87287c057048db53eeb09e76f1735b5a88926cf3bad1837"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/pairs_to_operons.py",
+      "bytes": 7835,
+      "sha256": "d6271711be18318c9155b40efc52548fd39f69052ff39224bdf5de1d66df7228"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/predict_opdetect.py",
+      "bytes": 15748,
+      "sha256": "82f17e18363fdd33c6f0b63387499fc2630c1e084659d47cae7da4d478090430"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/prepare_replicate_input.py",
+      "bytes": 5609,
+      "sha256": "0e5100341312552c2d71d86bbf4ed4e31011ab2dc9ba9f19553df07770081dc7"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/summarize_replicate_qc.py",
+      "bytes": 9536,
+      "sha256": "1fed99a942dec84f4985b259325e4a7a362deb56bc70d73c1473eebe25637c22"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/table_to_xlsx.py",
+      "bytes": 11442,
+      "sha256": "7dc6df62e08a2263c8fade718c1897c4ac635b26f36532d753e02c339bc66868"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/scripts/text_report_to_docx.py",
+      "bytes": 3454,
+      "sha256": "1956e4913f944b2ca041f442afcb89871de8c420f0fe6bfd3a84bc87be84e866"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/setup_linux.sh",
+      "bytes": 3199,
+      "sha256": "c88b8ca6b8aa3cee5697e432f265e30c1452fd69956180e9ab7594641307c376"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/setup_wsl.sh",
+      "bytes": 216,
+      "sha256": "ae76ffb8e2864a1030a126ffe56944a52b85e3a9c572996f45f4c32d92e7348c"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/start_opdetect_windows.ps1",
+      "bytes": 26287,
+      "sha256": "abc84dde6b8e2c61cbf9579208ac83552f8d5f22110dfdfd8eb526d4cf820abb"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/stop_run.sh",
+      "bytes": 586,
+      "sha256": "46c7faed4a2c20fc41da3e75882d3efc83c3f25d6b039d2d770e9996ad7e5126"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/sync_runtime.sh",
+      "bytes": 2642,
+      "sha256": "cdbc8e9a31a7b94fbdf1e1ac29e28c54fc9a6f306deb83bdecce273b8dc02cd3"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/Instructions.html",
+      "bytes": 59225,
+      "sha256": "8d76d7104bcce5eb4984ad60f170d84975442f3f131e5fb839490b595dc547bc"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/Troubleshooting/Install or Repair.bat",
+      "bytes": 308,
+      "sha256": "1c8eb28754c7864ba2b1371bab5592201234082eacbfc234c959b39e13fa9e63"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU backend.R",
+      "bytes": 74192,
+      "sha256": "755b0d4c90b8cb28415dfd216bf7f15511052e684aea9ee0597f0a46c9aec332"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU GUI.ps1",
+      "bytes": 144952,
+      "sha256": "2bfba50ff1cc05beaa42ba6d4e7d5bcf6adb54807889b88aea5f80021bcbad3e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Instructions.html",
+      "bytes": 91242,
+      "sha256": "a9c4fd858c4a2d80be805389a0fb9911c60328293d0cd3eaf028e67f783b860a"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/TU Architecture/App/tu_architecture_gui.ps1",
+      "bytes": 23644,
+      "sha256": "8aedaf24955f59360ebf5cf50ad5d4e25d0d2cf1f3cfa1e319d4f3c950852edb"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/TU Architecture/Instructions.html",
+      "bytes": 11525,
+      "sha256": "553da6dbe5ce80585d5a1cd1724613301e1503ea8d0d221283b5d81e12d69f97"
+    },
+    {
+      "path": "Software Core/Application/Modules/Scientific Expansion/Backend/science_job.py",
+      "bytes": 1139,
+      "sha256": "c4a14b19179cb532820c3c3a6b8d08fdcfd043a6fad215a3bab8e8e98583070b"
+    },
+    {
+      "path": "Software Core/Application/Modules/Scientific Expansion/Backend/scientific_expansion.py",
+      "bytes": 129980,
+      "sha256": "8552a7caf0be284fb7a76e915bb42e7dcfb61ea4173667bcde8b59420c9ee70f"
+    },
+    {
+      "path": "Software Core/Application/Modules/Scientific Expansion/Backend/scientific_expansion_runner.ps1",
+      "bytes": 10314,
+      "sha256": "427a5666e5eaf3a01d0e7d1c812046537e491c3210a671a97f597e5dc9626bb3"
+    },
+    {
+      "path": "Software Core/Application/Modules/Scientific Expansion/Backend/scientific_gui_common.ps1",
+      "bytes": 55679,
+      "sha256": "382817ac86242103ca15e8edf51cc9a0ee5dcb35b3f49b751402ed8ecbc4311d"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/check_de.sh",
+      "bytes": 2006,
+      "sha256": "40ae7235acbda38fcae44d7c5315d8fd3e9e107e0a4212076cb186ccb274dea7"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/check_downstream.sh",
+      "bytes": 3828,
+      "sha256": "22458f6dd4366358b7bf59b6efd0e2ec45ba7dc2318a00b2ba3f053653ccab9e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/downstream_gui.ps1",
+      "bytes": 535626,
+      "sha256": "2b2443564f87f0dd16ebcf9b7e0a354615b3ef6553ddb26ca40b24a1ae4e333a"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/environment-downstream.yml",
+      "bytes": 1145,
+      "sha256": "37bf7a238737407b8441f3ab8dd2b4473883e1697e7b22816b8b55ea20f55f7c"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/go_renderer_environment.sh",
+      "bytes": 752,
+      "sha256": "dd5d1489d03de2240a272e128bd4b699efd43c321ecb5f16c5f69b867eca37cd"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/install_eggnog.sh",
+      "bytes": 920,
+      "sha256": "e66a61632190179bb6e7aa05eec4bd373bc350a6c5eaee9846514d14fd7d9915"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/launch_visualization_studio.sh",
+      "bytes": 1377,
+      "sha256": "5704406e4ec1430a9595b56a1d3b506ffa6fc1270cb2008c6b76ba1d65d39347"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/manual_input_editor.ps1",
+      "bytes": 18775,
+      "sha256": "d1a90477e466ef6dece2f8f87bda640f9575b01f52cac2881afe9e7aa32bd61d"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/manual_input_grid.cs",
+      "bytes": 10485,
+      "sha256": "f964cb6d9fc57d9eb3b0fc60a47282a46a9457a8572196a8f0e2313660be6277"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/refresh_plot_reports.ps1",
+      "bytes": 2094,
+      "sha256": "cc839654f04a3c4176f27367f0091033d47c819f5ccc7a42b9d27c481100a618"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/run_downstream.sh",
+      "bytes": 35250,
+      "sha256": "891096f792a76d434070cc82315a8898918145a67fed4a4597a163904c4bdcbc"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/run_supervised_job.sh",
+      "bytes": 2157,
+      "sha256": "1dc06e5b9c1e5e28d2b4b936bab0e0d68128aa9fa0545a7a836afea91bdf8280"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/setup_de.sh",
+      "bytes": 4407,
+      "sha256": "777dc29e03173890d9e89799cc6380286dc6ae2be5391677ca06eedbd4c90f69"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/setup_downstream.sh",
+      "bytes": 8870,
+      "sha256": "e69924d8b25cca3342691090d71cbb1b2b0268196d148b8805470b8d716a1d99"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/stage_logging.sh",
+      "bytes": 1501,
+      "sha256": "154139b856a93e1ba84b907fbe54129c3e0762733bb643ef8cda00e54929716e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/App/stop_supervised_job.sh",
+      "bytes": 727,
+      "sha256": "f84592b19ee7caf7dfc1b3a4e0e6d698fdd12a73c159c37ed751f55b5443c0f4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/Knowledge/manifest.json",
+      "bytes": 625,
+      "sha256": "dc5136da1eda8469d10040374c53bc77c7c876785fa7d00ec965b4fcecdb93a5"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/Knowledge/README.md",
+      "bytes": 1029,
+      "sha256": "232cafcff8e9c7faa2f69631b59cf0067295bc4cd7db7697dfea1fc84b8ec07e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/Knowledge/STRING-12.5-species.txt",
+      "bytes": 1023159,
+      "sha256": "4bb4c99c14db8d695decadf3b403a5b87ac490b468a842cbc54ec2e412400fec"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/images/bacteria-coccus-one-membrane.svg",
+      "bytes": 1178605,
+      "sha256": "beb3e2a3afe7ed0366ec33b17fcd6a3bcd9dbce0113141551b5eac3f00ad8f5e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/images/bacteria-coccus-two-membranes.svg",
+      "bytes": 1183071,
+      "sha256": "a9a14d45ea407c838492e036dc6312025789aab3b8dd3ef1782d54ea5ec470ac"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/images/bacteria-comma-two-membranes.svg",
+      "bytes": 1340568,
+      "sha256": "30028aecfe8ebcfa130244f2fb64e816b7c76cd54cf9e0415961fb3e6841478a"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/images/bacteria-filamentous-one-membrane.svg",
+      "bytes": 1228637,
+      "sha256": "e64944ac251385618064882084c5bbe26a0dd3a6b1e3fbcae92a127bacd85af0"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/images/bacteria-rod-one-membrane.svg",
+      "bytes": 1204881,
+      "sha256": "51192aec0b9b50789ca4d3177083ef5a575ba9333d10fbe7e8cd04f32eebbaaf"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/images/bacteria-rod-two-membranes.svg",
+      "bytes": 1250258,
+      "sha256": "13d0d3cf6fc0fda7c4a003294d402efffe17936dafeb3a36a49e41374b16c5a1"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/library_manifest.json",
+      "bytes": 49194,
+      "sha256": "3d8c8a084a8bfed79b7c855c30288fa991503b6dff0d371244441b5e6c5525c7"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/mappings/catalogue.json",
+      "bytes": 2889,
+      "sha256": "30be94321b92aa1552661ba51d6d8ca0f805a998c2907e05ca8e19088ea27e59"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/resolved/tax2861750-16be07532062a2a5f9af.svg",
+      "bytes": 1185371,
+      "sha256": "d94f851b0d585b90b2ac94fdc14bc112a1c82763066c5b54b497031d96ceb5f4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/resolved/tax31958-bbe08ad2c0cd358021a5.svg",
+      "bytes": 1187581,
+      "sha256": "cace46cc20e19dd8e4681e1358c5d0f6cf1c5e835c5426a18e124863f8e80622"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/resolved/tax31958-f5f62a75dc01f82beddb.svg",
+      "bytes": 1183847,
+      "sha256": "99b53396813e0b229035ac9aa6501169578ae8a15454de2ae9c7d50f14f80d34"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/tax2861750_16be07532062a2a5f9af.html",
+      "bytes": 1185371,
+      "sha256": "d94f851b0d585b90b2ac94fdc14bc112a1c82763066c5b54b497031d96ceb5f4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/tax31958_bbe08ad2c0cd358021a5.html",
+      "bytes": 1187581,
+      "sha256": "cace46cc20e19dd8e4681e1358c5d0f6cf1c5e835c5426a18e124863f8e80622"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/tax31958_f5f62a75dc01f82beddb.html",
+      "bytes": 1183847,
+      "sha256": "99b53396813e0b229035ac9aa6501169578ae8a15454de2ae9c7d50f14f80d34"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Documentation/Instructions.html",
+      "bytes": 14760,
+      "sha256": "23ce62c76035e8cf06d1627a1f9967aff81b5ec5a99d58470f314896718debca"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Co-expression and Networks example inputs.xlsx",
+      "bytes": 11288,
+      "sha256": "8baed154d5445331332527dd2da7f8864ba8415743bbad3ab71656e094c821cb"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/counts_example.tsv",
+      "bytes": 22833,
+      "sha256": "183fa91483e411bf4ef7e7fc09c95eabe19105606db2e15b63b3fa25190e1801"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Differential Expression example inputs.xlsx",
+      "bytes": 9191,
+      "sha256": "534b8c816b9ef5ed118399b545e55a255e04fb9d1951a7325d94007e1124e032"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Functional Enrichment and Co-expression example inputs.xlsx",
+      "bytes": 13501,
+      "sha256": "15f37575d8c14a5e5ce121355bf3bc168879ee1163ecea92f39a52a9a3989479"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/gene_coordinates_example.tsv",
+      "bytes": 8706,
+      "sha256": "25ea5b337b8dd601c9376f8b70c23939219ac5a77d07631a9319ad9cb9d34761"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/GO Enrichment and Pathways example inputs.xlsx",
+      "bytes": 9542,
+      "sha256": "5987e798529dca01fee1fc2decda612b4fa3cc2366e5cd212da504203de07eb6"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/KEGG_gene_ID_mapping_template.tsv",
+      "bytes": 22,
+      "sha256": "626a33115e1bf6f70c32e2efc457de5f364316b35535f1440f71fcbd4b2bf37d"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/combined.json",
+      "bytes": 18015,
+      "sha256": "06bd762eb29f18479548a03399ed6fed2e65fb0b4ee565cfa1948415b617aa41"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/de.json",
+      "bytes": 5976,
+      "sha256": "03117b6e8738958d29d54676a2083d39d2eff69fb9bb0317b0380d9d4e6901b6"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual Co-expression and Network input.xlsx",
+      "bytes": 11547,
+      "sha256": "968f4077c34ded7509a5d61d233d1b454cf086f03d5ccc2a6f09ccad9207f4ce"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual Differential Expression input.xlsx",
+      "bytes": 14022,
+      "sha256": "8c525480835a5d87790fcd334d327b208f7b564b01f9c5dcadfa094a44e81792"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual Functional Enrichment and Co-expression input.xlsx",
+      "bytes": 17705,
+      "sha256": "e15c9a070db34fb81de11456a20a5689954cced5616cc6dbe338ebbbdeab5911"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual Pathway Database Analysis input.xlsx",
+      "bytes": 15446,
+      "sha256": "17c017586e3fc389086d8ae5300178f36e5099871cb9f47ca98788c363368217"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual STRING PPI input.xlsx",
+      "bytes": 11494,
+      "sha256": "16589d4629f50676d2730ac958063a1afa5a47cfa484cec3e88f01d0e6ed95d6"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual Transcript Discovery input.xlsx",
+      "bytes": 9851,
+      "sha256": "3b288b69979d1d8d78b79fe1a42c8cdd89627bd46ff0878a6bd3616a09936a00"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual TU Architecture input.xlsx",
+      "bytes": 12018,
+      "sha256": "9937461662dbf9c1f1be9c646a1984ef2735cc48da06d87132c0f7d1bf0e614b"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/network.json",
+      "bytes": 12045,
+      "sha256": "807249cd7d2889ec01e4091082ccf1adf67a0d33196bfbe34c57143cb00561e6"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/pathway.json",
+      "bytes": 2433,
+      "sha256": "5195affdcf17ae057494f6523cc683f63cb03db2e7cc2591ca188b43336a94af"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/ppi.json",
+      "bytes": 1476,
+      "sha256": "a5f1d0e1a5da797a0c78d7e505136c789f63f1ecb2ce22758752939f779e7817"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/transcript.json",
+      "bytes": 1769,
+      "sha256": "1f3ca93ad3f5d9d99625ae287f6ddcde50dbe73b8cfe6847212da929cbaba5a6"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/tu.json",
+      "bytes": 2426,
+      "sha256": "8186c1f5a3fde18369629513b6f706e965c2cdd423ef1c3b8b8bcf7bf8afc1f5"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/metadata_example.tsv",
+      "bytes": 410,
+      "sha256": "b9ccda40aa27247a270552573878be7628c8ba62c182d681a7571606028386db"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/README.txt",
+      "bytes": 3066,
+      "sha256": "8a1d80f5afe99864646f8a8dc78691c9dc1490c36bd47f72c49f48208dfc5db3"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/regulators_example.tsv",
+      "bytes": 208,
+      "sha256": "32a0a0a51bdb4998bb715592071e3d90d04c0611ee583b657d47515d83124e5f"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/term2gene_example.tsv",
+      "bytes": 25407,
+      "sha256": "8a5ae2bf40a8a12e7818be1b95a88647124e0975153334a88d4834c3709c85c8"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/additional_annotation.py",
+      "bytes": 66011,
+      "sha256": "87b64a946c0d5802777860c82c6de2ce2aa60a81f4e736231cc0867c3c287bbf"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/advanced_de_analysis.py",
+      "bytes": 72661,
+      "sha256": "2e7a8d4079114bc0db75105d70ecae2a379b88307017b6267c775cd32d8946c7"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/analysis_files_map.py",
+      "bytes": 22572,
+      "sha256": "f8d6d7c2d8f5ab4c15e5f7de226e6f6f6203154eba9bdf09e5b253a84dda6504"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/analysis_map_links.js",
+      "bytes": 9193,
+      "sha256": "c6c70acec74a6ec987750afefdc77b188f2ddf4198e2a505cb0f1f67c1403238"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/analysis_map_template.html",
+      "bytes": 767002,
+      "sha256": "c6f730b026a80169d81ee54b547462cd4760f528c162d3dfbb7f80a5612ab81e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/companion_enrichment.py",
+      "bytes": 55796,
+      "sha256": "09cfb4da1fad265cab7628a3d122421b559a8c7c2c609c3b4f21313518181a8b"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/comparison_execution.py",
+      "bytes": 11471,
+      "sha256": "9c2865cd11705aeda9f96ffadbcce40e226c5e0011a80629d6db8d8c010cf3d3"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/conditional_analysis.py",
+      "bytes": 3390,
+      "sha256": "fcdb395470ea16858e9836b4826f46e7b1d87c699463c78a092455c8231d71f4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/de_evidence.html",
+      "bytes": 68155,
+      "sha256": "fa84af6928e65a45ebe65172f72b15ea3c27be414f06656180a7bb8f87fca937"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/de_evidence.py",
+      "bytes": 40561,
+      "sha256": "91b353de6468ac4984f23218ead011c8c6dc297669d019edd8dd51e4d6dd2c79"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/donor_screening.py",
+      "bytes": 17025,
+      "sha256": "b4f44a04a7c77b0ddd7c434cfc2ad736e6ba61bfde725f20fef99a18e981bb64"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/finalize_results.py",
+      "bytes": 96222,
+      "sha256": "cbad72ae31cda56d0b00b62f56b8179405bbce6f06e3989980d9440f2145cab7"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/integrated_external_analysis.py",
+      "bytes": 28157,
+      "sha256": "9ea480476dec142b7757dd416ad1bf90aa116c0e7c1042490e8610c2712278da"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/interactive_plots.py",
+      "bytes": 565282,
+      "sha256": "a2b079bb178677506154faee2457c4bccbb5fd4d3be1f295ceb58d5ffa48da6d"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/kegg_pathway_catalog.json",
+      "bytes": 21027,
+      "sha256": "b2b9548391cfd0ed967bf77cb6d0ecbaf534f755153f8f65cfe0f0d1ff9b9d09"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/kegg_pathway_maps.py",
+      "bytes": 65864,
+      "sha256": "8a25758095a1a81589a86d679068ad8702be347e67ab4563b1765e1f16e21e4e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/kegg_pathway_viewer.html",
+      "bytes": 46327,
+      "sha256": "6421e5b5a2a586e0d4028fc27a208553b8d293322e5c414c7177f7d9439f7d97"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/manual_input_workbook.py",
+      "bytes": 33277,
+      "sha256": "17ce61b4ba2bcc1f8126b5c41bd7bc6a191277e729d06741f21c6600159d079e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/online_annotation.py",
+      "bytes": 171828,
+      "sha256": "3ecce96300d34c683887a678395d9b6499ffcaac0f0234a621c531592ccc0656"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/progress_status.py",
+      "bytes": 3188,
+      "sha256": "c67f8cd0f922690c265cf63a0798531f70e888642c9522f5e4fc1bacfdb4fe7a"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/publication_bundle.py",
+      "bytes": 45412,
+      "sha256": "e475ed0615545a95e565b49715cc949a593363e7bfea16e986483b3b0c3ca380"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/result_storage.py",
+      "bytes": 16862,
+      "sha256": "57d7a26f0c5b6758d7018b7b049e4915fab0c95b51ba88114fd1072739659eaf"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Python/visualization_studio.py",
+      "bytes": 719150,
+      "sha256": "2046775e4bbd45d3a144a6b966f6eeb8ed7fae21df570dfde8e17b1a08b27234"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/common.R",
+      "bytes": 13107,
+      "sha256": "bd6755526d358b3c1c9e6668a75529e0f15c7e46542a0e6e8ea885449ee19f45"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/de_analysis.R",
+      "bytes": 36152,
+      "sha256": "31e953fa5f33f88d4f977fcf680ff66f42b851a83786ac32d39a86412b5739a4"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/de_design.R",
+      "bytes": 6048,
+      "sha256": "311dc0d8758bbcf7cad00204653c7c47dc139105afd25fa994ec540a9446b7a3"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/enrichment_analysis.R",
+      "bytes": 113524,
+      "sha256": "c5e6a0604e5741c8b4654eb785d436be97b88f0d9303ff4d1d99c87ccadecd46"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/go_binary_cut_plot.R",
+      "bytes": 16307,
+      "sha256": "b574f660eecf24d43cacfd82decb26a3e032c71bbc8091ba41b0df05a19946e8"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/install_enrichit.R",
+      "bytes": 1690,
+      "sha256": "70187a2b36edbdd7741ae008083c9e3816118c47ca94125289b1de4038546c00"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/install_go_renderer.R",
+      "bytes": 6665,
+      "sha256": "c5d833f6dc1a493d65b32b89957928b19ebb9f16fd47b10f2a4999aedbaeed35"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/R/network_analysis.R",
+      "bytes": 36482,
+      "sha256": "6aa4c4a64cf0b09d1c54c5527c87d03dd58703a9ecb2393d21c1db5c1e9adc01"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/README.md",
+      "bytes": 6328,
+      "sha256": "c5e68bced75f9772d12ef921466c1861798dbe759464121f262c021bb9c6b319"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Runtime/wsl_runtime.ps1",
+      "bytes": 14604,
+      "sha256": "d11c65bf5ea51a03785bb25de745036f07b01aeae633fa5dff32111fc773a3b0"
+    },
+    {
+      "path": "Software Core/Application/Modules/Transcript Discovery/App/transcript_discovery_gui.ps1",
+      "bytes": 22417,
+      "sha256": "3a213eda3ba8da7b34032bf6c082b81b6dbcf3d58e2ba9f080cfd96a2e2a30f2"
+    },
+    {
+      "path": "Software Core/Application/Modules/Transcript Discovery/Documentation/Transcript Discovery Instructions.html",
+      "bytes": 6894,
+      "sha256": "08b2572426f39be32a6a6b15581cf700d919af2162e64029e4b1eaf6c988ef40"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/linux-base/identity.json",
+      "bytes": 431,
+      "sha256": "d1f737cbc5e25f24e1343289c8f9a3837ce32f6f965663c05ac5f7223fb9da1f"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/linux-base/ubuntu.img",
+      "bytes": 264503296,
+      "sha256": "2f119f50bf29fe40e73b69ae2a736e8210d8146796f036e0324315b6b3a777df"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/linux-rseqtu/component.json",
+      "bytes": 541,
+      "sha256": "81e6abc864136e80dc22d36292c9c8ae46ba7c48c7140b9c825f1c813a682f18"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/linux-rseqtu/rseqtu-63144f478eb21ac6d32a0e4de807d2a989c6f7e8cdc34507f9c0f2d8502be9db.qcow2",
+      "bytes": 933667328,
+      "sha256": "63144f478eb21ac6d32a0e4de807d2a989c6f7e8cdc34507f9c0f2d8502be9db"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/linux-science/repacking.json",
+      "bytes": 1256,
+      "sha256": "d2ae2945aa546832d676a00feed205108ecacf32bc6893ad6ba7f7e7ca56e506"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/linux-science/scientific.qcow2",
+      "bytes": 3573481472,
+      "sha256": "b219bd2328f7d7230118529b81bd86f9e0806e581b1ead242e3e1e049f9c2bb1"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/linux-science/verified-image.json",
+      "bytes": 421,
+      "sha256": "83374d40ba99a215f0d1721d21c7bc2b8797976d5d04d818f41ba546d0156cd6"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/locks/opdetect-pipeline.json",
+      "bytes": 20848,
+      "sha256": "af147a34ba993b92067fbcfbda693b3e196f8e6c4eb425c734d2aa281d5ab7d2"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/locks/prok-rnaseq-downstream.json",
+      "bytes": 135748,
+      "sha256": "95e773e9f90577a32844ca86d21ca88fdee2c4c23851e88253d6d2ec4f4d6205"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/locks/prok-rnaseq.json",
+      "bytes": 117847,
+      "sha256": "a3673cea994062c63a140f006ea9abf5bac04a09541c5fee4e62e134e688d814"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/opdetect/opdetect-private.manifest.json",
+      "bytes": 2728,
+      "sha256": "e0a5698c4122e9be02002881cf5aba8ed983f1702e6e1fed4627baee799e5a1e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/opdetect/opdetect-private.zip",
+      "bytes": 4915152,
+      "sha256": "8a29023a86fd9afecbddec955391605469a329adb2bd2509f9c59594c776291f"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/libcrypto.dll",
+      "bytes": 1769032,
+      "sha256": "4652e861c0335ee80a51306ceab75aa35c8865b235f97ce7dd5a0fd9dab44b5d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/LICENSE.txt",
+      "bytes": 21552,
+      "sha256": "568c41f330a50a7d2d2eba9d3f7807caaaf4e091705ab6652ec26a3f9d1acfdb"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/NOTICE.txt",
+      "bytes": 36008,
+      "sha256": "2cd5f5d0064bc909dfe0f0fc8f4787882c7c379f2730d89e5faa0c2bc57c620b"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/scp.exe",
+      "bytes": 441928,
+      "sha256": "ca014ddb0a3c058719e7061eb604de7dfe1f7732954792ac8176e6c1fc99b4a3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/sftp.exe",
+      "bytes": 470584,
+      "sha256": "97271ea46fa2eeb5e9e22cd5e919931727a2a11f79993c1ef151b4f618d9fd22"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/ssh-keygen.exe",
+      "bytes": 879648,
+      "sha256": "b51fdd26be0f7c83398d18e5354a0acb0406a9de25516791758fe63bbe3ae870"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/ssh.exe",
+      "bytes": 1352760,
+      "sha256": "6890c128c86cc2c38aad9fcb32a82b851ff3d38c714a1f656b8e445d7cd5e1c6"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/receipt.json",
+      "bytes": 1307,
+      "sha256": "c021a98322d302223a5fb66637e2eebc9abb056fafe7c8b6677943a11ac2167d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/signature-verification.json",
+      "bytes": 1440,
+      "sha256": "0a81455727aa90d4429b64207e333499043258398935d5692aced362b0713111"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/.BUILDINFO",
+      "bytes": 16462,
+      "sha256": "69da9196e60527641ec9b02f981618c00c7e24f962e3e7f25bd1e6d7168b84cd"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/.PKGINFO",
+      "bytes": 3843,
+      "sha256": "316ab26b0586a8d0bcc3fc3d71fe487a553990c9b205b1d460d24e916c8367cf"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/inventory.json",
+      "bytes": 29762,
+      "sha256": "8ef9ed0b1a5e1d113c4ba59e0307d6dba1ced1f5ed966c8bbcb5f87b4f6ce439"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/freebl3.dll",
+      "bytes": 1290063,
+      "sha256": "88e0b544636aa4d1d67d627289cf28aa6f46c52e89830212727c1cbbe8eb31e4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libaom.dll",
+      "bytes": 9682038,
+      "sha256": "61c2c12b0fd9fb42b4cdb5eca107eded4abe6ba8d59941e33737260da6f5355e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libasprintf-0.dll",
+      "bytes": 140572,
+      "sha256": "fbc44a3471e250ac170cd8f104c84d225db2a8e9120632431031f2b9615c3ee6"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libatk-1.0-0.dll",
+      "bytes": 158876,
+      "sha256": "50e31bbf3b526f45aeed95587134bbde9f5e914442776fbb3e73353fc7e37ea2"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libavif-16.dll",
+      "bytes": 326513,
+      "sha256": "9986e8a1d6735c938dad0a7062cb9dbcf0cd65d32eb9347c705205fb6da070ad"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libbrotlicommon.dll",
+      "bytes": 144565,
+      "sha256": "c62c08223e450dfc2fff33c752cc228505ffd9d755201958ba800d5d30481a2c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libbrotlidec.dll",
+      "bytes": 62619,
+      "sha256": "e270b6e576594ee8ee6e33ccc54e34a54304616dd6225652e11e49d6f17ef896"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libbrotlienc.dll",
+      "bytes": 789189,
+      "sha256": "82573820fe9cc3f57004b6603428e2fa1bfc9d2048707bfcead3cfc5ef3ab284"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libbz2-1.dll",
+      "bytes": 107741,
+      "sha256": "1790bf6473c9d48db14c1f0ee8124142327556d281299ea2a72ee361118ee01a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcacard-0.dll",
+      "bytes": 108927,
+      "sha256": "f5ecc0b5ed7f821817486c59b84b39069953e184c8b2fc0a3cfea4de338525c3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcairo-2.dll",
+      "bytes": 1244446,
+      "sha256": "be391428fd305983f888becae10ebab9d8009637e7805383e822740043e95849"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcairo-gobject-2.dll",
+      "bytes": 31536,
+      "sha256": "060e586a23bc07d81cf9c9c2a3927dc2d61168fcc89b13601e98afdffffbfeb6"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcairo-script-interpreter-2.dll",
+      "bytes": 166669,
+      "sha256": "dc94c30079a000006c961125c37f4be85725b2636d52c96021ddcc7847b58291"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcapstone.dll",
+      "bytes": 7998949,
+      "sha256": "0d99d83bc8e163f3c3e523529c5fc8e7b557d1fe96ee31ae93061b94b8c7acaf"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcharset-1.dll",
+      "bytes": 44193,
+      "sha256": "7c85068295240f830860c04ea9a4863eaefd83fe3755fb48180a15573e7bc806"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcrypto-3-x64.dll",
+      "bytes": 5501287,
+      "sha256": "97308feea369b305e562c0098638a1b02a06f52ee9fcc4b8cf3da362ff563cf4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libcurl-4.dll",
+      "bytes": 1424375,
+      "sha256": "3dbf418a9e62164589b30cf48fb3f2f98dd1011d50e6d2c4ca99e9d6ca23c6f1"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libdatrie-1.dll",
+      "bytes": 35223,
+      "sha256": "40aee3ae9a62a77454dfe8419fe21b54c54d969e0471c9e817b65d4502a9949f"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libdav1d-7.dll",
+      "bytes": 1929830,
+      "sha256": "bbe67862f77c22f6f509684207b5363542e5b52c1a1faa354e12a11d072ad766"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libdb-6.2.dll",
+      "bytes": 1534317,
+      "sha256": "1d718f2e454bf4b051bd4a3c378b13742f2b5a0e596b50d835ff13539e823c17"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libdb_cxx-6.2.dll",
+      "bytes": 1666981,
+      "sha256": "288927a76a7193e9cdc431fbdf81666c76be066a5eb28623c717b75bbda50367"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libdb_sql-6.2.dll",
+      "bytes": 2192746,
+      "sha256": "394c2c5b66dbfab1683e22f3547ebf7652d787ec422bd3ea2b1e472509145a37"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libdb_stl-6.2.dll",
+      "bytes": 1730392,
+      "sha256": "885e1ae8c13e93fe9935577521f14ea9224177026b52dcab765c7df04e08f69d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libdeflate.dll",
+      "bytes": 97053,
+      "sha256": "61a60665da9fd15a0e8668c47424f325e1d74479c3f896fa7ae48ffcee4ca300"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libepoxy-0.dll",
+      "bytes": 1770497,
+      "sha256": "dc4055b53d0d6507740e9f3be18c9f2b1318faa531b9b2913eef3c5332fffedc"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libexpat-1.dll",
+      "bytes": 239251,
+      "sha256": "8a10cf7e89524b621d5f74bd4aedc659c47c7ce397d489f323a1065ba695027a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libfdt-1.dll",
+      "bytes": 213430,
+      "sha256": "f5cfc89c258fee56229290d331c29e98ae230312ff063bfa0a5377750c6cdda5"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libffi-8.dll",
+      "bytes": 39826,
+      "sha256": "f96cf79b75f33a10023d001673b564538023395c94b3c58e1db53114976a7c25"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libfontconfig-1.dll",
+      "bytes": 505833,
+      "sha256": "be30a200fa4000d0a7a1d3911391969627440148f01d0028a319bcb9fa112202"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libformw6.dll",
+      "bytes": 140717,
+      "sha256": "a5cc1e7fd5735bd845cad7fba31801333fe9e3745918f673b0289c09c9177564"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libfreetype-6.dll",
+      "bytes": 791593,
+      "sha256": "a3271784f8366b3c6412e0c35474884fa12899c392bacb08bc8eac00f4be7e64"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libfribidi-0.dll",
+      "bytes": 152541,
+      "sha256": "14bd0ed4c24d0068434bc23cd4f39e8dc0edcf56f2c9996b6fe39b39ffc54673"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgailutil-3-0.dll",
+      "bytes": 43022,
+      "sha256": "d3854d174b99919d6d8b01440d0eaae11d28c41fbe020fe96d20dd7ef013289a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgcc_s_seh-1.dll",
+      "bytes": 150537,
+      "sha256": "08ab5e874e7ec066a4cbd0edd09d31779d6ee4d857ed84033d6b93b0334856c4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgdk-3-0.dll",
+      "bytes": 1382980,
+      "sha256": "867de3778673beed6aa5ecaed274c8dbb31eda2cc3f72c814d42e994ac655100"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgdk_pixbuf-2.0-0.dll",
+      "bytes": 355572,
+      "sha256": "0f51ba434b2080ab14ce5d6b0b890620be3716fa15460d519bf641ca8441dcd0"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgio-2.0-0.dll",
+      "bytes": 1919044,
+      "sha256": "1256cbd7cb48df5ecea1646343d617c8e41a434216fdbb88ccfd78fe498442c8"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgirepository-2.0-0.dll",
+      "bytes": 267965,
+      "sha256": "1d6f93fc01e785cafec674bbf5c0740540450b89daab08c261288d04d947d100"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libglib-2.0-0.dll",
+      "bytes": 1568604,
+      "sha256": "3a1abec0184b238db54399cb9243393d9436d96b8fdb9bd9f2875da207c5b458"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgmodule-2.0-0.dll",
+      "bytes": 23440,
+      "sha256": "5833f90d3c7a627d4d1b541e873bf0b10bca2204be89666213b3c48f6a57422d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgmp-10.dll",
+      "bytes": 681231,
+      "sha256": "c2567ccf3f410c3411ba7cd4b7ba14f393a0e70a1d0c0593297df6706b5fba96"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgmpxx-4.dll",
+      "bytes": 33413,
+      "sha256": "b563feecd50808924f93c9c2cb495bafa3b8ac50f5c9ca55f9f730afa002886c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgnutls-30.dll",
+      "bytes": 2315149,
+      "sha256": "f7f05c96572506c81f2ffa89b518234afa4af2603aad8903db257a4f1e97e9e6"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgnutls-openssl-27.dll",
+      "bytes": 208636,
+      "sha256": "c7d0f12d2bc58ea64adf0f07ae53d650d50f727d3dd32f67469adb8b4a3e70de"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgnutlsxx-30.dll",
+      "bytes": 55602,
+      "sha256": "9e236467bb664b8f4e5390c5e6ecd7f224a241099bcb40c6788f1189898c2621"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgobject-2.0-0.dll",
+      "bytes": 358171,
+      "sha256": "d12b1c34335cf605809af3b9bbed80a05c3334a9dbd02c0d398c1618d47f1d21"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgraphite2.dll",
+      "bytes": 167857,
+      "sha256": "93953e4744bcfce9a7bc439b956544bc213095cb1349c3602a58370f32b25c18"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstallocators-1.0-0.dll",
+      "bytes": 23953,
+      "sha256": "f7bb4c403cfd19609e4adad028a06e25809b34e2ba60ed5dc0a0fffd0073ed4e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstapp-1.0-0.dll",
+      "bytes": 99026,
+      "sha256": "5f5abf822f72100f6909aab9c9b297eb583eaef80be254db8246e11a08251f66"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstaudio-1.0-0.dll",
+      "bytes": 600474,
+      "sha256": "aaee4162cc972391a5502bbda1bd2be50d701df9911abd5e2c22cdfa43fb45c7"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstbase-1.0-0.dll",
+      "bytes": 546120,
+      "sha256": "da49ec0fae902d1240257cf14b343252c60e51dfbd652e7ff3b26b7d4d9c2b5b"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstcheck-1.0-0.dll",
+      "bytes": 182444,
+      "sha256": "f5fc669418af9334204a1d1201ba1eeed8798856badec61cc1764992e67d1265"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstcontroller-1.0-0.dll",
+      "bytes": 74799,
+      "sha256": "b091bdbf253b71bdebebb2132176170e5338538325251055564c934ca17358f1"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstfft-1.0-0.dll",
+      "bytes": 51215,
+      "sha256": "fafacd5547288893e646ad0e12061d81fb0148338f6ff6e133c8bd2867efe9c3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstgl-1.0-0.dll",
+      "bytes": 515540,
+      "sha256": "b1ea0eb1261d252c2d1b69922e47de42027c7f3500159e1786a02e4e9b2bd6d4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstnet-1.0-0.dll",
+      "bytes": 122659,
+      "sha256": "d6fd922b0085be367eb0cdd7cd91d12f19337e9cbb22bffdb70fe28df9055574"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstpbutils-1.0-0.dll",
+      "bytes": 319065,
+      "sha256": "95e34772164c9201b4a1c0fbcbaeb3d2ca88e4f1dced7f1b6d67a8117cc0ae39"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstreamer-1.0-0.dll",
+      "bytes": 1475976,
+      "sha256": "6d5a7cb07d226e1c82a607c371f499b0f8216816225b08be116ffc3642951b8c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstriff-1.0-0.dll",
+      "bytes": 66485,
+      "sha256": "7d18094e3a09c470daf13a66752147d9106a9045a1a807f8326420b6674979be"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstrtp-1.0-0.dll",
+      "bytes": 179727,
+      "sha256": "fad034e330cad6e7b0c09170044997728661abf7f2c68d62dbd4332b4ee6d7b5"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstrtsp-1.0-0.dll",
+      "bytes": 191431,
+      "sha256": "fcc1ede8d3279c0508a5867812e6c63c3dc0edd449743a0713cef8d510fc2ee4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstsdp-1.0-0.dll",
+      "bytes": 156882,
+      "sha256": "36e8dfcdcb01093fc48728ad8adf4112210acb6a14c49ada11a8beb3d6c71b92"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgsttag-1.0-0.dll",
+      "bytes": 311459,
+      "sha256": "ec5207aad6013a71b334bc52db52325c81315b0222c655a80c13f7117a9d0feb"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgstvideo-1.0-0.dll",
+      "bytes": 922746,
+      "sha256": "f1afb0d1ca4937927841006eebf6977355053fd471c727ad71b20f8fd736a71b"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgthread-2.0-0.dll",
+      "bytes": 12482,
+      "sha256": "8e979b8e3bf14a0c60eeeba89f0221717fc97c3593a85e54729c4adcd5b6924c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libgtk-3-0.dll",
+      "bytes": 7159259,
+      "sha256": "c5df1e6dcb722602938510a03a6a13af3be46c651ca4c52ff97c92c777593844"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libharfbuzz-0.dll",
+      "bytes": 1612472,
+      "sha256": "842d73ce2dd9ee506ef68f4d3e9ca29b62c87e34999cd2720505bf3c9d3f575c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libharfbuzz-gobject-0.dll",
+      "bytes": 94276,
+      "sha256": "e833727a9a7c0e834adb52a94f3e269c62f3802da84e59c1e917d4e2f550e0e0"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libharfbuzz-raster-0.dll",
+      "bytes": 124789,
+      "sha256": "1ddcb7746e9f051dea15512e9bbc5957c7714db9ebf84e6d1241c16351d2e8ef"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libharfbuzz-subset-0.dll",
+      "bytes": 2071086,
+      "sha256": "a571caa7834b725e82a04107d6b611ebfa88eeb62639180569ecf45eb7add3be"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libharfbuzz-vector-0.dll",
+      "bytes": 189520,
+      "sha256": "935ad47141e798219a9528998d77090a60a5d50cf8a7b779ef7b24498f43ed4d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libhogweed-7.dll",
+      "bytes": 276571,
+      "sha256": "b48e33181b78d715ba310581f4c72376c959854638bf635e1703e5fc1b783498"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libhwy.dll",
+      "bytes": 87628,
+      "sha256": "9ba0ac7bad82c4c88e9bb8d6ca8c6a83877adc1f71cc48590c65b8d26108a41c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libhwy_contrib.dll",
+      "bytes": 6257398,
+      "sha256": "b332bef74b17d7e6aa5b955e6907d1909ff903e4d036a2eeae5de1057fb1fa4d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libhwy_test.dll",
+      "bytes": 45119,
+      "sha256": "1a3e4d6095fc667e1f653c9d373dead7e2baceaec37184914d66394c0dc2050d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libiconv-2.dll",
+      "bytes": 1141951,
+      "sha256": "94ec68fb8d342b6c91b6b48a8d95092819cdcd006a7166e0b68062f946afd08a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libidn2-0.dll",
+      "bytes": 246525,
+      "sha256": "a054a6bb69aaf4666157f968740412e9697085cbc1e48a78f8dd9622169c5aaf"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libintl-8.dll",
+      "bytes": 298164,
+      "sha256": "0e5a178731e6be6d115442a6ade3df7f03265cd1fc4338f8b6f86a8001cbf582"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjack64.dll",
+      "bytes": 312580,
+      "sha256": "3dd3d4030cd1f7fb5fb075a4afe1a59db54eda1961bf5eefc5e08abbf99b73f0"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjacknet64.dll",
+      "bytes": 137818,
+      "sha256": "5bcb99f9a4062fdec34e11230e6fda2420d7468f198b798e1c807746b1b5fd6e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjackserver64.dll",
+      "bytes": 598699,
+      "sha256": "c4773061d1d5409c6264f85420e187f4593276b65407733dd846dccc000159ac"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjbig-0.dll",
+      "bytes": 61598,
+      "sha256": "36b6155be36d24a19154a48177a09978ff6c26f48665d8c7bb5057aaace6b91c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjpeg-8.dll",
+      "bytes": 967184,
+      "sha256": "c63acd5a3231725aa96aa35444b74cd8d607a6fbdab1dd18b0e0ada7e39476d4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjxl.dll",
+      "bytes": 6209591,
+      "sha256": "53bd8cfdf5138cb8f9d96d6459c480b9256d17036f840e59ff2ac2ac03f37685"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjxl_cms.dll",
+      "bytes": 140878,
+      "sha256": "cab882e05bda645fc5b87f2093960a8d6608d40917204b30b173ab132d13c73a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libjxl_threads.dll",
+      "bytes": 26420,
+      "sha256": "a5891f300a1733fe361ce708bee8841eee21b2bd3b7fc1f43510174c54e8bc6a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liblcms2-2.dll",
+      "bytes": 448202,
+      "sha256": "03314471fadd04cdd63c108472ff85d058903d236a0356c14eda363f0e1ccb65"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liblcms2_fast_float-2.dll",
+      "bytes": 72404,
+      "sha256": "af1ea69faa321706baa64c02ea0f36c1cfa8c136c4fae02e7f4074b670060043"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libLerc.dll",
+      "bytes": 803103,
+      "sha256": "1ffee78579c25b073267bcac8d0a6045d9bd446e010c7953b569b2629ca8a58a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liblz4.dll",
+      "bytes": 161286,
+      "sha256": "5e83fd34144fa033c12e22718317ec2123f8a3460903932b0bfddb8aad379cfd"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liblzma-5.dll",
+      "bytes": 190872,
+      "sha256": "d97a260b8bb4f6affc34ec47249429240068b94bb6f7dc30c4d64daaafb3ac69"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liblzo2-2.dll",
+      "bytes": 156218,
+      "sha256": "9262476001bb015edb6eacaabfd84592ac5b1080a83acbb4c8e626445b37d136"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libmenuw6.dll",
+      "bytes": 41367,
+      "sha256": "d63e441ff1b68e01535d910b27e8bb2b1ed28991dd9cba6567c9d35ec7b12c13"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libncurses++w6.dll",
+      "bytes": 76259,
+      "sha256": "142e8e8660a5b276bdc95d91bb8d49f9aa849dbac51a0c9a6b84c23c337086cd"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libncursesw6.dll",
+      "bytes": 544946,
+      "sha256": "7152aeef1563fcff04f27b51b9dab747fe0485c673d69bdb994694326c9657f6"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libnettle-9.dll",
+      "bytes": 359138,
+      "sha256": "9b9f8bffca94d3cca7d1afb77d9deb0fa34427eaa05f1832037f46bc9e3dc134"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libnfs-16.dll",
+      "bytes": 360964,
+      "sha256": "fbecc4edfe6ae9631022ddbd6794363c594f06e9774885111b9596f8de2b790a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libnghttp2-14.dll",
+      "bytes": 214379,
+      "sha256": "550b9933ce54833ebb2c0e24b43e1463006c6c62305c471570c6bf18095581bd"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libnghttp3-9.dll",
+      "bytes": 206693,
+      "sha256": "eed257dd6092a2f67a760f3f75103ec27cec929281bb2d7b51afabf21a2cad70"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libngtcp2-16.dll",
+      "bytes": 392518,
+      "sha256": "e77294cc542bfa35a932217ab0130b19cb45f232fb257d8869d967e750e40b31"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libngtcp2_crypto_gnutls-8.dll",
+      "bytes": 48507,
+      "sha256": "84dad977e3c10576bc6049ee3a19e8ad4deed020158d7bcf186ae4e5812e6840"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libngtcp2_crypto_ossl-0.dll",
+      "bytes": 54925,
+      "sha256": "e63698046730c9dfcaee49d52298c489ae4c0b28770bcc3ba7f612d35d031dd8"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libnspr4.dll",
+      "bytes": 334660,
+      "sha256": "69d135eb5e0ae9a871a345af1ef660131c9b8dc1baf46facb5070fa6933ecfc3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libopus-0.dll",
+      "bytes": 492271,
+      "sha256": "c12f9a671a106c649a5517d28061670aa57c805d242b80764853a7551099498d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liborc-0.4-0.dll",
+      "bytes": 590497,
+      "sha256": "c61ef2525f47cdddd0c4191cabe08287afaf3f32b1275587aed6c65783561a5d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liborc-test-0.4-0.dll",
+      "bytes": 68312,
+      "sha256": "ebe7112945ad5ac63fb916e732ca1eef645cec2147efb712acf02186a9126bf0"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libp11-kit-0.dll",
+      "bytes": 1590616,
+      "sha256": "c24fcbd4d67f6f837a1cc29bd37a2980670febfa64b1a424720e5768ff91cfa8"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpanelw6.dll",
+      "bytes": 23692,
+      "sha256": "0c9fe38fffcbfbdfe9fe76c7531a7991472d5d018dbe0c5c25f5d0f705df50fb"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpango-1.0-0.dll",
+      "bytes": 435180,
+      "sha256": "fd92503a3fcab12fcf555cf8a47610f23b203cf888b48b5628629987d68215b8"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpangocairo-1.0-0.dll",
+      "bytes": 82317,
+      "sha256": "0af768e57c0aaf8f1dbafdff21b95a21d9cff7ae5be2e3e5ffa366c9dbf4f5c8"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpangoft2-1.0-0.dll",
+      "bytes": 111100,
+      "sha256": "27620f9c842109690616393b3616c29d5dfda8f8a0a980c0a5e869d4f75be925"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpangowin32-1.0-0.dll",
+      "bytes": 109864,
+      "sha256": "152832e8add3031293fca8152ac8450db9122ee5b20561160e025a078954162d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpcre2-16-0.dll",
+      "bytes": 646599,
+      "sha256": "5c8e23edd85dc6593120746f606eed6c0ddcf682d658422ee0d2d5a754fbca42"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpcre2-32-0.dll",
+      "bytes": 616903,
+      "sha256": "c39c0a1db7ffaeb0677a4098b1dc20884d17520d5a426419e9e4bbadf7ab79b7"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpcre2-8-0.dll",
+      "bytes": 706022,
+      "sha256": "1f609cde2ce432efb7d2b0c7b84a14a6dbfc9622d1ac1a3cbadf51c5b0b4dada"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpcre2-posix-3.dll",
+      "bytes": 43309,
+      "sha256": "1d03f08f6dcd77a51129bedd672c93d82c8297709909d7dd521b74cfc466d5d7"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpixman-1-0.dll",
+      "bytes": 737775,
+      "sha256": "12e693d94829f013e0bd7c042b30998b20e91ece7b6f4d5f075ddbb58b373c92"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libplc4.dll",
+      "bytes": 23619,
+      "sha256": "2ae12cb3572b8c56d2f22e3fdf77fc66f880c7538572c77edc82e2439d071a17"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libplds4.dll",
+      "bytes": 19253,
+      "sha256": "41bef5d6cc7142f64cdd9bd8ec71c5c4cc189864e00fbc69d386f71bfaeef542"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpng16-16.dll",
+      "bytes": 254777,
+      "sha256": "7f425fd2b41d83869bb31bf761b4fb315f11040d55540661f96e582e1ec79a36"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libpsl-5.dll",
+      "bytes": 105846,
+      "sha256": "a531e72de3c64d43fb83cbfb6fa63e5ee982a970292ec51314e29d0acabf1dd5"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/librav1e.dll",
+      "bytes": 3522560,
+      "sha256": "bc549e2178589f371469d1bd23544859ff118e48218eae2bfca7126654988779"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libsamplerate-0.dll",
+      "bytes": 1505256,
+      "sha256": "4f7f9b2ecea84bb8f5b27c8f36e85e8a100663c745ac25e82a512f485b663ac7"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libsasl2-3.dll",
+      "bytes": 166086,
+      "sha256": "01bfc791a308473e8a3c6269e5d9afafe8367c58f26fae6592b5bac81a19bf55"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libsharpyuv-0.dll",
+      "bytes": 48938,
+      "sha256": "d29380c7056383f3e7a80bf9e150f0b8c425c1cf2568d1336e88979ddc2307af"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libslirp-0.dll",
+      "bytes": 214158,
+      "sha256": "4b547f2324ddba5bf5222ea31530b621e8ca7baf4884c5c52059aa88b64af782"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libsnappy.dll",
+      "bytes": 55907,
+      "sha256": "3c802a3e189bc8cd6cf2d16216e4afbacc2a0e3cef82f1a5d469b7fdd8b665d5"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libspice-server-1.dll",
+      "bytes": 1199380,
+      "sha256": "99cc85b6e62377917f7323f0a00455255496bd56a7bee870ec287e5fc3eb8fd3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libsqlite3-0.dll",
+      "bytes": 1602869,
+      "sha256": "706dc94f86e64a84763d337811a85bd9185c92846015f094193e7275a9517978"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libssh.dll",
+      "bytes": 622845,
+      "sha256": "dbaf4b60ccbcef6aa5d6385d8d1965d4f483999b9ced1d5a2afbf719028b3d1e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libssh2-1.dll",
+      "bytes": 311537,
+      "sha256": "7c9b4edb678b738b919950492c4a390482fdd644d1276d4728990fdd3c3ea989"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libssl-3-x64.dll",
+      "bytes": 998449,
+      "sha256": "8b71cd694f8edfbddc76674111278db6bcdcde0dcd63b99238420193848e6dbf"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libstdc++-6.dll",
+      "bytes": 2659194,
+      "sha256": "b70223508ddf99b98bacfb9d1484e729dcb9922982137f842e601a969da7a17c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libSvtAv1Enc-4.dll",
+      "bytes": 7566075,
+      "sha256": "34f015c70ac283ba90bf5bbe0fec6e6af0fcbd50762566826405c8ccfade6e75"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libsystre-0.dll",
+      "bytes": 11002,
+      "sha256": "f933efd15c898dd2040e21f15801e3c7dc186f5b2cee353c9747afc9e5b54000"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libtasn1-6.dll",
+      "bytes": 111487,
+      "sha256": "9793128fa5028fe8d8b49407a6ed900a2315444f9f7444a146f0b62f08c1c5bb"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libthai-0.dll",
+      "bytes": 71780,
+      "sha256": "d8d8b87e9089a811e088f6a01da57c19ed54d2b6613bb85697f1958473f63666"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libtiff-6.dll",
+      "bytes": 618616,
+      "sha256": "ce0eb686a9b03a8586d7d1f833fadcbe67ad2f6ff8538c3f431d4edb072f935d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libtiffxx-6.dll",
+      "bytes": 19794,
+      "sha256": "f11ef6f0e1ad73d5a7ed8c8e4ff5cb74da636d24a2b49685a06d93afff005629"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libtre-5.dll",
+      "bytes": 99997,
+      "sha256": "1014afb8649e6eba839748cc0ad5dc542249df831ee483f7a93e465e223f7bae"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libturbojpeg.dll",
+      "bytes": 1346950,
+      "sha256": "b7e3489440dea02724629eeb1fa57a6112f51b471441660c2c53beb2f7e5e7c8"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libunistring-5.dll",
+      "bytes": 2256134,
+      "sha256": "ee39258fa1086269674a8179d3cfaf7c4e380ada14441b5dd9ed53d82d15c4e3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libusb-1.0.dll",
+      "bytes": 244884,
+      "sha256": "bc18f430b2639c2f63961a51724adb910ac8ed4a045ad2dcfd504e67ea52c460"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libusbredirhost-1.dll",
+      "bytes": 75117,
+      "sha256": "41d933ea075baf0902316e77ae32c7be19a7f5d2516759c10d53bbfe1ac8d193"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libusbredirparser-1.dll",
+      "bytes": 65550,
+      "sha256": "9f5239f5e32a735f1b3ba9cc3307cd827cb29534a27e8a54c6c3b958f6f7aca3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libvirglrenderer-1.dll",
+      "bytes": 877220,
+      "sha256": "92d4266b479b4eaf91b518d01533d49efe1bee8c00bc515d16b7e34e406c7322"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libwebp-7.dll",
+      "bytes": 746378,
+      "sha256": "8dfe40c4e0abc90ddf18f080898987e01253d099b2b2d6daf7db521e55c00446"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libwebpdecoder-3.dll",
+      "bytes": 445890,
+      "sha256": "aaa6b8262d282fd6f0631b83ce6b1a742ffc485246338dceb32c83817c1e40c0"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libwebpdemux-2.dll",
+      "bytes": 26908,
+      "sha256": "d9ac8b88387cea7ac943c38c7610314d7a41e7d6d86a8a22582ff8b8a6b99c72"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libwebpmux-3.dll",
+      "bytes": 78875,
+      "sha256": "9bd85116a22923d648d6b0ad09f21d08df7bd3d8860b24a5b4a6d4ac788b7340"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libwinpthread-1.dll",
+      "bytes": 64574,
+      "sha256": "76cc52adfcdb8c800813b2ae8da42a908934eb1ee54ce8e9744fc8d703c76ee1"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libyuv.dll",
+      "bytes": 1007634,
+      "sha256": "ecba917cb08e6208bb9c28156f0f5106d5cb2aa91801c5bd868c242c41625ebd"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libzstd.dll",
+      "bytes": 1217412,
+      "sha256": "48368ab0ca622d0ec12f41ce85d91f22866bf5da92c77a69a06483564c93816c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/nss3.dll",
+      "bytes": 1360183,
+      "sha256": "ed2fff107e686eb7b61563e7d2b1e0a450aef056f932f464a3772da725d5e083"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/nssckbi.dll",
+      "bytes": 475587,
+      "sha256": "503c1969b74a9d652e81180e14ed02ef4f68e7db30eccc67ea209f1861c76657"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/nssutil3.dll",
+      "bytes": 171202,
+      "sha256": "19d74b0af9334f53e17c8a17aa5184673f42121a2a8c126123e208dfa77371f4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/qemu-img.exe",
+      "bytes": 1966340,
+      "sha256": "b4ef313ad2bd5070e44a5cccb50d8c2529dd68303c44ef8926b4c5a38ca219ff"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/qemu-system-x86_64.exe",
+      "bytes": 25647678,
+      "sha256": "a812b50865ffcc7ddd43f9c33e9bb1ed7b3501c1f847ee99ede8d4b4a4a93742"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/SDL2.dll",
+      "bytes": 2401788,
+      "sha256": "2e44d5bae9a97859eccde14ad4467df14bae7468594bba7fe8eb417f517ce31b"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/SDL2_image.dll",
+      "bytes": 137439,
+      "sha256": "dfdfda9af071d1b8a5ed80732821fe5146ec32a06ead120d3a12d4da5ee13b86"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/smime3.dll",
+      "bytes": 175414,
+      "sha256": "f358e647c781335f2796052637f73476d1c1f446d20885e5e7b53b91f4502246"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/softokn3.dll",
+      "bytes": 386641,
+      "sha256": "dcfa795e548767dc327fc1e58c96b9ea6bbe8392d11904d13f193380a89909bc"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/ssl3.dll",
+      "bytes": 420355,
+      "sha256": "2f20a576a9ff30b81312c9ae7d2b5420cbc6c45387899c7e814d1bd87e2a8322"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/zlib1.dll",
+      "bytes": 127291,
+      "sha256": "11cd91171765cd65f1c3362e3df67e5f5a618a6b88c8cdec899b802eaf1c7b0d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/bios-256k.bin",
+      "bytes": 262144,
+      "sha256": "ae6f6aa973aaccc143f57aa960fb035fd9de4daee4ad0cd713322f8c259e7650"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/bios.bin",
+      "bytes": 131072,
+      "sha256": "3dfd946d0c03ab0e022f84f10c3eb5f1dd507761f73e7d8067511ba35a10f776"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/edk2-i386-vars.fd",
+      "bytes": 540672,
+      "sha256": "5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/edk2-licenses.txt",
+      "bytes": 42903,
+      "sha256": "1ddeaed2e7d2e9ecb960bdfc1b8ee45387aff70d056d985d145949af3951657c"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/edk2-x86_64-code.fd",
+      "bytes": 3653632,
+      "sha256": "33090cc07675baa5190d9f1e84bf5176b33bcbfa9bacac522961150cdb6dbb2a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/firmware/60-edk2-x86_64.json",
+      "bytes": 720,
+      "sha256": "eb59f1bd5174056f7ed48f0fa73af42f3feb9307d809e5ac23b0283018bf7aca"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/kvmvapic.bin",
+      "bytes": 9216,
+      "sha256": "cdf057a71b07e3b52b19cbe210bdefa59250d01a9810b960f7fe1f98eed95a27"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/linuxboot_dma.bin",
+      "bytes": 1536,
+      "sha256": "9c49e255340c78fc12e54ed043462bca02fb7fca29b7cfab62ff88a5344b6950"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/vgabios.bin",
+      "bytes": 38912,
+      "sha256": "a7ea86bb06a58ff969fd0942e73b8eae00cb58e4c90bccbd900f6a3a01f54fbb"
+    },
+    {
+      "path": "Software Core/Application/Runtime/opdetect-source-closure.json",
+      "bytes": 4767,
+      "sha256": "55247986c23108ebe980bf62277ef5dfaf8d0fee294b59f62a76b0f7a8e529c0"
+    },
+    {
+      "path": "Software Core/Application/Runtime/qualified-execution-profile.json",
+      "bytes": 19921,
+      "sha256": "f4e73a253e67682ff6895a5ba923a88afc67c218128a4830f1a661f885be906f"
+    },
+    {
+      "path": "Software Core/Application/Runtime/runtime-manifest.json",
+      "bytes": 46647,
+      "sha256": "345b5272c8c792ee3cc62c7b8c0c8c40cdafddd8422ae627acf878efa03f02a1"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/bundled_runtime_client.ps1",
+      "bytes": 21157,
+      "sha256": "21886cff4a5c0cd0b1a4ba55af82f6c3e1879b4c5e72ed660af11e8d3dbe5e5e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/guest_job_runner.py",
+      "bytes": 7321,
+      "sha256": "d756303ad784af7cda3e964f53b261d1c47c9c5fcf1847317294cbb2092825d3"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_analysis_bridge.ps1",
+      "bytes": 30308,
+      "sha256": "2a544cb731e02b2964cf4f42287f6002d51b6032b5d430a6bc058ba847ca0561"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_analysis_client.ps1",
+      "bytes": 11511,
+      "sha256": "208463019795272a0460d586ccc5c2c4cd727469c895d95367e9beb0b56e566b"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_analysis_worker.ps1",
+      "bytes": 40603,
+      "sha256": "b35768cda86a84a23bb87a10304bdaf8c66ede6bfa43c71307c6206a7352201e"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_database_library.ps1",
+      "bytes": 18947,
+      "sha256": "250aed04603b675d5393d69db7916475bc083963a0960b6f1203cd3d3b73e960"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_opdetect_launch.ps1",
+      "bytes": 4661,
+      "sha256": "5db45bed9e7efee834d483a201c335b651f9ff4f633600511f625791eac49740"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_operon_guest.py",
+      "bytes": 15634,
+      "sha256": "95f2e4befdfa8147a6d553da3541b67d288c8fb38b3a2173dea646244d7d9983"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_operon_plan.ps1",
+      "bytes": 4043,
+      "sha256": "55a827ef72dcc6912501ee432f6ba390e9b802e1e2265eca9ae235fab351b8ff"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_package_maintenance.ps1",
+      "bytes": 9189,
+      "sha256": "e866a9345e23662f20be8a7911f2f5796ce4fe41a691395796f55c407a44ab18"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_reference_context.ps1",
+      "bytes": 10032,
+      "sha256": "2756a6216d7949f35820419a2ab0eb38a9af43a77c9df28b1a0180af64bdeb80"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_rseqtu_component.ps1",
+      "bytes": 3394,
+      "sha256": "502c9927855334e1e1edd3ff7a0ca7f0478847f1a1b42ac38bc2b8bc54ebe0ca"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_runtime_bootstrap.ps1",
+      "bytes": 20815,
+      "sha256": "256edd1cfa7155c02f89de54383a6a46a5b65a07fedb2ff76638924a6fa982ac"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/native_runtime_lease.ps1",
+      "bytes": 1445,
+      "sha256": "154fb3aab6d91e05caaf93e5989b118dc0a7a084a6be17619c344562e8bd5184"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/opdetect-pipeline-native.sh",
+      "bytes": 16281,
+      "sha256": "3ba403f993900db299282c3345ebf281d25e79953c7af8195b27d31b2d4c3125"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/opdetect-private-contract.json",
+      "bytes": 2904,
+      "sha256": "69fce885dc3419ba44d9d01d37b44fd3f0bf12d4444a0f4c2029acb68683d500"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/opdetect-release-contract.json",
+      "bytes": 3401,
+      "sha256": "d1f544d23f7ae3e9597ba3ea281001d0ff46153a710314ea48f213a723f9f00a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/opdetect_private_runtime.py",
+      "bytes": 2950,
+      "sha256": "39813361870ddf6fc902b6b4d1f92bd5566c921d275b9a04ba917c13d8980fe9"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/operon-reference-contract.json",
+      "bytes": 2866,
+      "sha256": "4f14728eab5b2292b705fa24c9e7c39d4d56ce66d2febef240e18b418d4f2b22"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/qualified_runtime_admission.ps1",
+      "bytes": 5766,
+      "sha256": "2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/receive_native_results.ps1",
+      "bytes": 4353,
+      "sha256": "bac33cd1c04ca8f4e99f86d55e77358e23ad02cfa7dc0230af238a841302ee79"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/rseqtu_runtime.py",
+      "bytes": 1393,
+      "sha256": "ea28a1d969fd9e55269cb98add39faea57bc965bcaaef2150f100d9197362623"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/runtime_cloud_config_template.json",
+      "bytes": 1096,
+      "sha256": "b0ff519900f14879a1a1f84c2b1ca0cacf9c05bebf4266bd563b890f5b2b5ecc"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/runtime_file_bridge.py",
+      "bytes": 14539,
+      "sha256": "fc7d0f2f393f7f06f75ec7e026d720546b3cfd82d12b435597f333edf2c238bd"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/runtime_job_request_prototype.ps1",
+      "bytes": 3002,
+      "sha256": "f9bcb35052635c59c05ea19502ad531dca52b965568ba6e38174d1f6a1f526a4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/runtime_native_host.cs",
+      "bytes": 16002,
+      "sha256": "1845845641face6d8d71102a4d5e6e12b70367de802bf13aaf6fd30befe02f3d"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Support/runtime_scope.ps1",
+      "bytes": 26955,
+      "sha256": "dda09de67a207cf5562cc3aa33204382434a2114e745026d51b55da05587eb07"
+    },
+    {
+      "path": "Software Core/Application/Tools/PackageMaintenance/package-catalog.json",
+      "bytes": 165827,
+      "sha256": "a2d6d7382b8adfba6e120af528cb537e610580fcdb979c703b7151a9b8dd98b2"
+    },
+    {
+      "path": "Software Core/Application/Tools/PackageMaintenance/Package-Maintenance.ps1",
+      "bytes": 36865,
+      "sha256": "7fdda3242eff0369fe475ce3e64b280c2c370d24a208dc9be23db11fb4b27340"
+    },
+    {
+      "path": "Software Core/Application/Tools/PackageMaintenance/package_worker.py",
+      "bytes": 33003,
+      "sha256": "26694486733e34c5c615ae320f524dbcf31788ba47de1d9e656acd557c2b9671"
+    },
+    {
+      "path": "Software Core/Application/Tools/PackageMaintenance/README.md",
+      "bytes": 1323,
+      "sha256": "b109334d9ce655f06cfb03cfd50695960765a2314bc6e9bdae05ee11b9d01dba"
+    },
+    {
+      "path": "Software Core/Application/Tools/POD5 GPU/GPU GUIDE.html",
+      "bytes": 7173,
+      "sha256": "22553cc72715f32681a9cd73f29eadd4cf997002e3744d6e0b7ae318c44b4c85"
+    },
+    {
+      "path": "Software Core/Application/Tools/POD5 GPU/Prepare-POD5-GPU.ps1",
+      "bytes": 12970,
+      "sha256": "14811470ed18d51b2864238db92a57baac8da9a3c7360d726eea6f8aa24bfdcc"
+    },
+    {
+      "path": "Software Core/Application/Tools/POD5 GPU/qualified-dorado.json",
+      "bytes": 99919,
+      "sha256": "867b660818c25815c1d5b3abbcbb83beb9ba7d717be2592ae47a5234368e4474"
+    },
+    {
+      "path": "Software Core/Application/Tools/Updater/Install-Update.ps1",
+      "bytes": 34039,
+      "sha256": "058b7cdb4796c279d3b14d8b3b9a0e42669d0b16ec20a8bfbf02a40cb6c337f0"
+    },
+    {
+      "path": "Software Core/Application/Tools/Updater/README.md",
+      "bytes": 3141,
+      "sha256": "392b87551d48e4b69fd99d7a645110a65729d7c6f85af9610022550e18a032c6"
+    },
+    {
+      "path": "Software Core/Licenses/conda-declared-license-index.json",
+      "bytes": 339686,
+      "sha256": "aa40fa98529dfb15aa50853fa3ff506c13137da97307adfb3e483570423d0c79"
+    },
+    {
+      "path": "Software Core/Licenses/OpDetect-GPL-3.0.txt",
+      "bytes": 34674,
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+    },
+    {
+      "path": "Software Core/Licenses/OpenSSH-LICENSE.txt",
+      "bytes": 21552,
+      "sha256": "568c41f330a50a7d2d2eba9d3f7807caaaf4e091705ab6652ec26a3f9d1acfdb"
+    },
+    {
+      "path": "Software Core/Licenses/OpenSSH-NOTICE.txt",
+      "bytes": 36008,
+      "sha256": "2cd5f5d0064bc909dfe0f0fc8f4787882c7c379f2730d89e5faa0c2bc57c620b"
+    },
+    {
+      "path": "Software Core/Licenses/Original-package-notices.zip",
+      "bytes": 10350907,
+      "sha256": "bb49913a0454472acd35d96678c32c244fbdf252a3f4d00963e5480555d1d0cf"
+    },
+    {
+      "path": "Software Core/Licenses/python-wheel-notice-index.json",
+      "bytes": 79800,
+      "sha256": "f2eb874cb7acb3dd103c8e005f94018631580907a505e159e4880246d7374771"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/absl-py-0-6282ee76cca569083b5b998b9f816ba1032e127b8dc7c46942b86477fc6fbfa5.txt",
+      "bytes": 296,
+      "sha256": "6282ee76cca569083b5b998b9f816ba1032e127b8dc7c46942b86477fc6fbfa5"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/absl-py-1-cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/astunparse-0-92fc0e4f4fa9460558eedf3412b988d433a2dcbb3a9c45402a145a4fab8a6ac6.txt",
+      "bytes": 3936,
+      "sha256": "92fc0e4f4fa9460558eedf3412b988d433a2dcbb3a9c45402a145a4fab8a6ac6"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/certifi-0-e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7.txt",
+      "bytes": 989,
+      "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/cffi-0-5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63.txt",
+      "bytes": 1123,
+      "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/charset-normalizer-0-6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887.txt",
+      "bytes": 1071,
+      "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/contourpy-0-34170979fc64f4f5e6dfa66ef27dec314ffffc5852000c60f4836ec1dfbf156e.txt",
+      "bytes": 1534,
+      "sha256": "34170979fc64f4f5e6dfa66ef27dec314ffffc5852000c60f4836ec1dfbf156e"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/cryptography-0-3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb.txt",
+      "bytes": 197,
+      "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/cryptography-1-aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe.txt",
+      "bytes": 11360,
+      "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/cryptography-2-602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb.txt",
+      "bytes": 1532,
+      "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/cycler-0-f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408.txt",
+      "bytes": 1497,
+      "sha256": "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/flatbuffers-25.12.19-UPSTREAM-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/fonttools-0-6787208f83f659ccbc2223b2fde952ffa6f7e8aca62f1a8a2bf5bc51bb1b2383.txt",
+      "bytes": 1072,
+      "sha256": "6787208f83f659ccbc2223b2fde952ffa6f7e8aca62f1a8a2bf5bc51bb1b2383"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/fonttools-1-94a83aaee0729a0f302d34acc4acecbd9d58366f262429075fe557e4a54b2e69.txt",
+      "bytes": 20022,
+      "sha256": "94a83aaee0729a0f302d34acc4acecbd9d58366f262429075fe557e4a54b2e69"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/gast-0-6a04bbabd9b48bea6bf7c0bd3f3a062e1476b3c403a746448fd69b0d902e148f.txt",
+      "bytes": 1490,
+      "sha256": "6a04bbabd9b48bea6bf7c0bd3f3a062e1476b3c403a746448fd69b0d902e148f"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/google-auth-0-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/google-auth-oauthlib-0-cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/google-pasta-0-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/grpcio-0-58c86a3f2b5cca0ebdf9ed3e7f4e6dc38e3b38796d8c3dc92064c62a4e39d0dd.txt",
+      "bytes": 30191,
+      "sha256": "58c86a3f2b5cca0ebdf9ed3e7f4e6dc38e3b38796d8c3dc92064c62a4e39d0dd"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/h5py-0-e574b296655cfb0ca5180ec6eee3c95d122b0906736d3ca7e3ce19e0f297f0c9.txt",
+      "bytes": 1520,
+      "sha256": "e574b296655cfb0ca5180ec6eee3c95d122b0906736d3ca7e3ce19e0f297f0c9"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/h5py-1-2b82fef8ed8a020ba656ce2db2505ed858939cb7c3b6f7df084bd83032d77bc7.txt",
+      "bytes": 3766,
+      "sha256": "2b82fef8ed8a020ba656ce2db2505ed858939cb7c3b6f7df084bd83032d77bc7"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/h5py-2-facf43e03193cf4cf8d8bcdd67ce04fc61ef6948dd06672a4e5da579e64a3948.txt",
+      "bytes": 1739,
+      "sha256": "facf43e03193cf4cf8d8bcdd67ce04fc61ef6948dd06672a4e5da579e64a3948"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/h5py-3-9a2d5d6e815638c6a3c1130f66be7ccff09e84c0e821e573f2add69d44622414.txt",
+      "bytes": 1640,
+      "sha256": "9a2d5d6e815638c6a3c1130f66be7ccff09e84c0e821e573f2add69d44622414"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/h5py-4-8484e705c99c7f5dbf157723b4e3cd1daff9cfe41c740b572555878f05858984.txt",
+      "bytes": 2503,
+      "sha256": "8484e705c99c7f5dbf157723b4e3cd1daff9cfe41c740b572555878f05858984"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/h5py-5-1d4c0ba65d4daa23ef8d6c0571ebe96b30abaebda29c26d66ce13540d4f12b28.txt",
+      "bytes": 1394,
+      "sha256": "1d4c0ba65d4daa23ef8d6c0571ebe96b30abaebda29c26d66ce13540d4f12b28"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/h5py-6-a8f8c54abc00d1acd157401557b3ec6f500ac76a5efd17a0eaa644e2d32e6beb.txt",
+      "bytes": 1556,
+      "sha256": "a8f8c54abc00d1acd157401557b3ec6f500ac76a5efd17a0eaa644e2d32e6beb"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/idna-0-1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04.txt",
+      "bytes": 1541,
+      "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/joblib-0-42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a.txt",
+      "bytes": 1527,
+      "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/keras-3.9.0-UPSTREAM-LICENSE.txt",
+      "bytes": 11356,
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/kiwisolver-0-529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61.txt",
+      "bytes": 3289,
+      "sha256": "529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/libclang-0-ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47.txt",
+      "bytes": 15140,
+      "sha256": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/lxml-0-8fc2b568133516e46845d2147917adeee1648e70ae9ab5ed6c5417afef4ce855.txt",
+      "bytes": 1507,
+      "sha256": "8fc2b568133516e46845d2147917adeee1648e70ae9ab5ed6c5417afef4ce855"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/lxml-1-41d49dd406aa0e1548a6d5f21a30d6bf638b3cd96eb7289dd348d83ed2e40392.txt",
+      "bytes": 1514,
+      "sha256": "41d49dd406aa0e1548a6d5f21a30d6bf638b3cd96eb7289dd348d83ed2e40392"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Markdown-0-7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca.txt",
+      "bytes": 1650,
+      "sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/markdown-it-py-0-4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484.txt",
+      "bytes": 1078,
+      "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/markdown-it-py-1-792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473.txt",
+      "bytes": 1073,
+      "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/MarkupSafe-0-489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea.txt",
+      "bytes": 1475,
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/matplotlib-0-5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc.txt",
+      "bytes": 4830,
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/mdurl-0-7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955.txt",
+      "bytes": 2338,
+      "sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/ml_dtypes-0-cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/ml_dtypes-1-3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04.txt",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/namex-0-29aea94ee8d7f78b22d2f7ea626fa513dce47feb17f86c1430ec0d56e3e40a7f.txt",
+      "bytes": 548,
+      "sha256": "29aea94ee8d7f78b22d2f7ea626fa513dce47feb17f86c1430ec0d56e3e40a7f"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/numpy-0-1107b0c831e918d4f1dbc28a33190c77215ef278d4a4c4009572088770d4334a.txt",
+      "bytes": 47721,
+      "sha256": "1107b0c831e918d4f1dbc28a33190c77215ef278d4a4c4009572088770d4334a"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/oauthlib-0-0028aa4763a8a0b09ca4c68d585263474cf9aaa6ec69ffbef3a31a9eccdd3b91.txt",
+      "bytes": 1534,
+      "sha256": "0028aa4763a8a0b09ca4c68d585263474cf9aaa6ec69ffbef3a31a9eccdd3b91"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/opt_einsum-0-7b26691a7c8ee48af425a53cbaeaabc9aa3a84ea2e93fe47a1ecc550c1de76db.txt",
+      "bytes": 1080,
+      "sha256": "7b26691a7c8ee48af425a53cbaeaabc9aa3a84ea2e93fe47a1ecc550c1de76db"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/optree-0-c5788f5b708eedb082744bfb9d31345a029c16e83ea12be485bda54c8fe8a807.txt",
+      "bytes": 11370,
+      "sha256": "c5788f5b708eedb082744bfb9d31345a029c16e83ea12be485bda54c8fe8a807"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/packaging-0-cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48.txt",
+      "bytes": 197,
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/packaging-1-0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/packaging-2-b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5.txt",
+      "bytes": 1344,
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/pandas-0-533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26.txt",
+      "bytes": 1634,
+      "sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Pillow-0-2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1.txt",
+      "bytes": 31127,
+      "sha256": "2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/protobuf-0-6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d.txt",
+      "bytes": 1732,
+      "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/pyasn1-0-2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd.txt",
+      "bytes": 1334,
+      "sha256": "2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/pyasn1_modules-0-2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd.txt",
+      "bytes": 1334,
+      "sha256": "2aad5fc00f705c4a1addb83eed10a6a75d286a3779f0cf8519d87e62bc4735fd"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/pycparser-0-0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1.txt",
+      "bytes": 1543,
+      "sha256": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Pygments-0-0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0.txt",
+      "bytes": 10873,
+      "sha256": "0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Pygments-1-a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17.txt",
+      "bytes": 1331,
+      "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/pyparsing-0-a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e.txt",
+      "bytes": 1062,
+      "sha256": "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/python-dateutil-0-ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e.txt",
+      "bytes": 2889,
+      "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/python-docx-0-7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132.txt",
+      "bytes": 1104,
+      "sha256": "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/pytz-0-be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8.txt",
+      "bytes": 1088,
+      "sha256": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/requests-0-09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b.txt",
+      "bytes": 10142,
+      "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/requests-1-f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc.txt",
+      "bytes": 38,
+      "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/requests-oauthlib-0-ae01846afad8a8291fe6a08966f3015af9a8ff675d84b981f9793c122f7876e8.txt",
+      "bytes": 745,
+      "sha256": "ae01846afad8a8291fe6a08966f3015af9a8ff675d84b981f9793c122f7876e8"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/rich-0-deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15.txt",
+      "bytes": 1056,
+      "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/scikit-learn-0-d81e7339cfef557debf6d8214e4a31acd01b3144d2b39e42513c3c7e5c29e5c2.txt",
+      "bytes": 1532,
+      "sha256": "d81e7339cfef557debf6d8214e4a31acd01b3144d2b39e42513c3c7e5c29e5c2"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/scipy-0-fd83bc1363802241840f07de5ae9bd8b48e7da6bae0312cac9b88929db563cc9.txt",
+      "bytes": 45722,
+      "sha256": "fd83bc1363802241840f07de5ae9bd8b48e7da6bae0312cac9b88929db563cc9"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/six-0-4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0.txt",
+      "bytes": 1066,
+      "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/tensorboard-0-9ae2277443f1fd1a948bbc562b2d3331956e5320a1cc43a11cdd33e13d2c9279.txt",
+      "bytes": 29236,
+      "sha256": "9ae2277443f1fd1a948bbc562b2d3331956e5320a1cc43a11cdd33e13d2c9279"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/tensorboard-data-server-0.7.2-UPSTREAM-LICENSE.txt",
+      "bytes": 11416,
+      "sha256": "d7c9068d896188264b60827b8cd1e25fdb9f5b5cad0b1589e90b96c87729c404"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/tensorflow-2.19.0-UPSTREAM-LICENSE.txt",
+      "bytes": 13575,
+      "sha256": "71c6915d04265772a0339bed47276942c678b45cc01534210ebe6984fd1aec65"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/tensorflow-estimator-2.14.0-UPSTREAM-LICENSE.txt",
+      "bytes": 11416,
+      "sha256": "9dc6ae3884ee868d517aa040c43b68cf08a9481cb8540a672b4703dccd592747"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/tensorflow-io-gcs-filesystem-0-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/termcolor-0-e79b6bd82962c1330caaa7c42278567b08667777673f8e2371a624d5715d4c0e.txt",
+      "bytes": 1072,
+      "sha256": "e79b6bd82962c1330caaa7c42278567b08667777673f8e2371a624d5715d4c0e"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/threadpoolctl-0-81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b.txt",
+      "bytes": 1507,
+      "sha256": "81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/typing_extensions-0-3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf.txt",
+      "bytes": 13936,
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/tzdata-0-df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46.txt",
+      "bytes": 625,
+      "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/tzdata-1-c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/urllib3-0-130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686.txt",
+      "bytes": 1093,
+      "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Werkzeug-0-3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b.txt",
+      "bytes": 1475,
+      "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/wrapt-0-77d2a9159cffe12473f539a71a3e741f35117e61bfd005ebd60c3a1778e2c1f1.txt",
+      "bytes": 1304,
+      "sha256": "77d2a9159cffe12473f539a71a3e741f35117e61bfd005ebd60c3a1778e2c1f1"
+    },
+    {
+      "path": "Software Core/Licenses/README.txt",
+      "bytes": 744,
+      "sha256": "a0e24e752983f480525451239cdb07deeb4ecf6d52d827c159b518bb3bef190a"
+    },
+    {
+      "path": "Software Core/Licenses/Renderer-original-notices-and-build-inputs.zip",
+      "bytes": 64993,
+      "sha256": "64f740fd881771dc02c7e9af0393a119563db493d10256cb9db15ecca9136848"
+    },
+    {
+      "path": "Software Core/Licenses/rSeqTU-package-notices.zip",
+      "bytes": 1914676,
+      "sha256": "56e641cc622551ae7438d4635012290da8fa8569dda2b8f6614fc1b898534a8a"
+    },
+    {
+      "path": "Software Core/Licenses/Runtime-payload-notices/3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf.txt",
+      "bytes": 13936,
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    },
+    {
+      "path": "Software Core/Licenses/Runtime-payload-notices/63034a2a48709c8dc7c7be9cd0034d2b25f7c7d104f24ab8cf981024c32be168.txt",
+      "bytes": 1807,
+      "sha256": "63034a2a48709c8dc7c7be9cd0034d2b25f7c7d104f24ab8cf981024c32be168"
+    },
+    {
+      "path": "Software Core/Licenses/Runtime-payload-notices/9fdabba96fbc46af0ca018f86329f1e06e873b25801732001128d5afca265e36.txt",
+      "bytes": 1346,
+      "sha256": "9fdabba96fbc46af0ca018f86329f1e06e873b25801732001128d5afca265e36"
+    },
+    {
+      "path": "Software Core/Licenses/Runtime-payload-notices/d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646.txt",
+      "bytes": 15472,
+      "sha256": "d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646"
+    },
+    {
+      "path": "Software Core/Licenses/Runtime-payload-notices/INDEX.json",
+      "bytes": 4987,
+      "sha256": "6d6f8084922697565cebcaab54f9d64ce73c68022907c213f911fb44afecd84a"
+    },
+    {
+      "path": "Software Core/Licenses/Ubuntu-original-notices.zip",
+      "bytes": 1071802,
+      "sha256": "0084e91cbfb3f325939435f787eb5c33b26b02bf6d7524e9e5dea0f47387c825"
+    }
+  ],
+  "excluded": [
+    "User Data/**",
+    "Software Sources/**",
+    "**/__pycache__/**",
+    "**/*.pyc",
+    "all user results/settings/downloaded databases/development caches"
+  ],
+  "source_delivery": "Separate matching-source hosting is not included in this Core-only asset."
+}

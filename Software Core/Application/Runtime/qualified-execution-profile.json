@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "kind": "qualified-native-execution",
+  "execution_approved": true,
+  "public_distribution_approved": true,
+  "backend": "bundled-development",
+  "release_id": "v30.0-portable",
+  "publisher_authentication": "Project acceptance record pinned by SHA256 in trusted package code; no external publisher/Authenticode identity claimed",
+  "scope": "Existing native methods and original configuration payloads, scientific code/model weights/defaults/CPU and output/cancellation protections. Scientific evidence is bounded below; no universal method, option, hardware or byte-identical output claim.",
+  "sdk_files": [
+    {
+      "name": "bundled_runtime_client.ps1",
+      "bytes": 21157,
+      "sha256": "21886cff4a5c0cd0b1a4ba55af82f6c3e1879b4c5e72ed660af11e8d3dbe5e5e"
+    },
+    {
+      "name": "guest_job_runner.py",
+      "bytes": 7321,
+      "sha256": "d756303ad784af7cda3e964f53b261d1c47c9c5fcf1847317294cbb2092825d3"
+    },
+    {
+      "name": "native_analysis_bridge.ps1",
+      "bytes": 30308,
+      "sha256": "2a544cb731e02b2964cf4f42287f6002d51b6032b5d430a6bc058ba847ca0561"
+    },
+    {
+      "name": "native_analysis_client.ps1",
+      "bytes": 11511,
+      "sha256": "208463019795272a0460d586ccc5c2c4cd727469c895d95367e9beb0b56e566b"
+    },
+    {
+      "name": "native_analysis_worker.ps1",
+      "bytes": 40603,
+      "sha256": "b35768cda86a84a23bb87a10304bdaf8c66ede6bfa43c71307c6206a7352201e"
+    },
+    {
+      "name": "native_database_library.ps1",
+      "bytes": 18947,
+      "sha256": "250aed04603b675d5393d69db7916475bc083963a0960b6f1203cd3d3b73e960"
+    },
+    {
+      "name": "native_opdetect_launch.ps1",
+      "bytes": 4661,
+      "sha256": "5db45bed9e7efee834d483a201c335b651f9ff4f633600511f625791eac49740"
+    },
+    {
+      "name": "native_operon_guest.py",
+      "bytes": 15634,
+      "sha256": "95f2e4befdfa8147a6d553da3541b67d288c8fb38b3a2173dea646244d7d9983"
+    },
+    {
+      "name": "native_operon_plan.ps1",
+      "bytes": 4043,
+      "sha256": "55a827ef72dcc6912501ee432f6ba390e9b802e1e2265eca9ae235fab351b8ff"
+    },
+    {
+      "name": "native_package_maintenance.ps1",
+      "bytes": 9189,
+      "sha256": "e866a9345e23662f20be8a7911f2f5796ce4fe41a691395796f55c407a44ab18"
+    },
+    {
+      "name": "native_reference_context.ps1",
+      "bytes": 10032,
+      "sha256": "2756a6216d7949f35820419a2ab0eb38a9af43a77c9df28b1a0180af64bdeb80"
+    },
+    {
+      "name": "native_rseqtu_component.ps1",
+      "bytes": 3394,
+      "sha256": "502c9927855334e1e1edd3ff7a0ca7f0478847f1a1b42ac38bc2b8bc54ebe0ca"
+    },
+    {
+      "name": "native_runtime_bootstrap.ps1",
+      "bytes": 20815,
+      "sha256": "256edd1cfa7155c02f89de54383a6a46a5b65a07fedb2ff76638924a6fa982ac"
+    },
+    {
+      "name": "native_runtime_lease.ps1",
+      "bytes": 1445,
+      "sha256": "154fb3aab6d91e05caaf93e5989b118dc0a7a084a6be17619c344562e8bd5184"
+    },
+    {
+      "name": "opdetect-pipeline-native.sh",
+      "bytes": 16281,
+      "sha256": "3ba403f993900db299282c3345ebf281d25e79953c7af8195b27d31b2d4c3125"
+    },
+    {
+      "name": "opdetect-private-contract.json",
+      "bytes": 2904,
+      "sha256": "69fce885dc3419ba44d9d01d37b44fd3f0bf12d4444a0f4c2029acb68683d500"
+    },
+    {
+      "name": "opdetect-release-contract.json",
+      "bytes": 3401,
+      "sha256": "d1f544d23f7ae3e9597ba3ea281001d0ff46153a710314ea48f213a723f9f00a"
+    },
+    {
+      "name": "opdetect_private_runtime.py",
+      "bytes": 2950,
+      "sha256": "39813361870ddf6fc902b6b4d1f92bd5566c921d275b9a04ba917c13d8980fe9"
+    },
+    {
+      "name": "operon-reference-contract.json",
+      "bytes": 2866,
+      "sha256": "4f14728eab5b2292b705fa24c9e7c39d4d56ce66d2febef240e18b418d4f2b22"
+    },
+    {
+      "name": "receive_native_results.ps1",
+      "bytes": 4353,
+      "sha256": "bac33cd1c04ca8f4e99f86d55e77358e23ad02cfa7dc0230af238a841302ee79"
+    },
+    {
+      "name": "rseqtu_runtime.py",
+      "bytes": 1393,
+      "sha256": "ea28a1d969fd9e55269cb98add39faea57bc965bcaaef2150f100d9197362623"
+    },
+    {
+      "name": "runtime_cloud_config_template.json",
+      "bytes": 1096,
+      "sha256": "b0ff519900f14879a1a1f84c2b1ca0cacf9c05bebf4266bd563b890f5b2b5ecc"
+    },
+    {
+      "name": "runtime_file_bridge.py",
+      "bytes": 14539,
+      "sha256": "fc7d0f2f393f7f06f75ec7e026d720546b3cfd82d12b435597f333edf2c238bd"
+    },
+    {
+      "name": "runtime_job_request_prototype.ps1",
+      "bytes": 3002,
+      "sha256": "f9bcb35052635c59c05ea19502ad531dca52b965568ba6e38174d1f6a1f526a4"
+    },
+    {
+      "name": "runtime_native_host.cs",
+      "bytes": 16002,
+      "sha256": "1845845641face6d8d71102a4d5e6e12b70367de802bf13aaf6fd30befe02f3d"
+    },
+    {
+      "name": "runtime_scope.ps1",
+      "bytes": 26955,
+      "sha256": "dda09de67a207cf5562cc3aa33204382434a2114e745026d51b55da05587eb07"
+    }
+  ],
+  "asset_metadata": [
+    {
+      "path": "Application/Runtime/Assets/linux-base/identity.json",
+      "bytes": 431,
+      "sha256": "d1f737cbc5e25f24e1343289c8f9a3837ce32f6f965663c05ac5f7223fb9da1f"
+    },
+    {
+      "path": "Application/Runtime/Assets/linux-rseqtu/component.json",
+      "bytes": 541,
+      "sha256": "81e6abc864136e80dc22d36292c9c8ae46ba7c48c7140b9c825f1c813a682f18"
+    },
+    {
+      "path": "Application/Runtime/Assets/linux-science/verified-image.json",
+      "bytes": 421,
+      "sha256": "83374d40ba99a215f0d1721d21c7bc2b8797976d5d04d818f41ba546d0156cd6"
+    },
+    {
+      "path": "Application/Runtime/Assets/locks/opdetect-pipeline.json",
+      "bytes": 20848,
+      "sha256": "af147a34ba993b92067fbcfbda693b3e196f8e6c4eb425c734d2aa281d5ab7d2"
+    },
+    {
+      "path": "Application/Runtime/Assets/locks/prok-rnaseq.json",
+      "bytes": 117847,
+      "sha256": "a3673cea994062c63a140f006ea9abf5bac04a09541c5fee4e62e134e688d814"
+    },
+    {
+      "path": "Application/Runtime/Assets/locks/prok-rnaseq-downstream.json",
+      "bytes": 135748,
+      "sha256": "95e773e9f90577a32844ca86d21ca88fdee2c4c23851e88253d6d2ec4f4d6205"
+    },
+    {
+      "path": "Application/Runtime/Assets/openssh/receipt.json",
+      "bytes": 1307,
+      "sha256": "c021a98322d302223a5fb66637e2eebc9abb056fafe7c8b6677943a11ac2167d"
+    },
+    {
+      "path": "Application/Runtime/Assets/openssh/signature-verification.json",
+      "bytes": 1440,
+      "sha256": "0a81455727aa90d4429b64207e333499043258398935d5692aced362b0713111"
+    },
+    {
+      "path": "Application/Runtime/Assets/qemu/inventory.json",
+      "bytes": 29762,
+      "sha256": "8ef9ed0b1a5e1d113c4ba59e0307d6dba1ced1f5ed966c8bbcb5f87b4f6ce439"
+    },
+    {
+      "path": "Application/Runtime/Assets/qemu/ucrt64/share/qemu/firmware/60-edk2-x86_64.json",
+      "bytes": 720,
+      "sha256": "eb59f1bd5174056f7ed48f0fa73af42f3feb9307d809e5ac23b0283018bf7aca"
+    },
+    {
+      "path": "Application/Runtime/Assets/opdetect/opdetect-private.manifest.json",
+      "bytes": 2728,
+      "sha256": "e0a5698c4122e9be02002881cf5aba8ed983f1702e6e1fed4627baee799e5a1e"
+    },
+    {
+      "path": "Application/Runtime/Assets/linux-science/repacking.json",
+      "bytes": 1256,
+      "sha256": "d2ae2945aa546832d676a00feed205108ecacf32bc6893ad6ba7f7e7ca56e506"
+    }
+  ],
+  "source_companion_sha256": "0b9a53cf6e610bf78e70d8827357893814742127f11422cc0ed0507699dbf4dc",
+  "release_acceptance_sha256": "0a4930c0825e26f7b9a2be4aea354404f352db4ed43474cbc85cd05077778214",
+  "release_acceptance": {
+    "schema": 1,
+    "kind": "project-scoped-portable-release-acceptance",
+    "release_id": "v30.0-portable",
+    "utc": "2026-10-29T09:05:47.70683+07:00",
+    "status": "ACCEPTED_FOR_FINAL_ADMISSION_AND_TRANSFER_QUALIFICATION",
+    "authority": "Project release work explicitly requested by the user; exact original publisher license declarations, supplied notices and retained source/build inputs form the intake basis. No independent copyright-owner identity or Windows publisher signature is invented.",
+    "execution_scope": "Existing native methods and original configuration payloads, scientific code/model weights/defaults/CPU and output/cancellation protections. Scientific evidence is bounded below; no universal method, option, hardware or byte-identical output claim.",
+    "source_companion_sha256": "0b9a53cf6e610bf78e70d8827357893814742127f11422cc0ed0507699dbf4dc",
+    "source_notice_supplement_sha256": "b86a4a9dac94d269fd6b13c98342e1a1921e2285be82deff1db20bac889a16cc",
+    "source_notice_basis": {
+      "original_recipe_trees": 850,
+      "original_patch_references": 683,
+      "ubuntu_binary_package_identities": 284,
+      "ubuntu_source_versions": 201,
+      "host_source_recipe_matches": 88,
+      "primary_notice_cases19_supplied": true,
+      "supplier_notice_cases25_dispositioned": true,
+      "exact_upstream_opdetect_commit": "af2c0881552cf9df959a8cac67495284b7c7cec7",
+      "original_private_contract_sha256": "69fce885dc3419ba44d9d01d37b44fd3f0bf12d4444a0f4c2029acb68683d500",
+      "original_frozen_model_source_files": [
+        {
+          "path": "5_train/model.py",
+          "sha256": "93428ce0952b96b52c8ccbbc6f852b22c1758b6bad91dfc2356ea69d0bd235d8",
+          "bytes": 7898
+        },
+        {
+          "path": "5_train/attention_layer.py",
+          "sha256": "a08c061f611824552253c76ed44fb357368ebdc01c3058fbeee2503452105da3",
+          "bytes": 21715
+        },
+        {
+          "path": "5_train/hyp.json",
+          "sha256": "b90a3c1b94e4775f0877ff0126ddeaafeec1b58c8215fc3adaa5cb2b133d654c",
+          "bytes": 332
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_0.keras",
+          "sha256": "615948ca62bd291e52ca00a6594f1a4be34ec06c891b67c69133f758ea090015",
+          "bytes": 561640
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_1.keras",
+          "sha256": "88f14d4ee92663eeb63b954e9395d17368b41013044840bd1b9c1594a0d24f08",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_2.keras",
+          "sha256": "fe208c5a6b9d8540be898f7b967f8b13489b2b0f0df95cccd50049618455446a",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_3.keras",
+          "sha256": "3d06521699b01a666f1b1b0f72e7167f194a6fdef59a2b53a2d7f00c72b395df",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_4.keras",
+          "sha256": "d2f87f2fa7f954169086508639c58565c7840a43d88363782844f842aef47b5f",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_5.keras",
+          "sha256": "d4eba5a2939bd2edd8a64aa1d4115aa048a8a74e5e4f85e45d5568786dfb7642",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_6.keras",
+          "sha256": "be049f9650ffbfc50821cb0aa7e98ac1306b95968a0dba4278a8e047487fe019",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_7.keras",
+          "sha256": "f4c936a1275e17079f2639bc48ba22a4d89ab9a2a416a9754d8d0a68e21942e1",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_8.keras",
+          "sha256": "99deae9189a110c92eb8b84aab8114bd250761766e054f6f43e078578ae66425",
+          "bytes": 561674
+        },
+        {
+          "path": "0_data/models/versions/OpDetect_best_model__fold_9.keras",
+          "sha256": "f3604ab2896d91f699e490d03ece2e44af6792788598145a12df91ca758f3675",
+          "bytes": 561674
+        },
+        {
+          "path": "4_data_process/integrate.py",
+          "bytes": 8873,
+          "sha256": "38ba9903b6e6a10a784f77c6490f9ff844e95d717c8c9269ca7da3429be03735"
+        }
+      ],
+      "original_pipeline_sha256": "ec7702933ac342286294c9878f0d6f73f59cbec34acb942bb1653f9bcaeb8426"
+    },
+    "existing_evidence": {
+      "admission_boundary_checks": 36,
+      "qualified_no_development_environment_handoff": "Unit416 succeeded; isolated networking and clean owned-VM stop; no inference",
+      "gui": "Unit421 exact-source startup, OpDetect entry/return/idle and normal close passed; original screenshots retained",
+      "installed_root": "Unit426 qualified profile and prewrite client boundary pass",
+      "transfer": "Unit428 full product/source copy and every-member CRC/SHA passed; final snapshot must include subsequent supplement/metadata",
+      "scientific_passes": "Reuse existing raw-statistical/decision, model inference, sample identity, multi-sample reader/contrast/handoff and cached rSeqTU completion evidence; no new fit or seed/tolerance change"
+    },
+    "known_limits": [
+      "Separate Windows PC acceptance remains deferred/unverified because no second PC is available",
+      "Historical strict limma/trend/full-caller and fgsea unmatched-RNG findings retain their exact original statuses; not relabelled passed",
+      "HISAT2 spaced-path wrapper defect and method/ontology/option combinations without broad qualification remain documented; use supported ordinary paths/options and stop on failure",
+      "Original PySide recipe version-tag source is supplied; old binary build commit is not independently attested; vendor source RPM GPG is not claimed",
+      "Frozen asset/component build labels and backend name are retained as exact historical identities/settings; current assembled release acceptance is this record",
+      "Seven minor display/documentation/convenience/performance items are deferred; historical Private captions do not change actual job admission or results"
+    ],
+    "distribution_conditions": [
+      "Convey the supplied original notices, main source companion and source supplements under their original terms",
+      "Use an exact integrity-verified complete transfer; do not include private runtime state, SSH material or machine-specific cached result pointers",
+      "Retain original copyright/author/license declarations and preferred source; no upstream ownership/endorsement claim",
+      "A final changed-contract environment check and exact final transfer readback must succeed before delivery"
+    ],
+    "authenticode_publisher_verified": false,
+    "another_pc_qualified": false,
+    "scientific_algorithms_or_defaults_changed": false,
+    "passed_scientific_analyses_rerun": false,
+    "minor_code_fixes": false
+  },
+  "source_notice_supplement_sha256": "b86a4a9dac94d269fd6b13c98342e1a1921e2285be82deff1db20bac889a16cc",
+  "package_maintenance": {
+    "policy_version": 1,
+    "status": "qualified compatible maintenance only",
+    "numerical_model_packages_held": true,
+    "frozen_base_images_replaced": false,
+    "worker_sha256": "26694486733e34c5c615ae320f524dbcf31788ba47de1d9e656acd557c2b9671",
+    "scientific_analyses_rerun": false,
+    "qualification_receipt_sha256": "66634cf939ee0b1a0fd8e3dc0e2a49f8e37ef4264dfb3fa3f052bb34ef24e2a9",
+    "qualification_case": "certifi 2026.7.22 to 2026.10.23; paired reference build match, active read-only boot and rollback",
+    "another_pc_qualified": false,
+    "reference_required_for_portable": false
+  },
+  "runtime_storage": {
+    "status": "qualified within tested state-import and boundary scope",
+    "work_location": "installation RuntimeData private per-user/state namespace",
+    "default_control_state": "installation RuntimeData private per-user state",
+    "legacy_settings_imported_without_deletion": true,
+    "legacy_recovery_preserved": true,
+    "completed_job_cleanup": "clean shutdown and verified publication only",
+    "scientific_algorithms_changed": false,
+    "qualification_receipt_sha256": "ecb6f8a2fc0666e878ba27abfed5077ecae78aefd770f0061009ade1ec9d1d65",
+    "another_pc_qualified": false
+  },
+  "lossless_image_repacking": {
+    "schema": 1,
+    "previous_profile_sha256": "eddb35213b30155c2c386186f9146f6756b9a819162ae3b9203d9188d5b0ce10",
+    "receipt_sha256": "d2ae2945aa546832d676a00feed205108ecacf32bc6893ad6ba7f7e7ca56e506",
+    "scientific_guest_contents_unchanged": true
+  },
+  "performance_validation": {
+    "date": "2026-12-12",
+    "previous_profile_sha256": "178b9de52a0d4580430a7ec458163259aafd61e1e491b15cecde616801b8cb1f",
+    "scope": "Verified reuse of identical Plotly compression without changing archive bytes or checksum checks.",
+    "evidence": [
+      {
+        "file": "qualification-evidence.json",
+        "sha256": "544e6fb4d59381d0929db36d64ab53b1bb41a55b7cc92d5c4a01693e81dc18ea"
+      }
+    ]
+  },
+  "packaging_update": {
+    "date": "2026-12-14",
+    "previous_profile_sha256": "386ea3f1b4b1d30ab38a29b393d61c650c59599c6b3874cbb7e6b0a6f25a86e5",
+    "scope": "Final analysis file maps after native log and receipt placement. Core checksum refresh includes final metadata. No runtime image or scientific computation changes."
+  },
+  "orchestrated_status_update": {
+    "date": "2026-12-14",
+    "previous_profile_sha256": "6d6f2371730b0f77fd5081ef2e46ab183fa0624efd5b80d657e862db314dd240",
+    "scope": "Preserve structured downstream completion status during verified retrieval. No runtime image changes."
+  },
+  "input_staging_progress_update": {
+    "scope": "Single-pass verified host copy and native SCP upload with asynchronous file/byte progress; existing authenticated streaming fallback for deep paths. Existing scientific settings and heavy-stage scheduling unchanged.",
+    "validation_scope": "Isolated transfer/progress tests; qualification evidence in repair result folder."
+  },
+  "rna_saving_update": {
+    "scope": "Forward-only archive hashing and balanced verified extraction. Scientific commands and coverage settings unchanged. Optional sequential coverage CPU/I/O timing.",
+    "evidence_folder": "Project development cache/Evidence/Portable RNA coverage and saving optimization - 20261220",
+    "validation_scope": "Native archive/checksum interoperability, controlled workload benchmarks, Windows integrity fixtures and qualified startup acceptance."
+  },
+  "rna_coverage_cleanup_update": {
+    "evidence_folder": "Project development cache/Evidence/Portable RNA alignment coverage saving optimization - 20261220",
+    "scope": "Default full-read stranded coverage avoids per-base interval roundtrip only when exact pinned source/CLI match; fallback retains original library. Windows cleanup uses existing four-lane full-file verifier. All integrity checks and settings retained; heavy stages sequential.",
+    "validation_scope": "Native pinned interval, complete real saved-sample BigWig byte identity, miniature full RNA, Windows refusal/verification and admission tests; no full12sample speedup claim."
+  },
+  "report_saving_repair_20261224": {
+    "scope": "Bounded compression of eligible report assets; original archive/source/member hashes, publication guards and scientific settings retained. STRING runtime dependencies and Network endpoint columns repaired in application sources.",
+    "evidence_folder": "Project development cache/Evidence/Portable gene-body STRING Network saving repair - 20261224",
+    "heavy_rna_stages_sequential": true,
+    "validation_scope": "See final repair report for actual fixed-input controls, archive/member benchmarks, browser/column checks, startup and installation evidence and limitations."
+  },
+  "final_audit_repairs": {
+    "evidence_folder": "Project development cache/Evidence/Portable final audit repairs - 20261224",
+    "scope": "Report/display/QC boundary and runtime inventory repairs; read matching repair report for qualification limits."
+  }
+}

@@ -1,0 +1,1247 @@
+{
+  "schema_version": 1,
+  "runtime_id": "v30.0-portable",
+  "development_only": false,
+  "publisher_trust": "Project acceptance record pinned by SHA256 in trusted package code; no external publisher/Authenticode identity claimed",
+  "client_preview": true,
+  "host_os": "windows",
+  "host_arch": "x86_64",
+  "guest_arch": "linux-64",
+  "immutable_prefix": "/home/bra/bra-build",
+  "model_files_included": true,
+  "opdetect_model_redistribution": "Original pinned upstream GPLv3 README declaration, complete original repository/model source and supplied source/notices; scoped project intake accepted",
+  "license_release_audit": "Concrete source/notice intake recorded in Sources/Release-acceptance.json; source companion and supplements must accompany distribution; independent attestation/other-PC/scientific coverage limits remain explicit",
+  "environment_locks": [
+    {
+      "environment": "opdetect-pipeline",
+      "path": "Assets/locks/opdetect-pipeline.json",
+      "sha256": "af147a34ba993b92067fbcfbda693b3e196f8e6c4eb425c734d2aa281d5ab7d2"
+    },
+    {
+      "environment": "prok-rnaseq-downstream",
+      "path": "Assets/locks/prok-rnaseq-downstream.json",
+      "sha256": "95e773e9f90577a32844ca86d21ca88fdee2c4c23851e88253d6d2ec4f4d6205"
+    },
+    {
+      "environment": "prok-rnaseq",
+      "path": "Assets/locks/prok-rnaseq.json",
+      "sha256": "a3673cea994062c63a140f006ea9abf5bac04a09541c5fee4e62e134e688d814"
+    }
+  ],
+  "files": [
+    {
+      "path": "Assets/linux-base/identity.json",
+      "bytes": 431,
+      "sha256": "d1f737cbc5e25f24e1343289c8f9a3837ce32f6f965663c05ac5f7223fb9da1f"
+    },
+    {
+      "path": "Assets/linux-base/ubuntu.img",
+      "bytes": 264503296,
+      "sha256": "2f119f50bf29fe40e73b69ae2a736e8210d8146796f036e0324315b6b3a777df"
+    },
+    {
+      "path": "Assets/linux-rseqtu/component.json",
+      "bytes": 541,
+      "sha256": "81e6abc864136e80dc22d36292c9c8ae46ba7c48c7140b9c825f1c813a682f18"
+    },
+    {
+      "path": "Assets/linux-rseqtu/rseqtu-63144f478eb21ac6d32a0e4de807d2a989c6f7e8cdc34507f9c0f2d8502be9db.qcow2",
+      "bytes": 933667328,
+      "sha256": "63144f478eb21ac6d32a0e4de807d2a989c6f7e8cdc34507f9c0f2d8502be9db"
+    },
+    {
+      "path": "Assets/linux-science/scientific.qcow2",
+      "bytes": 3573481472,
+      "sha256": "b219bd2328f7d7230118529b81bd86f9e0806e581b1ead242e3e1e049f9c2bb1"
+    },
+    {
+      "path": "Assets/linux-science/verified-image.json",
+      "bytes": 421,
+      "sha256": "83374d40ba99a215f0d1721d21c7bc2b8797976d5d04d818f41ba546d0156cd6"
+    },
+    {
+      "path": "Assets/locks/opdetect-pipeline.json",
+      "bytes": 20848,
+      "sha256": "af147a34ba993b92067fbcfbda693b3e196f8e6c4eb425c734d2aa281d5ab7d2"
+    },
+    {
+      "path": "Assets/locks/prok-rnaseq.json",
+      "bytes": 117847,
+      "sha256": "a3673cea994062c63a140f006ea9abf5bac04a09541c5fee4e62e134e688d814"
+    },
+    {
+      "path": "Assets/locks/prok-rnaseq-downstream.json",
+      "bytes": 135748,
+      "sha256": "95e773e9f90577a32844ca86d21ca88fdee2c4c23851e88253d6d2ec4f4d6205"
+    },
+    {
+      "path": "Assets/openssh/clients/libcrypto.dll",
+      "bytes": 1769032,
+      "sha256": "4652e861c0335ee80a51306ceab75aa35c8865b235f97ce7dd5a0fd9dab44b5d"
+    },
+    {
+      "path": "Assets/openssh/clients/LICENSE.txt",
+      "bytes": 21552,
+      "sha256": "568c41f330a50a7d2d2eba9d3f7807caaaf4e091705ab6652ec26a3f9d1acfdb"
+    },
+    {
+      "path": "Assets/openssh/clients/NOTICE.txt",
+      "bytes": 36008,
+      "sha256": "2cd5f5d0064bc909dfe0f0fc8f4787882c7c379f2730d89e5faa0c2bc57c620b"
+    },
+    {
+      "path": "Assets/openssh/clients/scp.exe",
+      "bytes": 441928,
+      "sha256": "ca014ddb0a3c058719e7061eb604de7dfe1f7732954792ac8176e6c1fc99b4a3"
+    },
+    {
+      "path": "Assets/openssh/clients/sftp.exe",
+      "bytes": 470584,
+      "sha256": "97271ea46fa2eeb5e9e22cd5e919931727a2a11f79993c1ef151b4f618d9fd22"
+    },
+    {
+      "path": "Assets/openssh/clients/ssh.exe",
+      "bytes": 1352760,
+      "sha256": "6890c128c86cc2c38aad9fcb32a82b851ff3d38c714a1f656b8e445d7cd5e1c6"
+    },
+    {
+      "path": "Assets/openssh/clients/ssh-keygen.exe",
+      "bytes": 879648,
+      "sha256": "b51fdd26be0f7c83398d18e5354a0acb0406a9de25516791758fe63bbe3ae870"
+    },
+    {
+      "path": "Assets/openssh/receipt.json",
+      "bytes": 1307,
+      "sha256": "c021a98322d302223a5fb66637e2eebc9abb056fafe7c8b6677943a11ac2167d"
+    },
+    {
+      "path": "Assets/openssh/signature-verification.json",
+      "bytes": 1440,
+      "sha256": "0a81455727aa90d4429b64207e333499043258398935d5692aced362b0713111"
+    },
+    {
+      "path": "Assets/qemu/.BUILDINFO",
+      "bytes": 16462,
+      "sha256": "69da9196e60527641ec9b02f981618c00c7e24f962e3e7f25bd1e6d7168b84cd"
+    },
+    {
+      "path": "Assets/qemu/.PKGINFO",
+      "bytes": 3843,
+      "sha256": "316ab26b0586a8d0bcc3fc3d71fe487a553990c9b205b1d460d24e916c8367cf"
+    },
+    {
+      "path": "Assets/qemu/inventory.json",
+      "bytes": 29762,
+      "sha256": "8ef9ed0b1a5e1d113c4ba59e0307d6dba1ced1f5ed966c8bbcb5f87b4f6ce439"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/freebl3.dll",
+      "bytes": 1290063,
+      "sha256": "88e0b544636aa4d1d67d627289cf28aa6f46c52e89830212727c1cbbe8eb31e4"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libaom.dll",
+      "bytes": 9682038,
+      "sha256": "61c2c12b0fd9fb42b4cdb5eca107eded4abe6ba8d59941e33737260da6f5355e"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libasprintf-0.dll",
+      "bytes": 140572,
+      "sha256": "fbc44a3471e250ac170cd8f104c84d225db2a8e9120632431031f2b9615c3ee6"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libatk-1.0-0.dll",
+      "bytes": 158876,
+      "sha256": "50e31bbf3b526f45aeed95587134bbde9f5e914442776fbb3e73353fc7e37ea2"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libavif-16.dll",
+      "bytes": 326513,
+      "sha256": "9986e8a1d6735c938dad0a7062cb9dbcf0cd65d32eb9347c705205fb6da070ad"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libbrotlicommon.dll",
+      "bytes": 144565,
+      "sha256": "c62c08223e450dfc2fff33c752cc228505ffd9d755201958ba800d5d30481a2c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libbrotlidec.dll",
+      "bytes": 62619,
+      "sha256": "e270b6e576594ee8ee6e33ccc54e34a54304616dd6225652e11e49d6f17ef896"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libbrotlienc.dll",
+      "bytes": 789189,
+      "sha256": "82573820fe9cc3f57004b6603428e2fa1bfc9d2048707bfcead3cfc5ef3ab284"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libbz2-1.dll",
+      "bytes": 107741,
+      "sha256": "1790bf6473c9d48db14c1f0ee8124142327556d281299ea2a72ee361118ee01a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcacard-0.dll",
+      "bytes": 108927,
+      "sha256": "f5ecc0b5ed7f821817486c59b84b39069953e184c8b2fc0a3cfea4de338525c3"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcairo-2.dll",
+      "bytes": 1244446,
+      "sha256": "be391428fd305983f888becae10ebab9d8009637e7805383e822740043e95849"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcairo-gobject-2.dll",
+      "bytes": 31536,
+      "sha256": "060e586a23bc07d81cf9c9c2a3927dc2d61168fcc89b13601e98afdffffbfeb6"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcairo-script-interpreter-2.dll",
+      "bytes": 166669,
+      "sha256": "dc94c30079a000006c961125c37f4be85725b2636d52c96021ddcc7847b58291"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcapstone.dll",
+      "bytes": 7998949,
+      "sha256": "0d99d83bc8e163f3c3e523529c5fc8e7b557d1fe96ee31ae93061b94b8c7acaf"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcharset-1.dll",
+      "bytes": 44193,
+      "sha256": "7c85068295240f830860c04ea9a4863eaefd83fe3755fb48180a15573e7bc806"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcrypto-3-x64.dll",
+      "bytes": 5501287,
+      "sha256": "97308feea369b305e562c0098638a1b02a06f52ee9fcc4b8cf3da362ff563cf4"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libcurl-4.dll",
+      "bytes": 1424375,
+      "sha256": "3dbf418a9e62164589b30cf48fb3f2f98dd1011d50e6d2c4ca99e9d6ca23c6f1"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libdatrie-1.dll",
+      "bytes": 35223,
+      "sha256": "40aee3ae9a62a77454dfe8419fe21b54c54d969e0471c9e817b65d4502a9949f"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libdav1d-7.dll",
+      "bytes": 1929830,
+      "sha256": "bbe67862f77c22f6f509684207b5363542e5b52c1a1faa354e12a11d072ad766"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libdb_cxx-6.2.dll",
+      "bytes": 1666981,
+      "sha256": "288927a76a7193e9cdc431fbdf81666c76be066a5eb28623c717b75bbda50367"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libdb_sql-6.2.dll",
+      "bytes": 2192746,
+      "sha256": "394c2c5b66dbfab1683e22f3547ebf7652d787ec422bd3ea2b1e472509145a37"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libdb_stl-6.2.dll",
+      "bytes": 1730392,
+      "sha256": "885e1ae8c13e93fe9935577521f14ea9224177026b52dcab765c7df04e08f69d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libdb-6.2.dll",
+      "bytes": 1534317,
+      "sha256": "1d718f2e454bf4b051bd4a3c378b13742f2b5a0e596b50d835ff13539e823c17"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libdeflate.dll",
+      "bytes": 97053,
+      "sha256": "61a60665da9fd15a0e8668c47424f325e1d74479c3f896fa7ae48ffcee4ca300"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libepoxy-0.dll",
+      "bytes": 1770497,
+      "sha256": "dc4055b53d0d6507740e9f3be18c9f2b1318faa531b9b2913eef3c5332fffedc"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libexpat-1.dll",
+      "bytes": 239251,
+      "sha256": "8a10cf7e89524b621d5f74bd4aedc659c47c7ce397d489f323a1065ba695027a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libfdt-1.dll",
+      "bytes": 213430,
+      "sha256": "f5cfc89c258fee56229290d331c29e98ae230312ff063bfa0a5377750c6cdda5"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libffi-8.dll",
+      "bytes": 39826,
+      "sha256": "f96cf79b75f33a10023d001673b564538023395c94b3c58e1db53114976a7c25"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libfontconfig-1.dll",
+      "bytes": 505833,
+      "sha256": "be30a200fa4000d0a7a1d3911391969627440148f01d0028a319bcb9fa112202"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libformw6.dll",
+      "bytes": 140717,
+      "sha256": "a5cc1e7fd5735bd845cad7fba31801333fe9e3745918f673b0289c09c9177564"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libfreetype-6.dll",
+      "bytes": 791593,
+      "sha256": "a3271784f8366b3c6412e0c35474884fa12899c392bacb08bc8eac00f4be7e64"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libfribidi-0.dll",
+      "bytes": 152541,
+      "sha256": "14bd0ed4c24d0068434bc23cd4f39e8dc0edcf56f2c9996b6fe39b39ffc54673"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgailutil-3-0.dll",
+      "bytes": 43022,
+      "sha256": "d3854d174b99919d6d8b01440d0eaae11d28c41fbe020fe96d20dd7ef013289a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgcc_s_seh-1.dll",
+      "bytes": 150537,
+      "sha256": "08ab5e874e7ec066a4cbd0edd09d31779d6ee4d857ed84033d6b93b0334856c4"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgdk_pixbuf-2.0-0.dll",
+      "bytes": 355572,
+      "sha256": "0f51ba434b2080ab14ce5d6b0b890620be3716fa15460d519bf641ca8441dcd0"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgdk-3-0.dll",
+      "bytes": 1382980,
+      "sha256": "867de3778673beed6aa5ecaed274c8dbb31eda2cc3f72c814d42e994ac655100"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgio-2.0-0.dll",
+      "bytes": 1919044,
+      "sha256": "1256cbd7cb48df5ecea1646343d617c8e41a434216fdbb88ccfd78fe498442c8"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgirepository-2.0-0.dll",
+      "bytes": 267965,
+      "sha256": "1d6f93fc01e785cafec674bbf5c0740540450b89daab08c261288d04d947d100"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libglib-2.0-0.dll",
+      "bytes": 1568604,
+      "sha256": "3a1abec0184b238db54399cb9243393d9436d96b8fdb9bd9f2875da207c5b458"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgmodule-2.0-0.dll",
+      "bytes": 23440,
+      "sha256": "5833f90d3c7a627d4d1b541e873bf0b10bca2204be89666213b3c48f6a57422d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgmp-10.dll",
+      "bytes": 681231,
+      "sha256": "c2567ccf3f410c3411ba7cd4b7ba14f393a0e70a1d0c0593297df6706b5fba96"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgmpxx-4.dll",
+      "bytes": 33413,
+      "sha256": "b563feecd50808924f93c9c2cb495bafa3b8ac50f5c9ca55f9f730afa002886c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgnutls-30.dll",
+      "bytes": 2315149,
+      "sha256": "f7f05c96572506c81f2ffa89b518234afa4af2603aad8903db257a4f1e97e9e6"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgnutls-openssl-27.dll",
+      "bytes": 208636,
+      "sha256": "c7d0f12d2bc58ea64adf0f07ae53d650d50f727d3dd32f67469adb8b4a3e70de"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgnutlsxx-30.dll",
+      "bytes": 55602,
+      "sha256": "9e236467bb664b8f4e5390c5e6ecd7f224a241099bcb40c6788f1189898c2621"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgobject-2.0-0.dll",
+      "bytes": 358171,
+      "sha256": "d12b1c34335cf605809af3b9bbed80a05c3334a9dbd02c0d398c1618d47f1d21"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgraphite2.dll",
+      "bytes": 167857,
+      "sha256": "93953e4744bcfce9a7bc439b956544bc213095cb1349c3602a58370f32b25c18"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstallocators-1.0-0.dll",
+      "bytes": 23953,
+      "sha256": "f7bb4c403cfd19609e4adad028a06e25809b34e2ba60ed5dc0a0fffd0073ed4e"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstapp-1.0-0.dll",
+      "bytes": 99026,
+      "sha256": "5f5abf822f72100f6909aab9c9b297eb583eaef80be254db8246e11a08251f66"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstaudio-1.0-0.dll",
+      "bytes": 600474,
+      "sha256": "aaee4162cc972391a5502bbda1bd2be50d701df9911abd5e2c22cdfa43fb45c7"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstbase-1.0-0.dll",
+      "bytes": 546120,
+      "sha256": "da49ec0fae902d1240257cf14b343252c60e51dfbd652e7ff3b26b7d4d9c2b5b"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstcheck-1.0-0.dll",
+      "bytes": 182444,
+      "sha256": "f5fc669418af9334204a1d1201ba1eeed8798856badec61cc1764992e67d1265"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstcontroller-1.0-0.dll",
+      "bytes": 74799,
+      "sha256": "b091bdbf253b71bdebebb2132176170e5338538325251055564c934ca17358f1"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstfft-1.0-0.dll",
+      "bytes": 51215,
+      "sha256": "fafacd5547288893e646ad0e12061d81fb0148338f6ff6e133c8bd2867efe9c3"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstgl-1.0-0.dll",
+      "bytes": 515540,
+      "sha256": "b1ea0eb1261d252c2d1b69922e47de42027c7f3500159e1786a02e4e9b2bd6d4"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstnet-1.0-0.dll",
+      "bytes": 122659,
+      "sha256": "d6fd922b0085be367eb0cdd7cd91d12f19337e9cbb22bffdb70fe28df9055574"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstpbutils-1.0-0.dll",
+      "bytes": 319065,
+      "sha256": "95e34772164c9201b4a1c0fbcbaeb3d2ca88e4f1dced7f1b6d67a8117cc0ae39"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstreamer-1.0-0.dll",
+      "bytes": 1475976,
+      "sha256": "6d5a7cb07d226e1c82a607c371f499b0f8216816225b08be116ffc3642951b8c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstriff-1.0-0.dll",
+      "bytes": 66485,
+      "sha256": "7d18094e3a09c470daf13a66752147d9106a9045a1a807f8326420b6674979be"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstrtp-1.0-0.dll",
+      "bytes": 179727,
+      "sha256": "fad034e330cad6e7b0c09170044997728661abf7f2c68d62dbd4332b4ee6d7b5"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstrtsp-1.0-0.dll",
+      "bytes": 191431,
+      "sha256": "fcc1ede8d3279c0508a5867812e6c63c3dc0edd449743a0713cef8d510fc2ee4"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstsdp-1.0-0.dll",
+      "bytes": 156882,
+      "sha256": "36e8dfcdcb01093fc48728ad8adf4112210acb6a14c49ada11a8beb3d6c71b92"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgsttag-1.0-0.dll",
+      "bytes": 311459,
+      "sha256": "ec5207aad6013a71b334bc52db52325c81315b0222c655a80c13f7117a9d0feb"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgstvideo-1.0-0.dll",
+      "bytes": 922746,
+      "sha256": "f1afb0d1ca4937927841006eebf6977355053fd471c727ad71b20f8fd736a71b"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgthread-2.0-0.dll",
+      "bytes": 12482,
+      "sha256": "8e979b8e3bf14a0c60eeeba89f0221717fc97c3593a85e54729c4adcd5b6924c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libgtk-3-0.dll",
+      "bytes": 7159259,
+      "sha256": "c5df1e6dcb722602938510a03a6a13af3be46c651ca4c52ff97c92c777593844"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libharfbuzz-0.dll",
+      "bytes": 1612472,
+      "sha256": "842d73ce2dd9ee506ef68f4d3e9ca29b62c87e34999cd2720505bf3c9d3f575c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libharfbuzz-gobject-0.dll",
+      "bytes": 94276,
+      "sha256": "e833727a9a7c0e834adb52a94f3e269c62f3802da84e59c1e917d4e2f550e0e0"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libharfbuzz-raster-0.dll",
+      "bytes": 124789,
+      "sha256": "1ddcb7746e9f051dea15512e9bbc5957c7714db9ebf84e6d1241c16351d2e8ef"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libharfbuzz-subset-0.dll",
+      "bytes": 2071086,
+      "sha256": "a571caa7834b725e82a04107d6b611ebfa88eeb62639180569ecf45eb7add3be"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libharfbuzz-vector-0.dll",
+      "bytes": 189520,
+      "sha256": "935ad47141e798219a9528998d77090a60a5d50cf8a7b779ef7b24498f43ed4d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libhogweed-7.dll",
+      "bytes": 276571,
+      "sha256": "b48e33181b78d715ba310581f4c72376c959854638bf635e1703e5fc1b783498"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libhwy.dll",
+      "bytes": 87628,
+      "sha256": "9ba0ac7bad82c4c88e9bb8d6ca8c6a83877adc1f71cc48590c65b8d26108a41c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libhwy_contrib.dll",
+      "bytes": 6257398,
+      "sha256": "b332bef74b17d7e6aa5b955e6907d1909ff903e4d036a2eeae5de1057fb1fa4d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libhwy_test.dll",
+      "bytes": 45119,
+      "sha256": "1a3e4d6095fc667e1f653c9d373dead7e2baceaec37184914d66394c0dc2050d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libiconv-2.dll",
+      "bytes": 1141951,
+      "sha256": "94ec68fb8d342b6c91b6b48a8d95092819cdcd006a7166e0b68062f946afd08a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libidn2-0.dll",
+      "bytes": 246525,
+      "sha256": "a054a6bb69aaf4666157f968740412e9697085cbc1e48a78f8dd9622169c5aaf"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libintl-8.dll",
+      "bytes": 298164,
+      "sha256": "0e5a178731e6be6d115442a6ade3df7f03265cd1fc4338f8b6f86a8001cbf582"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjack64.dll",
+      "bytes": 312580,
+      "sha256": "3dd3d4030cd1f7fb5fb075a4afe1a59db54eda1961bf5eefc5e08abbf99b73f0"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjacknet64.dll",
+      "bytes": 137818,
+      "sha256": "5bcb99f9a4062fdec34e11230e6fda2420d7468f198b798e1c807746b1b5fd6e"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjackserver64.dll",
+      "bytes": 598699,
+      "sha256": "c4773061d1d5409c6264f85420e187f4593276b65407733dd846dccc000159ac"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjbig-0.dll",
+      "bytes": 61598,
+      "sha256": "36b6155be36d24a19154a48177a09978ff6c26f48665d8c7bb5057aaace6b91c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjpeg-8.dll",
+      "bytes": 967184,
+      "sha256": "c63acd5a3231725aa96aa35444b74cd8d607a6fbdab1dd18b0e0ada7e39476d4"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjxl.dll",
+      "bytes": 6209591,
+      "sha256": "53bd8cfdf5138cb8f9d96d6459c480b9256d17036f840e59ff2ac2ac03f37685"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjxl_cms.dll",
+      "bytes": 140878,
+      "sha256": "cab882e05bda645fc5b87f2093960a8d6608d40917204b30b173ab132d13c73a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libjxl_threads.dll",
+      "bytes": 26420,
+      "sha256": "a5891f300a1733fe361ce708bee8841eee21b2bd3b7fc1f43510174c54e8bc6a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/liblcms2_fast_float-2.dll",
+      "bytes": 72404,
+      "sha256": "af1ea69faa321706baa64c02ea0f36c1cfa8c136c4fae02e7f4074b670060043"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/liblcms2-2.dll",
+      "bytes": 448202,
+      "sha256": "03314471fadd04cdd63c108472ff85d058903d236a0356c14eda363f0e1ccb65"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libLerc.dll",
+      "bytes": 803103,
+      "sha256": "1ffee78579c25b073267bcac8d0a6045d9bd446e010c7953b569b2629ca8a58a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/liblz4.dll",
+      "bytes": 161286,
+      "sha256": "5e83fd34144fa033c12e22718317ec2123f8a3460903932b0bfddb8aad379cfd"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/liblzma-5.dll",
+      "bytes": 190872,
+      "sha256": "d97a260b8bb4f6affc34ec47249429240068b94bb6f7dc30c4d64daaafb3ac69"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/liblzo2-2.dll",
+      "bytes": 156218,
+      "sha256": "9262476001bb015edb6eacaabfd84592ac5b1080a83acbb4c8e626445b37d136"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libmenuw6.dll",
+      "bytes": 41367,
+      "sha256": "d63e441ff1b68e01535d910b27e8bb2b1ed28991dd9cba6567c9d35ec7b12c13"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libncurses++w6.dll",
+      "bytes": 76259,
+      "sha256": "142e8e8660a5b276bdc95d91bb8d49f9aa849dbac51a0c9a6b84c23c337086cd"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libncursesw6.dll",
+      "bytes": 544946,
+      "sha256": "7152aeef1563fcff04f27b51b9dab747fe0485c673d69bdb994694326c9657f6"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libnettle-9.dll",
+      "bytes": 359138,
+      "sha256": "9b9f8bffca94d3cca7d1afb77d9deb0fa34427eaa05f1832037f46bc9e3dc134"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libnfs-16.dll",
+      "bytes": 360964,
+      "sha256": "fbecc4edfe6ae9631022ddbd6794363c594f06e9774885111b9596f8de2b790a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libnghttp2-14.dll",
+      "bytes": 214379,
+      "sha256": "550b9933ce54833ebb2c0e24b43e1463006c6c62305c471570c6bf18095581bd"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libnghttp3-9.dll",
+      "bytes": 206693,
+      "sha256": "eed257dd6092a2f67a760f3f75103ec27cec929281bb2d7b51afabf21a2cad70"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libngtcp2_crypto_gnutls-8.dll",
+      "bytes": 48507,
+      "sha256": "84dad977e3c10576bc6049ee3a19e8ad4deed020158d7bcf186ae4e5812e6840"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libngtcp2_crypto_ossl-0.dll",
+      "bytes": 54925,
+      "sha256": "e63698046730c9dfcaee49d52298c489ae4c0b28770bcc3ba7f612d35d031dd8"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libngtcp2-16.dll",
+      "bytes": 392518,
+      "sha256": "e77294cc542bfa35a932217ab0130b19cb45f232fb257d8869d967e750e40b31"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libnspr4.dll",
+      "bytes": 334660,
+      "sha256": "69d135eb5e0ae9a871a345af1ef660131c9b8dc1baf46facb5070fa6933ecfc3"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libopus-0.dll",
+      "bytes": 492271,
+      "sha256": "c12f9a671a106c649a5517d28061670aa57c805d242b80764853a7551099498d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/liborc-0.4-0.dll",
+      "bytes": 590497,
+      "sha256": "c61ef2525f47cdddd0c4191cabe08287afaf3f32b1275587aed6c65783561a5d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/liborc-test-0.4-0.dll",
+      "bytes": 68312,
+      "sha256": "ebe7112945ad5ac63fb916e732ca1eef645cec2147efb712acf02186a9126bf0"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libp11-kit-0.dll",
+      "bytes": 1590616,
+      "sha256": "c24fcbd4d67f6f837a1cc29bd37a2980670febfa64b1a424720e5768ff91cfa8"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpanelw6.dll",
+      "bytes": 23692,
+      "sha256": "0c9fe38fffcbfbdfe9fe76c7531a7991472d5d018dbe0c5c25f5d0f705df50fb"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpango-1.0-0.dll",
+      "bytes": 435180,
+      "sha256": "fd92503a3fcab12fcf555cf8a47610f23b203cf888b48b5628629987d68215b8"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpangocairo-1.0-0.dll",
+      "bytes": 82317,
+      "sha256": "0af768e57c0aaf8f1dbafdff21b95a21d9cff7ae5be2e3e5ffa366c9dbf4f5c8"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpangoft2-1.0-0.dll",
+      "bytes": 111100,
+      "sha256": "27620f9c842109690616393b3616c29d5dfda8f8a0a980c0a5e869d4f75be925"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpangowin32-1.0-0.dll",
+      "bytes": 109864,
+      "sha256": "152832e8add3031293fca8152ac8450db9122ee5b20561160e025a078954162d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpcre2-16-0.dll",
+      "bytes": 646599,
+      "sha256": "5c8e23edd85dc6593120746f606eed6c0ddcf682d658422ee0d2d5a754fbca42"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpcre2-32-0.dll",
+      "bytes": 616903,
+      "sha256": "c39c0a1db7ffaeb0677a4098b1dc20884d17520d5a426419e9e4bbadf7ab79b7"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpcre2-8-0.dll",
+      "bytes": 706022,
+      "sha256": "1f609cde2ce432efb7d2b0c7b84a14a6dbfc9622d1ac1a3cbadf51c5b0b4dada"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpcre2-posix-3.dll",
+      "bytes": 43309,
+      "sha256": "1d03f08f6dcd77a51129bedd672c93d82c8297709909d7dd521b74cfc466d5d7"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpixman-1-0.dll",
+      "bytes": 737775,
+      "sha256": "12e693d94829f013e0bd7c042b30998b20e91ece7b6f4d5f075ddbb58b373c92"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libplc4.dll",
+      "bytes": 23619,
+      "sha256": "2ae12cb3572b8c56d2f22e3fdf77fc66f880c7538572c77edc82e2439d071a17"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libplds4.dll",
+      "bytes": 19253,
+      "sha256": "41bef5d6cc7142f64cdd9bd8ec71c5c4cc189864e00fbc69d386f71bfaeef542"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpng16-16.dll",
+      "bytes": 254777,
+      "sha256": "7f425fd2b41d83869bb31bf761b4fb315f11040d55540661f96e582e1ec79a36"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libpsl-5.dll",
+      "bytes": 105846,
+      "sha256": "a531e72de3c64d43fb83cbfb6fa63e5ee982a970292ec51314e29d0acabf1dd5"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/librav1e.dll",
+      "bytes": 3522560,
+      "sha256": "bc549e2178589f371469d1bd23544859ff118e48218eae2bfca7126654988779"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libsamplerate-0.dll",
+      "bytes": 1505256,
+      "sha256": "4f7f9b2ecea84bb8f5b27c8f36e85e8a100663c745ac25e82a512f485b663ac7"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libsasl2-3.dll",
+      "bytes": 166086,
+      "sha256": "01bfc791a308473e8a3c6269e5d9afafe8367c58f26fae6592b5bac81a19bf55"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libsharpyuv-0.dll",
+      "bytes": 48938,
+      "sha256": "d29380c7056383f3e7a80bf9e150f0b8c425c1cf2568d1336e88979ddc2307af"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libslirp-0.dll",
+      "bytes": 214158,
+      "sha256": "4b547f2324ddba5bf5222ea31530b621e8ca7baf4884c5c52059aa88b64af782"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libsnappy.dll",
+      "bytes": 55907,
+      "sha256": "3c802a3e189bc8cd6cf2d16216e4afbacc2a0e3cef82f1a5d469b7fdd8b665d5"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libspice-server-1.dll",
+      "bytes": 1199380,
+      "sha256": "99cc85b6e62377917f7323f0a00455255496bd56a7bee870ec287e5fc3eb8fd3"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libsqlite3-0.dll",
+      "bytes": 1602869,
+      "sha256": "706dc94f86e64a84763d337811a85bd9185c92846015f094193e7275a9517978"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libssh.dll",
+      "bytes": 622845,
+      "sha256": "dbaf4b60ccbcef6aa5d6385d8d1965d4f483999b9ced1d5a2afbf719028b3d1e"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libssh2-1.dll",
+      "bytes": 311537,
+      "sha256": "7c9b4edb678b738b919950492c4a390482fdd644d1276d4728990fdd3c3ea989"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libssl-3-x64.dll",
+      "bytes": 998449,
+      "sha256": "8b71cd694f8edfbddc76674111278db6bcdcde0dcd63b99238420193848e6dbf"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libstdc++-6.dll",
+      "bytes": 2659194,
+      "sha256": "b70223508ddf99b98bacfb9d1484e729dcb9922982137f842e601a969da7a17c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libSvtAv1Enc-4.dll",
+      "bytes": 7566075,
+      "sha256": "34f015c70ac283ba90bf5bbe0fec6e6af0fcbd50762566826405c8ccfade6e75"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libsystre-0.dll",
+      "bytes": 11002,
+      "sha256": "f933efd15c898dd2040e21f15801e3c7dc186f5b2cee353c9747afc9e5b54000"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libtasn1-6.dll",
+      "bytes": 111487,
+      "sha256": "9793128fa5028fe8d8b49407a6ed900a2315444f9f7444a146f0b62f08c1c5bb"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libthai-0.dll",
+      "bytes": 71780,
+      "sha256": "d8d8b87e9089a811e088f6a01da57c19ed54d2b6613bb85697f1958473f63666"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libtiff-6.dll",
+      "bytes": 618616,
+      "sha256": "ce0eb686a9b03a8586d7d1f833fadcbe67ad2f6ff8538c3f431d4edb072f935d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libtiffxx-6.dll",
+      "bytes": 19794,
+      "sha256": "f11ef6f0e1ad73d5a7ed8c8e4ff5cb74da636d24a2b49685a06d93afff005629"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libtre-5.dll",
+      "bytes": 99997,
+      "sha256": "1014afb8649e6eba839748cc0ad5dc542249df831ee483f7a93e465e223f7bae"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libturbojpeg.dll",
+      "bytes": 1346950,
+      "sha256": "b7e3489440dea02724629eeb1fa57a6112f51b471441660c2c53beb2f7e5e7c8"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libunistring-5.dll",
+      "bytes": 2256134,
+      "sha256": "ee39258fa1086269674a8179d3cfaf7c4e380ada14441b5dd9ed53d82d15c4e3"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libusb-1.0.dll",
+      "bytes": 244884,
+      "sha256": "bc18f430b2639c2f63961a51724adb910ac8ed4a045ad2dcfd504e67ea52c460"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libusbredirhost-1.dll",
+      "bytes": 75117,
+      "sha256": "41d933ea075baf0902316e77ae32c7be19a7f5d2516759c10d53bbfe1ac8d193"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libusbredirparser-1.dll",
+      "bytes": 65550,
+      "sha256": "9f5239f5e32a735f1b3ba9cc3307cd827cb29534a27e8a54c6c3b958f6f7aca3"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libvirglrenderer-1.dll",
+      "bytes": 877220,
+      "sha256": "92d4266b479b4eaf91b518d01533d49efe1bee8c00bc515d16b7e34e406c7322"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libwebp-7.dll",
+      "bytes": 746378,
+      "sha256": "8dfe40c4e0abc90ddf18f080898987e01253d099b2b2d6daf7db521e55c00446"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libwebpdecoder-3.dll",
+      "bytes": 445890,
+      "sha256": "aaa6b8262d282fd6f0631b83ce6b1a742ffc485246338dceb32c83817c1e40c0"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libwebpdemux-2.dll",
+      "bytes": 26908,
+      "sha256": "d9ac8b88387cea7ac943c38c7610314d7a41e7d6d86a8a22582ff8b8a6b99c72"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libwebpmux-3.dll",
+      "bytes": 78875,
+      "sha256": "9bd85116a22923d648d6b0ad09f21d08df7bd3d8860b24a5b4a6d4ac788b7340"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libwinpthread-1.dll",
+      "bytes": 64574,
+      "sha256": "76cc52adfcdb8c800813b2ae8da42a908934eb1ee54ce8e9744fc8d703c76ee1"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libyuv.dll",
+      "bytes": 1007634,
+      "sha256": "ecba917cb08e6208bb9c28156f0f5106d5cb2aa91801c5bd868c242c41625ebd"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/libzstd.dll",
+      "bytes": 1217412,
+      "sha256": "48368ab0ca622d0ec12f41ce85d91f22866bf5da92c77a69a06483564c93816c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/nss3.dll",
+      "bytes": 1360183,
+      "sha256": "ed2fff107e686eb7b61563e7d2b1e0a450aef056f932f464a3772da725d5e083"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/nssckbi.dll",
+      "bytes": 475587,
+      "sha256": "503c1969b74a9d652e81180e14ed02ef4f68e7db30eccc67ea209f1861c76657"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/nssutil3.dll",
+      "bytes": 171202,
+      "sha256": "19d74b0af9334f53e17c8a17aa5184673f42121a2a8c126123e208dfa77371f4"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/qemu-img.exe",
+      "bytes": 1966340,
+      "sha256": "b4ef313ad2bd5070e44a5cccb50d8c2529dd68303c44ef8926b4c5a38ca219ff"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/qemu-system-x86_64.exe",
+      "bytes": 25647678,
+      "sha256": "a812b50865ffcc7ddd43f9c33e9bb1ed7b3501c1f847ee99ede8d4b4a4a93742"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/SDL2.dll",
+      "bytes": 2401788,
+      "sha256": "2e44d5bae9a97859eccde14ad4467df14bae7468594bba7fe8eb417f517ce31b"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/SDL2_image.dll",
+      "bytes": 137439,
+      "sha256": "dfdfda9af071d1b8a5ed80732821fe5146ec32a06ead120d3a12d4da5ee13b86"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/smime3.dll",
+      "bytes": 175414,
+      "sha256": "f358e647c781335f2796052637f73476d1c1f446d20885e5e7b53b91f4502246"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/softokn3.dll",
+      "bytes": 386641,
+      "sha256": "dcfa795e548767dc327fc1e58c96b9ea6bbe8392d11904d13f193380a89909bc"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/ssl3.dll",
+      "bytes": 420355,
+      "sha256": "2f20a576a9ff30b81312c9ae7d2b5420cbc6c45387899c7e814d1bd87e2a8322"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/bin/zlib1.dll",
+      "bytes": 127291,
+      "sha256": "11cd91171765cd65f1c3362e3df67e5f5a618a6b88c8cdec899b802eaf1c7b0d"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/bios.bin",
+      "bytes": 131072,
+      "sha256": "3dfd946d0c03ab0e022f84f10c3eb5f1dd507761f73e7d8067511ba35a10f776"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/bios-256k.bin",
+      "bytes": 262144,
+      "sha256": "ae6f6aa973aaccc143f57aa960fb035fd9de4daee4ad0cd713322f8c259e7650"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/edk2-i386-vars.fd",
+      "bytes": 540672,
+      "sha256": "5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/edk2-licenses.txt",
+      "bytes": 42903,
+      "sha256": "1ddeaed2e7d2e9ecb960bdfc1b8ee45387aff70d056d985d145949af3951657c"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/edk2-x86_64-code.fd",
+      "bytes": 3653632,
+      "sha256": "33090cc07675baa5190d9f1e84bf5176b33bcbfa9bacac522961150cdb6dbb2a"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/firmware/60-edk2-x86_64.json",
+      "bytes": 720,
+      "sha256": "eb59f1bd5174056f7ed48f0fa73af42f3feb9307d809e5ac23b0283018bf7aca"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/kvmvapic.bin",
+      "bytes": 9216,
+      "sha256": "cdf057a71b07e3b52b19cbe210bdefa59250d01a9810b960f7fe1f98eed95a27"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/linuxboot_dma.bin",
+      "bytes": 1536,
+      "sha256": "9c49e255340c78fc12e54ed043462bca02fb7fca29b7cfab62ff88a5344b6950"
+    },
+    {
+      "path": "Assets/qemu/ucrt64/share/qemu/vgabios.bin",
+      "bytes": 38912,
+      "sha256": "a7ea86bb06a58ff969fd0942e73b8eae00cb58e4c90bccbd900f6a3a01f54fbb"
+    },
+    {
+      "path": "Support/bundled_runtime_client.ps1",
+      "bytes": 21157,
+      "sha256": "21886cff4a5c0cd0b1a4ba55af82f6c3e1879b4c5e72ed660af11e8d3dbe5e5e"
+    },
+    {
+      "path": "Support/guest_job_runner.py",
+      "bytes": 7321,
+      "sha256": "d756303ad784af7cda3e964f53b261d1c47c9c5fcf1847317294cbb2092825d3"
+    },
+    {
+      "path": "Support/native_analysis_bridge.ps1",
+      "sha256": "2a544cb731e02b2964cf4f42287f6002d51b6032b5d430a6bc058ba847ca0561",
+      "bytes": 30308
+    },
+    {
+      "path": "Support/native_analysis_client.ps1",
+      "sha256": "208463019795272a0460d586ccc5c2c4cd727469c895d95367e9beb0b56e566b",
+      "bytes": 11511
+    },
+    {
+      "path": "Support/native_analysis_worker.ps1",
+      "sha256": "b35768cda86a84a23bb87a10304bdaf8c66ede6bfa43c71307c6206a7352201e",
+      "bytes": 40603
+    },
+    {
+      "path": "Support/native_database_library.ps1",
+      "sha256": "250aed04603b675d5393d69db7916475bc083963a0960b6f1203cd3d3b73e960",
+      "bytes": 18947
+    },
+    {
+      "path": "Support/native_opdetect_launch.ps1",
+      "bytes": 4661,
+      "sha256": "5db45bed9e7efee834d483a201c335b651f9ff4f633600511f625791eac49740"
+    },
+    {
+      "path": "Support/native_operon_guest.py",
+      "bytes": 15634,
+      "sha256": "95f2e4befdfa8147a6d553da3541b67d288c8fb38b3a2173dea646244d7d9983"
+    },
+    {
+      "path": "Support/native_operon_plan.ps1",
+      "bytes": 4043,
+      "sha256": "55a827ef72dcc6912501ee432f6ba390e9b802e1e2265eca9ae235fab351b8ff"
+    },
+    {
+      "path": "Support/native_rseqtu_component.ps1",
+      "bytes": 3394,
+      "sha256": "502c9927855334e1e1edd3ff7a0ca7f0478847f1a1b42ac38bc2b8bc54ebe0ca"
+    },
+    {
+      "path": "Support/native_runtime_bootstrap.ps1",
+      "bytes": 20815,
+      "sha256": "256edd1cfa7155c02f89de54383a6a46a5b65a07fedb2ff76638924a6fa982ac"
+    },
+    {
+      "path": "Support/native_runtime_lease.ps1",
+      "bytes": 1445,
+      "sha256": "154fb3aab6d91e05caaf93e5989b118dc0a7a084a6be17619c344562e8bd5184"
+    },
+    {
+      "path": "Support/operon-reference-contract.json",
+      "bytes": 2866,
+      "sha256": "4f14728eab5b2292b705fa24c9e7c39d4d56ce66d2febef240e18b418d4f2b22"
+    },
+    {
+      "path": "Support/receive_native_results.ps1",
+      "bytes": 4353,
+      "sha256": "bac33cd1c04ca8f4e99f86d55e77358e23ad02cfa7dc0230af238a841302ee79"
+    },
+    {
+      "path": "Support/rseqtu_runtime.py",
+      "bytes": 1393,
+      "sha256": "ea28a1d969fd9e55269cb98add39faea57bc965bcaaef2150f100d9197362623"
+    },
+    {
+      "path": "Support/runtime_cloud_config_template.json",
+      "bytes": 1096,
+      "sha256": "b0ff519900f14879a1a1f84c2b1ca0cacf9c05bebf4266bd563b890f5b2b5ecc"
+    },
+    {
+      "path": "Support/runtime_file_bridge.py",
+      "sha256": "fc7d0f2f393f7f06f75ec7e026d720546b3cfd82d12b435597f333edf2c238bd",
+      "bytes": 14539
+    },
+    {
+      "path": "Support/runtime_job_request_prototype.ps1",
+      "bytes": 3002,
+      "sha256": "f9bcb35052635c59c05ea19502ad531dca52b965568ba6e38174d1f6a1f526a4"
+    },
+    {
+      "path": "Support/runtime_native_host.cs",
+      "bytes": 16002,
+      "sha256": "1845845641face6d8d71102a4d5e6e12b70367de802bf13aaf6fd30befe02f3d"
+    },
+    {
+      "path": "Support/runtime_scope.ps1",
+      "bytes": 26955,
+      "sha256": "dda09de67a207cf5562cc3aa33204382434a2114e745026d51b55da05587eb07"
+    },
+    {
+      "path": "Support/native_reference_context.ps1",
+      "bytes": 10032,
+      "sha256": "2756a6216d7949f35820419a2ab0eb38a9af43a77c9df28b1a0180af64bdeb80"
+    },
+    {
+      "path": "Support/opdetect-pipeline-native.sh",
+      "bytes": 16281,
+      "sha256": "3ba403f993900db299282c3345ebf281d25e79953c7af8195b27d31b2d4c3125"
+    },
+    {
+      "path": "Support/opdetect-private-contract.json",
+      "bytes": 2904,
+      "sha256": "69fce885dc3419ba44d9d01d37b44fd3f0bf12d4444a0f4c2029acb68683d500"
+    },
+    {
+      "path": "Support/opdetect_private_runtime.py",
+      "bytes": 2950,
+      "sha256": "39813361870ddf6fc902b6b4d1f92bd5566c921d275b9a04ba917c13d8980fe9"
+    },
+    {
+      "path": "Assets/opdetect/opdetect-private.zip",
+      "bytes": 4915152,
+      "sha256": "8a29023a86fd9afecbddec955391605469a329adb2bd2509f9c59594c776291f"
+    },
+    {
+      "path": "Assets/opdetect/opdetect-private.manifest.json",
+      "bytes": 2728,
+      "sha256": "e0a5698c4122e9be02002881cf5aba8ed983f1702e6e1fed4627baee799e5a1e"
+    },
+    {
+      "path": "opdetect-source-closure.json",
+      "bytes": 4767,
+      "sha256": "55247986c23108ebe980bf62277ef5dfaf8d0fee294b59f62a76b0f7a8e529c0"
+    },
+    {
+      "path": "Support/qualified_runtime_admission.ps1",
+      "bytes": 5766,
+      "sha256": "2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a"
+    },
+    {
+      "path": "Support/opdetect-release-contract.json",
+      "bytes": 3401,
+      "sha256": "d1f544d23f7ae3e9597ba3ea281001d0ff46153a710314ea48f213a723f9f00a"
+    },
+    {
+      "path": "qualified-execution-profile.json",
+      "bytes": 19921,
+      "sha256": "f4e73a253e67682ff6895a5ba923a88afc67c218128a4830f1a661f885be906f"
+    },
+    {
+      "path": "Support/native_package_maintenance.ps1",
+      "bytes": 9189,
+      "sha256": "e866a9345e23662f20be8a7911f2f5796ce4fe41a691395796f55c407a44ab18"
+    },
+    {
+      "path": "Assets/linux-science/repacking.json",
+      "bytes": 1256,
+      "sha256": "d2ae2945aa546832d676a00feed205108ecacf32bc6893ad6ba7f7e7ca56e506"
+    }
+  ],
+  "native_pathway_gui": {
+    "path": null,
+    "execution_profile": "qualified-execution-profile.json",
+    "validation_history": "historical_gui_validation.native_pathway_gui"
+  },
+  "native_rseqtu_gui": {
+    "path": "Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU GUI.ps1",
+    "execution_profile": "qualified-execution-profile.json",
+    "validation_history": "historical_gui_validation.native_rseqtu_gui",
+    "sha256": "0ecadcc235f75ff7abb5b0b49d85ad3f54c8918b382408e6f70aba651ced99d6"
+  },
+  "native_opdetect_gui": {
+    "path": "Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/opdetect.ps1",
+    "execution_profile": "qualified-execution-profile.json",
+    "validation_history": "historical_gui_validation.native_opdetect_gui",
+    "sha256": "75bdf12745100dbc4ffe7cbc9af4e7563ad74f5d211af4df92eab51e191a6d2b"
+  },
+  "public_distribution_approved": true,
+  "execution_profile": "qualified-native-execution",
+  "execution_profile_sha256": "f4e73a253e67682ff6895a5ba923a88afc67c218128a4830f1a661f885be906f",
+  "release_acceptance_sha256": "0a4930c0825e26f7b9a2be4aea354404f352db4ed43474cbc85cd05077778214",
+  "release_scope_document": "../Documentation/Portable Runtime Guide.html",
+  "historical_gui_validation": {
+    "native_pathway_gui": {
+      "profile": "development-offline-only",
+      "sources": [
+        {
+          "path": "Application/Modules/Scientific Expansion/Backend/scientific_expansion_runner.ps1",
+          "sha256": "427a5666e5eaf3a01d0e7d1c812046537e491c3210a671a97f597e5dc9626bb3",
+          "bytes": 10314
+        },
+        {
+          "path": "Application/Modules/Scientific Expansion/Backend/scientific_gui_common.ps1",
+          "sha256": "7fb29d04ce8523b8b6e369e253e76d170bb2328199f46ad6a2dd4c6b40b2ceb3",
+          "bytes": 54114
+        },
+        {
+          "path": "Application/Modules/GO Enrichment and Pathways/App/pathway_expansion_gui.ps1",
+          "sha256": "991608030171c59d78f925e86275642e720eacd9cf2b19e6927ed0d3fb636642",
+          "bytes": 27038
+        },
+        {
+          "path": "Application/App/rnaseq_gui.ps1",
+          "sha256": "e51212d3b4fa72febeaa7c32d54d6950abd3781fd4cb4827d3f8339113d73887",
+          "bytes": 405521
+        },
+        {
+          "path": "Application/Modules/Shared Downstream Components/App/downstream_gui.ps1",
+          "sha256": "a93d93488f07c1a19ddeeec01bae2c50e9e085a91a143acbcdb2145e73162adb",
+          "bytes": 526420
+        },
+        {
+          "path": "Application/Modules/Co-expression and Networks/App/string_ppi_gui.ps1",
+          "sha256": "f5b28010625887380738cb8df67e9529c0fb77c31855402d39641211499d42cb",
+          "bytes": 29625
+        }
+      ],
+      "visual_acceptance": "UNVERIFIED"
+    },
+    "native_rseqtu_gui": {
+      "profile": "development-qualified-rseqtu",
+      "path": "Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU GUI.ps1",
+      "baseline_sha256": "4f72323d928636876965cc0296baf603482e24f2fc03a4f5de63f516fec44054",
+      "sha256": "44092f16ba83f4be3ae384f7d621fcebc3e50727375c311cabd6ae8734a3175b",
+      "backend_path": "Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU backend.R",
+      "backend_sha256": "755b0d4c90b8cb28415dfd216bf7f15511052e684aea9ee0597f0a46c9aec332",
+      "focused_checks": 14,
+      "gui_revision": "unit99-native-lifecycle-feedback",
+      "additional_lifecycle_checks": 10,
+      "full_caller_check": "PASS_FULL_CALLER_CHECK_ONLY",
+      "full_caller_analysis": "PASS_FULL_CALLER_SYNTHETIC_ANALYSIS",
+      "visual_acceptance": "UNVERIFIED",
+      "release_ready": false
+    },
+    "native_opdetect_gui": {
+      "profile": "qualified-native-release",
+      "path": "Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/opdetect.ps1",
+      "sha256": "75bdf12745100dbc4ffe7cbc9af4e7563ad74f5d211af4df92eab51e191a6d2b",
+      "visual_startup": "PASS_UNIT368_BOUNDED",
+      "source_closure_sha256": "102d8b6f4e9d429ec1a8d82cb8913c5c95543142e45a97ad2d2204000c40dfec",
+      "release_ready": false
+    }
+  },
+  "validation_note": "Execution approval is recorded in the qualified execution profile. Historical GUI acceptance records retain their original scope and are not assertions about new hardware."
+}

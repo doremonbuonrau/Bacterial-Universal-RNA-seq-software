@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__QC_TITLE__ · QC Analysis</title>
+<style>
+:root{--green:#417a4b;--dark:#2d5937;--ink:#243128;--muted:#617066;--border:#cadbd0;--soft:#f5f9f6;--sidebar:330px}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{display:flex;flex-direction:column;background:var(--soft);color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif}
+header{flex:none;display:flex;align-items:baseline;gap:18px;padding:12px 20px;border-bottom:1px solid var(--border);background:#fff}header h1{margin:0;color:var(--dark);font-size:23px}header p{margin:0;color:var(--muted);font-size:13px}
+.workspace{min-height:0;flex:1;display:grid;grid-template-columns:var(--sidebar) 7px minmax(0,1fr);gap:0;padding:8px}
+.sidebar{min-width:0;overflow:auto;padding-right:5px}.control-section{background:#fff;border:1px solid var(--border);border-radius:11px;margin-bottom:12px;overflow:hidden}.control-section>summary{padding:15px 16px;color:var(--dark);font-weight:700;font-size:18px;cursor:pointer;list-style:none;background:#fafcfb;border-bottom:1px solid var(--border)}.control-section>summary::after{content:'▾';float:right;font-size:13px}.control-section:not([open])>summary::after{content:'▸'}.control-body{padding:16px;display:grid;gap:10px}.control-body label{font-weight:600}.control-body select,.control-body input{font:inherit;min-width:0;width:100%;border:1px solid #afc4b5;border-radius:8px;padding:11px 12px;color:var(--ink);background:#fff}.control-body select{min-height:48px}.control-body input{padding:9px 11px}.hint{color:var(--muted);font-size:12px;margin:0}.splitter{cursor:col-resize;touch-action:none;border-left:2px solid #c6d5cb;margin:12px 2px}.splitter:hover,.splitter:focus-visible{border-color:var(--green);outline:none}
+.display-panel{min-width:0;min-height:0;display:flex;flex-direction:column;padding-left:8px}.toolbar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 0 12px}.heading{min-width:0}.heading h2{margin:0;font-size:18px;color:var(--dark);font-weight:650}.heading p{margin:3px 0 0;color:var(--muted);font-size:12px;overflow-wrap:anywhere}.actions{display:flex;flex:none;gap:8px}button{font:inherit;color:var(--ink);background:white;border:1px solid var(--border);border-radius:8px;padding:8px 13px;cursor:pointer}button:hover{border-color:var(--green);background:#edf5ef}button:disabled{opacity:.55;cursor:default}[hidden]{display:none!important}
+#status{flex:none;margin:0 0 8px;color:var(--muted);font-size:13px}#status:empty{display:none}.display{flex:1;min-width:0;min-height:0;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:auto;position:relative}.display>iframe,.display>embed{display:block;width:100%;height:100%;border:0;background:white}.display>.qc-image{display:block;max-width:100%;max-height:100%;object-fit:contain;margin:auto}.markup{padding:20px;min-width:0}.empty{padding:30px;color:var(--muted)}.data-scroll{max-width:100%;overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #e3ebe6;padding:9px 12px;white-space:nowrap}th{position:sticky;top:0;background:#eff6f1;color:var(--dark);font-weight:650}tbody tr:nth-child(even){background:#fafcfb}pre{margin:0;white-space:pre;overflow:auto;font:13px/1.5 Consolas,monospace}.data-note{background:#edf4f8;border-left:3px solid #51798c;padding:10px;margin:0 0 15px;color:#40545e}.markup ul{margin:0;padding-left:24px}.markup li{margin-bottom:10px}
+dialog{color:var(--ink);background:#fff;border:1px solid var(--border);border-radius:12px;padding:22px;width:min(620px,94vw);max-height:90vh;overflow:auto}dialog::backdrop{background:#1d30254d}dialog h2{margin:0 0 18px;color:var(--dark);font-size:21px}.dialog-form{display:grid;gap:12px}.dialog-form label{display:grid;gap:5px;font-weight:600}.dialog-form input,.dialog-form select{font:inherit;border:1px solid #b5cabb;border-radius:7px;padding:9px;width:100%;min-width:0}.export-size{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.primary{background:var(--green);color:#fff}.primary:hover{background:#356a3e;color:#fff}#exportStatus,#codeStatus{color:var(--muted);font-size:13px;margin:12px 0 0}#codeDialog{width:min(1000px,94vw)}#codeText{display:block;width:100%;height:52vh;resize:vertical;white-space:pre;font:12px/1.5 Consolas,monospace;border:1px solid var(--border);border-radius:7px;padding:12px;margin-top:12px;background:#f8fbf9;color:var(--ink)}
+@media print{html,body{height:auto;background:#fff}body>header,.sidebar,.splitter,.toolbar,#status,dialog{display:none!important}.workspace{display:block;padding:0}.display-panel{display:block;padding:0}.display{display:block;border:0;height:auto;overflow:visible}.markup{padding:0}.data-scroll{overflow:visible}th{position:static}}
+@media(max-width:900px){:root{--sidebar:275px}.toolbar{align-items:flex-start}.actions{flex-wrap:wrap;justify-content:flex-end}header{flex-wrap:wrap;gap:2px 16px}}
+@media(max-width:650px){.workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(150px,35vh) minmax(0,1fr);gap:8px}.splitter{display:none}.sidebar{padding-right:0}.display-panel{padding-left:0}.toolbar{padding:4px 0 8px}.actions button{padding:6px 8px;font-size:12px}header{padding:8px 12px}header h1{font-size:20px}}
+</style></head><body>
+<header><h1>QC Analysis</h1><p id="projectMeta"></p></header>
+<div class="workspace">
+ <aside class="sidebar" aria-label="QC display controls">
+  <details class="control-section" open><summary>1. Analysis / visualization</summary><div class="control-body"><label for="analysisSelect">Analysis / visualization</label><select id="analysisSelect"></select></div></details>
+  <details class="control-section" open><summary>2. Sub-plots</summary><div class="control-body">
+   <label for="sourceSelect">Sample / report</label><input id="sourceSearch" type="search" placeholder="Search samples or reports" aria-label="Search samples or reports"><select id="sourceSelect"></select>
+   <label for="subplotSelect">Sub-plot / section</label><select id="subplotSelect" disabled><option value="__full__">Selected source</option></select><p class="hint" id="sourceCount"></p>
+  </div></details>
+  <details class="control-section" id="geneBodyInterpretation"><summary>3. Gene-body QC interpretation</summary><div class="control-body"><p class="hint"><strong>What it shows</strong><br>Read coverage across 100 relative positions along annotated genes, from the 5′ end to the 3′ end.</p><p class="hint"><strong>What to learn</strong><br>Compare sample profiles for uneven coverage or end bias. The curve is descriptive QC; it does not by itself establish RNA degradation or transcript boundaries.</p><p class="hint"><strong>Effect on other results</strong><br>These QC values do not replace the raw count matrix or enter DE, enrichment or module–trait calculations. A QC-curve difference alone does not demonstrate a change in those results; compare their saved tables separately.</p><p class="hint"><strong>Reproducibility</strong><br>Native depth-limited pileup can depend on the order of tied alignments. Exact historical equality requires the original BAM and matching settings; do not assume that a small difference proves or disproves agreement elsewhere.</p></div></details>
+ </aside>
+ <div id="sidebarSplitter" class="splitter" role="separator" tabindex="0" aria-label="Resize controls" aria-orientation="vertical" aria-valuemin="220" aria-valuemax="520" aria-valuenow="330"></div>
+ <main class="display-panel" aria-label="Selected QC data">
+  <div class="toolbar"><div class="heading"><h2 id="displayTitle">QC overview</h2><p id="sourceMeta"></p></div><div class="actions"><button id="fullReport" type="button" hidden>Full report</button><button id="exportButton" type="button">Export</button><button id="codeButton" type="button">Code</button></div></div>
+  <p id="status" role="status" aria-live="polite"></p><div class="display" id="display"><p class="empty">Choose an analysis to display its QC data.</p></div>
+ </main>
+</div>
+<dialog id="exportDialog" aria-labelledby="exportTitle"><h2 id="exportTitle">Export selected view</h2><div class="dialog-form"><label>File name<input id="exportName" value="QC plot"></label><label>Format<select id="exportFormat"></select></label><div class="export-size"><label>Width (mm)<input id="exportWidth" type="number" min="10" max="2000" value="200"></label><label>Height (mm)<input id="exportHeight" type="number" min="10" max="2000" value="120"></label><label>DPI<select id="exportDpi"><option>150</option><option selected>300</option><option>600</option></select></label></div></div><p id="exportStatus" role="status"></p><div class="dialog-actions"><button id="closeExport" type="button">Close</button><button id="saveExport" type="button" class="primary">Export</button></div></dialog>
+<dialog id="codeDialog" aria-labelledby="codeTitle"><h2 id="codeTitle">Code / source for selected view</h2><div class="dialog-form"><label>Source<select id="codeType"></select></label></div><textarea id="codeText" readonly spellcheck="false" aria-label="Selected view code"></textarea><p id="codeStatus" role="status">Viewing code does not run an analysis.</p><div class="dialog-actions"><button id="closeCode" type="button">Close</button><button id="saveCode" type="button">Download code</button><button id="copyCode" type="button" class="primary">Copy code</button></div></dialog>
+<script id="qcPayload" type="application/json">__QC_PAYLOAD__</script>
+<script>
+(()=>{
+'use strict';
+const data=JSON.parse(document.getElementById('qcPayload').textContent),$=id=>document.getElementById(id),stage=$('display');
+let epoch=0,activeSource=null,activeFrame=null,views=[],lastSubview='',objectURL='',plotlySource=null;
+const rememberedSources=new Map();
+$('projectMeta').textContent=`${data.project} · ${data.readType} reads · report generated ${data.created}`;
+$('analysisSelect').replaceChildren(...data.groups.map(group=>new Option(group.label,group.id)));
+async function unpack(encoded){
+ if(!window.DecompressionStream)throw new Error('Open this report in a current browser with gzip decompression support, such as Microsoft Edge or Chrome.');
+ const binary=atob(encoded),bytes=Uint8Array.from(binary,character=>character.charCodeAt(0));
+ return await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+}
+const decode=async encoded=>new TextDecoder().decode(await unpack(encoded));
+function headingText(node){if(!node)return '';const copy=node.cloneNode(true);copy.querySelectorAll('script,style,button,.mqc-status-progress-wrapper,.mqc-section-help').forEach(el=>el.remove());return copy.textContent.replace(/\s+/g,' ').trim().slice(0,150);}
+function discoverViews(doc){
+ const result=[],seen=new Set(),add=(element,label)=>{if(!element||!label||seen.has(element))return;seen.add(element);result.push({id:`native-${result.length}`,label,element});};
+ if(doc.querySelector('.mqc-section')){
+  add(doc.getElementById('general_stats'),'General statistics');
+  doc.querySelectorAll('.mqc-section').forEach(section=>{const heading=section.querySelector('h3,h2');add(section,headingText(heading)||section.id.replace(/^mqc-section-wrapper-/,'').replace(/_/g,' '));});
+ }else if(doc.querySelector('.module h2')){
+  doc.querySelectorAll('.module').forEach(section=>add(section,headingText(section.querySelector('h2'))));
+ }else if(doc.querySelector('.section_title')){
+  doc.querySelectorAll('.section_title,.subsection_title').forEach(title=>{const action=title.getAttribute('onclick')||title.querySelector('[onclick]')?.getAttribute('onclick')||'',id=/showOrHide\(['"]([^'"]+)/.exec(action)?.[1];if(id)add(doc.getElementById(id),headingText(title));});
+ }else{
+  doc.querySelectorAll('section[id]').forEach(section=>add(section,headingText(section.querySelector('h2,h3'))));
+ }
+ return result;
+}
+function resizeNative(){
+ const win=activeFrame?.contentWindow;if(!win)return;
+ try{const selected=views.find(view=>view.id===$('subplotSelect').value)?.element;if(selected&&typeof win.renderPlot==='function'&&win.mqc_plots)selected.querySelectorAll('.not_rendered[id],.not_loaded[id]').forEach(plot=>{if(win.mqc_plots[plot.id])Promise.resolve(win.renderPlot(plot.id)).catch(()=>{});});win.dispatchEvent(new win.Event('resize'));win.dispatchEvent(new win.Event('scroll'));win.document.querySelectorAll('.js-plotly-plot').forEach(plot=>{if(plot.getClientRects().length&&plot._fullLayout)Promise.resolve(win.Plotly?.Plots?.resize(plot)).catch(()=>{});});win.Highcharts?.charts?.forEach(chart=>chart?.reflow());}catch(_error){}
+}
+function focusSubview(){
+ const doc=activeFrame?.contentDocument;if(!doc)return;
+ doc.querySelectorAll('.bra-qc-hidden,.bra-qc-path,.bra-qc-focus').forEach(node=>node.classList.remove('bra-qc-hidden','bra-qc-path','bra-qc-focus'));
+ const chosen=views.find(view=>view.id===$('subplotSelect').value);
+ doc.body.classList.toggle('bra-qc-focused',Boolean(chosen));
+ if(chosen){
+  let branch=chosen.element;branch.classList.add('bra-qc-focus');
+  while(branch.parentElement){
+   const parent=branch.parentElement;
+   [...parent.children].forEach(sibling=>{if(sibling!==branch&&!sibling.matches('script,style,link,template,.modal,.popover,.tooltip,.offcanvas,[role="dialog"]'))sibling.classList.add('bra-qc-hidden');});
+   parent.classList.add('bra-qc-path');if(parent===doc.body)break;branch=parent;
+  }
+  lastSubview=chosen.label;$('displayTitle').textContent=chosen.label;
+ }else{$('displayTitle').textContent=activeSource?.name||'QC report';lastSubview='';}
+ try{activeFrame.contentWindow.scrollTo(0,0);}catch(_error){}
+ requestAnimationFrame(resizeNative);setTimeout(resizeNative,120);setTimeout(resizeNative,450);
+}
+function resetStage(){
+ activeFrame=null;views=[];if(objectURL){URL.revokeObjectURL(objectURL);objectURL='';}
+ stage.replaceChildren();$('fullReport').hidden=true;$('subplotSelect').replaceChildren(new Option('Selected source','__full__'));$('subplotSelect').disabled=true;
+}
+async function nativeDocument(source,text){
+ if(source.needsPlotly&&data.plotly){
+  if(plotlySource===null)plotlySource=await decode(data.plotly);
+  const script='<script>'+plotlySource.replace(/<\/script/gi,'<\\/script')+'<'+ '/script>';
+  text=text.replace(/<script\b[^>]*\bsrc\s*=\s*(["'])https?:\/\/[^"']*plotly[^"']*\1[^>]*>\s*<\/script\s*>/i,()=>script);
+ }
+ const style='<style id="bra-qc-view-style">body{background:#fff!important;margin:0!important}html body .bra-qc-hidden{display:none!important}html body .bra-qc-path{position:static!important;display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;min-height:0!important}html body .bra-qc-focus{display:block!important;max-width:100%!important;padding:15px!important;margin:0!important}.bra-qc-focus img{max-width:100%;height:auto}.bra-qc-focus .plot-wrapper{max-width:100%}body.bra-qc-focused #mqc-toolbox{display:none!important}</style>';
+ return /<head\b[^>]*>/i.test(text)?text.replace(/<head\b[^>]*>/i,opening=>opening+style):style+text;
+}
+async function displaySource(){
+ const current=++epoch,group=data.groups.find(item=>item.id===$('analysisSelect').value),source=group?.sources.find(item=>item.id===$('sourceSelect').value);
+ resetStage();activeSource=source||null;$('status').textContent='';
+ if(!source){stage.innerHTML='<p class="empty">No matching QC source. Clear the search or choose another analysis.</p>';$('displayTitle').textContent='QC data';$('sourceMeta').textContent='';return;}
+ rememberedSources.set(group.id,source.id);$('displayTitle').textContent=source.name;$('sourceMeta').textContent=source.size?`${source.label} · ${source.size}`:group.label;$('status').textContent='Loading selected QC data…';
+ try{
+  const buffer=await unpack(source.body);if(current!==epoch)return;
+  if(source.kind==='html'){
+   const content=await nativeDocument(source,new TextDecoder().decode(buffer));if(current!==epoch)return;
+   const frame=document.createElement('iframe');frame.title=source.name;frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-downloads');frame.style.visibility='hidden';activeFrame=frame;
+   frame.addEventListener('load',()=>{if(current!==epoch)return;try{views=discoverViews(frame.contentDocument);const options=views.map(view=>new Option(view.label,view.id));options.push(new Option('Full report','__full__'));$('subplotSelect').replaceChildren(...options);$('subplotSelect').disabled=!views.length;const prior=views.find(view=>view.label===lastSubview);$('subplotSelect').value=prior?.id||views[0]?.id||'__full__';$('fullReport').hidden=!views.length;focusSubview();frame.style.visibility='';$('status').textContent='';}catch(error){frame.style.visibility='';$('status').textContent='The complete source report is displayed. '+error.message;}},{once:true});
+   frame.srcdoc=content;stage.append(frame);
+  }else if(source.kind==='image'||source.kind==='pdf'){
+   objectURL=URL.createObjectURL(new Blob([buffer],{type:source.mime}));const node=document.createElement(source.kind==='image'?'img':'embed');node.src=objectURL;if(source.kind==='image'){node.alt=source.name;node.className='qc-image';}else{node.type='application/pdf';node.title=source.name;}stage.append(node);$('status').textContent='';
+  }else{const node=document.createElement('div');node.className='markup';node.innerHTML=new TextDecoder().decode(buffer);stage.append(node);$('status').textContent='';}
+ }catch(error){if(current===epoch){$('status').textContent=error.message;stage.innerHTML='<p class="empty">The selected QC view could not be opened.</p>';}}
+}
+function selectSources(){
+ const group=data.groups.find(item=>item.id===$('analysisSelect').value),query=$('sourceSearch').value.trim().toLowerCase(),matches=(group?.sources||[]).filter(source=>source.label.toLowerCase().includes(query)),previous=rememberedSources.get(group?.id);
+ $('sourceSelect').replaceChildren(...matches.map(source=>new Option(source.label,source.id)));$('sourceSelect').disabled=!matches.length;if(matches.some(source=>source.id===previous))$('sourceSelect').value=previous;
+ $('sourceCount').textContent=`${matches.length} of ${group?.sources.length||0} reports / data files`;displaySource();
+}
+$('analysisSelect').addEventListener('change',()=>{$('sourceSearch').value='';selectSources();});$('sourceSelect').addEventListener('change',displaySource);$('sourceSearch').addEventListener('input',selectSources);$('subplotSelect').addEventListener('change',focusSubview);$('fullReport').addEventListener('click',()=>{$('subplotSelect').value='__full__';focusSubview();});
+  function dataUriBlob(uri,forcedType){const comma=uri.indexOf(',');if(comma<0)throw new Error('Invalid image data returned by Plotly.');const meta=uri.slice(5,comma),payload=uri.slice(comma+1),base64=/;base64/i.test(meta),mime=forcedType||meta.split(';')[0]||'application/octet-stream';let bytes;if(base64){const raw=atob(payload);bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);}else{const raw=decodeURIComponent(payload);bytes=new TextEncoder().encode(raw);}return new Blob([bytes],{type:mime});}
+  function byteJoin(parts){const total=parts.reduce((sum,part)=>sum+part.length,0),out=new Uint8Array(total);let offset=0;for(const part of parts){out.set(part,offset);offset+=part.length;}return out;}
+  function textBytes(value){return new TextEncoder().encode(String(value));}
+  async function pdfBlobFromJpegUri(uri,pixelWidth,pixelHeight,pageWidthMm=297,pageHeightMm=210){const jpeg=new Uint8Array(await dataUriBlob(uri,'image/jpeg').arrayBuffer()),pageWidth=Math.max(72,(Number(pageWidthMm)||297)*72/25.4),pageHeight=Math.max(72,(Number(pageHeightMm)||210)*72/25.4),scale=Math.min(pageWidth/pixelWidth,pageHeight/pixelHeight),drawWidth=pixelWidth*scale,drawHeight=pixelHeight*scale,x=(pageWidth-drawWidth)/2,y=(pageHeight-drawHeight)/2,content=`q\n${drawWidth.toFixed(3)} 0 0 ${drawHeight.toFixed(3)} ${x.toFixed(3)} ${y.toFixed(3)} cm\n/Im0 Do\nQ\n`,objects=[textBytes('<< /Type /Catalog /Pages 2 0 R >>'),textBytes('<< /Type /Pages /Kids [3 0 R] /Count 1 >>'),textBytes(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pageWidth.toFixed(3)} ${pageHeight.toFixed(3)}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>`),byteJoin([textBytes(`<< /Type /XObject /Subtype /Image /Width ${pixelWidth} /Height ${pixelHeight} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpeg.length} >>\nstream\n`),jpeg,textBytes('\nendstream')]),textBytes(`<< /Length ${textBytes(content).length} >>\nstream\n${content}endstream`)];const header=textBytes('%PDF-1.4\n'),parts=[header],offsets=[0];let cursor=header.length;objects.forEach((body,index)=>{offsets.push(cursor);const object=byteJoin([textBytes(`${index+1} 0 obj\n`),body,textBytes('\nendobj\n')]);parts.push(object);cursor+=object.length;});const xref=cursor,rows=offsets.slice(1).map(offset=>String(offset).padStart(10,'0')+' 00000 n \n').join(''),tail=textBytes(`xref\n0 ${objects.length+1}\n0000000000 65535 f \n${rows}trailer\n<< /Size ${objects.length+1} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);parts.push(tail);return new Blob(parts,{type:'application/pdf'});}
+  function tiffBlobFromImageData(imageData,width,height,dpi){const pixelBytes=width*height*3,entryCount=13,ifdOffset=8,ifdBytes=2+entryCount*12+4;let cursor=ifdOffset+ifdBytes;const bitsOffset=cursor;cursor+=6;if(cursor%2)cursor++;const xResOffset=cursor;cursor+=8;const yResOffset=cursor;cursor+=8;const pixelsOffset=cursor;const buffer=new ArrayBuffer(pixelsOffset+pixelBytes),view=new DataView(buffer);view.setUint8(0,0x49);view.setUint8(1,0x49);view.setUint16(2,42,true);view.setUint32(4,ifdOffset,true);view.setUint16(ifdOffset,entryCount,true);let pos=ifdOffset+2;const entry=(tag,type,count,value)=>{view.setUint16(pos,tag,true);view.setUint16(pos+2,type,true);view.setUint32(pos+4,count,true);if(type===3&&count===1){view.setUint16(pos+8,value,true);view.setUint16(pos+10,0,true);}else view.setUint32(pos+8,value,true);pos+=12;};entry(256,4,1,width);entry(257,4,1,height);entry(258,3,3,bitsOffset);entry(259,3,1,1);entry(262,3,1,2);entry(273,4,1,pixelsOffset);entry(277,3,1,3);entry(278,4,1,height);entry(279,4,1,pixelBytes);entry(282,5,1,xResOffset);entry(283,5,1,yResOffset);entry(284,3,1,1);entry(296,3,1,2);view.setUint32(pos,0,true);view.setUint16(bitsOffset,8,true);view.setUint16(bitsOffset+2,8,true);view.setUint16(bitsOffset+4,8,true);const resolution=Math.max(72,Math.min(2400,Math.round(Number(dpi)||600)));view.setUint32(xResOffset,resolution,true);view.setUint32(xResOffset+4,1,true);view.setUint32(yResOffset,resolution,true);view.setUint32(yResOffset+4,1,true);const source=imageData.data,target=new Uint8Array(buffer,pixelsOffset,pixelBytes);for(let src=0,dst=0;src<source.length;src+=4){target[dst++]=source[src];target[dst++]=source[src+1];target[dst++]=source[src+2];}return new Blob([buffer],{type:'image/tiff'});}
+function selectedScope(){return activeFrame?(views.find(view=>view.id===$('subplotSelect').value)?.element||activeFrame.contentDocument?.body):stage;}
+function visibleNode(node){return node&&node.getClientRects().length>0;}
+function selectedPlot(){return [...(selectedScope()?.querySelectorAll('.js-plotly-plot')||[])].find(plot=>visibleNode(plot)&&plot._fullLayout&&plot.data?.length);}
+function selectedImage(){return [...(selectedScope()?.querySelectorAll('img')||[])].find(image=>visibleNode(image)&&image.naturalWidth>80&&image.naturalHeight>40);}
+function selectedTable(){return [...(selectedScope()?.querySelectorAll('table')||[])].find(visibleNode);}
+function tableText(delimiter='\t'){
+ const table=selectedTable();if(!table)return '';
+ const quote=value=>{value=value.replace(/\s+/g,' ').trim();return value.includes(delimiter)||/["\r\n]/.test(value)?'"'+value.replace(/"/g,'""')+'"':value;};
+ return [...table.rows].filter(visibleNode).map(row=>[...row.cells].filter(visibleNode).map(cell=>quote(cell.textContent)).join(delimiter)).join('\r\n');
+}
+function cleanName(value){return String(value||'QC view').replace(/[<>:"/\\|?*\x00-\x1f]/g,'-').replace(/\.(png|jpe?g|webp|tiff?|svg|pdf|html?|csv|tsv|json|js)$/i,'').trim()||'QC view';}
+function saveBlob(blob,name){const url=URL.createObjectURL(blob),anchor=document.createElement('a');anchor.href=url;anchor.download=name;anchor.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}
+const escapeXml=value=>String(value).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+async function imageDataUri(image){const blob=await (await fetch(image.currentSrc||image.src)).blob();return await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(blob);});}
+async function svgForView(widthMm,heightMm){
+ const plot=selectedPlot(),image=selectedImage();let svg;
+ if(plot&&activeFrame?.contentWindow?.Plotly){const uri=await activeFrame.contentWindow.Plotly.toImage(plot,{format:'svg',width:plot._fullLayout.width,height:plot._fullLayout.height});svg=await (await fetch(uri)).text();}
+ else if(image){
+  if(activeSource.kind==='image'&&activeSource.mime==='image/svg+xml')svg=await decode(activeSource.body);
+  else{const uri=await imageDataUri(image);svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${image.naturalWidth}" height="${image.naturalHeight}" viewBox="0 0 ${image.naturalWidth} ${image.naturalHeight}"><image width="100%" height="100%" href="${escapeXml(uri)}"/></svg>`;}
+ }else throw new Error('Choose an individual plot or image for image export. Tables can be exported as CSV, TSV, HTML or PDF.');
+ const doc=new DOMParser().parseFromString(svg,'image/svg+xml'),root=doc.documentElement;if(root.tagName.toLowerCase()!=='svg')throw new Error('The source image is not a valid SVG.');
+ root.setAttribute('width',`${widthMm}mm`);root.setAttribute('height',`${heightMm}mm`);return new XMLSerializer().serializeToString(root);
+}
+async function rasterCanvas(svg,width,height){
+ const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
+ try{const image=new Image();image.src=url;await image.decode();const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;const context=canvas.getContext('2d',{alpha:false,willReadFrequently:true});if(!context)throw new Error('The browser could not allocate the export image.');context.fillStyle='#fff';context.fillRect(0,0,width,height);context.drawImage(image,0,0,width,height);return canvas;}finally{URL.revokeObjectURL(url);}
+}
+async function viewHtml(){
+ if(activeFrame)return '<!doctype html>\n'+activeFrame.contentDocument.documentElement.outerHTML;
+ let body=stage.innerHTML;const image=selectedImage();if(image)body=`<img style="max-width:100%" src="${escapeXml(await imageDataUri(image))}" alt="${escapeXml(activeSource.name)}">`;
+ else if(activeSource.kind==='pdf'){const bytes=await unpack(activeSource.body),uri=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(new Blob([bytes],{type:'application/pdf'}));});body=`<embed type="application/pdf" style="width:100%;height:95vh" src="${escapeXml(uri)}">`;}
+ return '<!doctype html><meta charset="utf-8"><title>'+escapeXml($('displayTitle').textContent)+'</title><style>body{font:15px Segoe UI,Arial;margin:24px;color:#243128}table{border-collapse:collapse}th,td{padding:8px 12px;text-align:left;border-bottom:1px solid #dce6df}th{background:#edf5ef}pre{white-space:pre-wrap}img{max-width:100%}</style>'+body;
+}
+function exportSize(){
+ const width=Number($('exportWidth').value),height=Number($('exportHeight').value),dpi=Number($('exportDpi').value);
+ if(!Number.isFinite(width)||!Number.isFinite(height)||width<10||height<10||width>2000||height>2000)throw new Error('Enter a width and height from 10 to 2000 mm.');
+ if(![150,300,600].includes(dpi))throw new Error('Choose a supported DPI.');
+ if($('exportFormat').value==='pdf'&&(width<25.4||height<25.4))throw new Error('PDF page dimensions must be at least 25.4 mm. Increase the dimensions or choose SVG.');
+ const pixels={width:Math.round(width/25.4*dpi),height:Math.round(height/25.4*dpi)};
+ return {width,height,dpi,pixels};
+}
+function updateExportControls(){const format=$('exportFormat').value,visual=Boolean(selectedPlot()||selectedImage());document.querySelector('.export-size').hidden=!visual||['source','html','csv','tsv'].includes(format);$('exportStatus').textContent=format==='svg'&&!selectedPlot()&&activeSource?.mime!=='image/svg+xml'?'SVG retains this raster image as an embedded image.':'';}
+$('exportButton').addEventListener('click',()=>{
+ if(!activeSource)return;resizeNative();const plot=selectedPlot(),image=selectedImage(),visual=Boolean(plot||image),table=selectedTable(),formats=[];
+ if(visual)formats.push(['svg',plot||activeSource.mime==='image/svg+xml'?'SVG':'SVG (embedded image)'],['png','PNG'],['jpeg','JPEG'],['webp','WebP'],['tiff','TIFF']);
+ if(table)formats.push(['csv','CSV · displayed table'],['tsv','TSV · displayed table']);
+ formats.push(['pdf',visual?'PDF':'PDF / print'],['html','HTML · selected view']);
+ if(activeSource.download||activeSource.kind!=='markup')formats.push(['source',activeSource.preview?'Original file preview':'Original source file']);
+ $('exportFormat').replaceChildren(...formats.map(([value,label])=>new Option(label,value)));const title=cleanName($('displayTitle').textContent),sample=cleanName(activeSource.name);$('exportName').value=sample===title?title:sample+' - '+title;
+ const ratio=plot?plot._fullLayout.width/plot._fullLayout.height:image?image.naturalWidth/image.naturalHeight:1.5;$('exportHeight').value=Math.max(10,Math.round(Number($('exportWidth').value)/ratio));updateExportControls();$('exportDialog').showModal();
+});
+$('exportFormat').addEventListener('change',updateExportControls);$('closeExport').addEventListener('click',()=>$('exportDialog').close());
+$('saveExport').addEventListener('click',async()=>{
+ const button=$('saveExport'),format=$('exportFormat').value,source=activeSource;if(!source)return;button.disabled=true;$('exportStatus').textContent='Preparing export…';
+ try{
+  const name=cleanName($('exportName').value);
+  if(format==='source'){saveBlob(new Blob([await unpack(source.download||source.body)],{type:source.mime||'text/plain'}),(source.preview?'Preview - ':'')+source.name);}
+  else if(format==='pdf'&&source.kind==='pdf'){saveBlob(new Blob([await unpack(source.body)],{type:'application/pdf'}),name+'.pdf');}
+  else if(format==='csv'||format==='tsv'){saveBlob(new Blob(['\ufeff',tableText(format==='csv'?',':'\t')],{type:'text/plain;charset=utf-8'}),name+'.'+format);}
+  else if(format==='html'){saveBlob(new Blob([await viewHtml()],{type:'text/html;charset=utf-8'}),name+'.html');}
+  else if(format==='pdf'&&!selectedPlot()&&!selectedImage()){$('exportDialog').close();(activeFrame?.contentWindow||window).print();return;}
+  else{
+   const size=exportSize();
+   if(format!=='svg'&&(size.pixels.width>16000||size.pixels.height>16000||size.pixels.width*size.pixels.height>64000000))throw new Error('This image exceeds the browser export limit. Reduce the size/DPI or choose SVG.');
+   const svg=await svgForView(size.width,size.height);
+   if(format==='svg')saveBlob(new Blob([svg],{type:'image/svg+xml'}),name+'.svg');
+   else{
+    const canvas=await rasterCanvas(svg,size.pixels.width,size.pixels.height);let blob;
+    if(format==='tiff')blob=tiffBlobFromImageData(canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height),canvas.width,canvas.height,size.dpi);
+    else if(format==='pdf')blob=await pdfBlobFromJpegUri(canvas.toDataURL('image/jpeg',1),canvas.width,canvas.height,size.width,size.height);
+    else blob=await new Promise((resolve,reject)=>canvas.toBlob(value=>value?resolve(value):reject(new Error('The browser could not encode this image.')),'image/'+format,1));
+    saveBlob(blob,name+'.'+(format==='jpeg'?'jpg':format));
+   }
+  }
+  $('exportStatus').textContent='Export ready.';
+ }catch(error){$('exportStatus').textContent=error.message;}finally{button.disabled=false;}
+});
+function plotDefinition(){const plot=selectedPlot();if(!plot)return null;return {data:plot.data,layout:plot.layout};}
+function jsonCode(value){return JSON.stringify(value,(_key,item)=>ArrayBuffer.isView(item)?Array.from(item):item,2);}
+let codeEpoch=0;
+async function updateCode(){
+ const current=++codeEpoch;try{
+  const type=$('codeType').value;let text='';
+  if(type==='javascript'){const definition=plotDefinition();text='// Render the retained QC plot; this does not run QC analysis.\nconst figure = '+jsonCode(definition)+';\nPlotly.newPlot("plot", figure.data, figure.layout, {responsive:true});\n';}
+  else if(type==='json')text=jsonCode(plotDefinition());
+  else if(type==='table')text=tableText();
+  else if(type==='html')text=await viewHtml();
+  else if(type==='source')text=await decode(activeSource.download||activeSource.body);
+  if(current===codeEpoch){$('codeText').value=text;$('codeStatus').textContent='Code/source for the displayed view. Viewing or copying it does not run an analysis.';}
+ }catch(error){if(current===codeEpoch){$('codeText').value='';$('codeStatus').textContent=error.message;}}
+}
+$('codeButton').addEventListener('click',()=>{
+ if(!activeSource)return;const types=[];if(selectedPlot())types.push(['javascript','Plot JavaScript'],['json','Plot data and layout (JSON)']);if(selectedTable())types.push(['table','Displayed table (TSV)']);types.push(['html','Selected view HTML']);if(activeSource.kind==='html'||activeSource.mime==='image/svg+xml'||activeSource.download)types.push(['source','Original source / data']);$('codeType').replaceChildren(...types.map(([value,label])=>new Option(label,value)));$('codeDialog').showModal();updateCode();
+});
+$('codeType').addEventListener('change',updateCode);$('closeCode').addEventListener('click',()=>$('codeDialog').close());
+$('copyCode').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('codeText').value);}catch(_error){$('codeText').focus();$('codeText').select();document.execCommand('copy');}$('codeStatus').textContent='Code copied.';});
+$('saveCode').addEventListener('click',()=>{const suffix={javascript:'js',json:'json',table:'tsv',html:'html',source:activeSource?.name.split('.').pop()||'txt'}[$('codeType').value];saveBlob(new Blob([$('codeText').value],{type:'text/plain;charset=utf-8'}),cleanName($('displayTitle').textContent)+' code.'+suffix);});
+
+const splitter=$('sidebarSplitter');let dragging=false;
+function sidebarWidth(width){width=Math.max(220,Math.min(520,width));document.documentElement.style.setProperty('--sidebar',width+'px');splitter.setAttribute('aria-valuenow',Math.round(width));requestAnimationFrame(resizeNative);}
+splitter.addEventListener('pointerdown',event=>{dragging=true;splitter.setPointerCapture(event.pointerId);event.preventDefault();});splitter.addEventListener('pointermove',event=>{if(dragging)sidebarWidth(event.clientX-document.querySelector('.workspace').getBoundingClientRect().left);});splitter.addEventListener('pointerup',()=>{dragging=false;});splitter.addEventListener('pointercancel',()=>{dragging=false;});splitter.addEventListener('dblclick',()=>sidebarWidth(330));splitter.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home'].includes(event.key))return;event.preventDefault();sidebarWidth(event.key==='Home'?330:Number(splitter.getAttribute('aria-valuenow'))+(event.key==='ArrowRight'?10:-10));});window.addEventListener('resize',resizeNative);
+selectSources();
+})();
+</script></body></html>

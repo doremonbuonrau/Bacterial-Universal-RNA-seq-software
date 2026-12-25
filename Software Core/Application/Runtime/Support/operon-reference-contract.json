@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "reference": "Actual Polished reference and matched rSeqTU source,2026-10-15",
+  "rseqtu": {
+    "r_version": "4.4.3",
+    "package_versions": {
+      "reshape2": "1.4.5",
+      "Rsubread": "2.20.0",
+      "remotes": "2.5.0",
+      "caret": "7.0.1",
+      "Gviz": "1.50.0",
+      "dbplyr": "2.5.2",
+      "Biostrings": "2.74.1",
+      "BiocGenerics": "0.52.0",
+      "BiocManager": "1.30.27",
+      "openxlsx": "4.2.8.1",
+      "IRanges": "2.40.1",
+      "kernlab": "0.9.33",
+      "e1071": "1.7.17",
+      "seqinr": "4.2.36",
+      "data.table": "1.18.2.1",
+      "GenomicRanges": "1.58.0",
+      "gridBase": "0.4.7",
+      "randomForest": "4.7.1.2",
+      "ggplot2": "4.0.3",
+      "ShortRead": "1.64.0",
+      "QuasR": "1.46.0",
+      "mlbench": "2.1.8",
+      "Rsamtools": "2.22.0",
+      "rSeqTU": "0.1.0",
+      "plyr": "1.8.9",
+      "httr2": "1.2.2"
+    },
+    "function_sha256": {
+      "GenerateFinalTUTable": "ab17a952cc4e5134221f277478ff1753c8b3d10333c51d7dadce73653d780279",
+      "GenerateOneSimulatedTU": "3afeb1489413d277456aa0c39c4656f905b28e6677d7df31f8a809e90b39fe00",
+      "FoldChange": "c449ec5ee214bf5fc4dfcca80bfdcf761a68e7296e6e6e2a9d3329ea8cb5d3eb",
+      "getIntergenicInfo": "8d14c2ffb5c1e304d9bf55cf480b23cbd88515021dc38ffc9d4adbc7e0a4594d",
+      "GetTheLengthOfLongestGap": "75c1b21172d21eefe042ea7316d2954bc0db3b5858804b627784e53e423fbd04",
+      "generate_GTF_training": "6c5809015800676aec81f97afb09fa9354073d7c12230cbc8be8f3b045b57216",
+      "TU_SVM": "994a07d5708febdea79177fab1d965a62838671f7dfce58ec63c7bd3a072682f",
+      "GetRegionExp": "13e2f029a69bdffe3301cb81fc8f64e45c0aa234eb59837ff0e3401ed0ece2ba",
+      "gen_NA": "9ad977436f8f3ed6c70d08ec4abd1546920bd0544e3ba15116a13c97b4514ee0",
+      "GenerateOneTargetTU": "9718e0aded20badf16c2dae974d3d07d80d3c9eac8780824ad8a22eae10b22e1",
+      "GetRegionGap": "07f4ecab68fe6ecc3464c62fdfaca81b3c9d818a5ec72b960b54df89b194ac85",
+      "gen_cTU_data": "caffbe4a51f6374dfbb7f580d95827667ab75202c27e1fb4bc37e6a99c14a6b3",
+      "GenerateIGList": "dc11a5cdfc946f2cf6268c698d6e869e8bc45072c736a8951c8f5a862d7663e3",
+      "NewStartEnd": "1ca74f037d5350992200b1b18b35f6de77da3270486425c4ee2ae4d1d632a2cc",
+      "GetRegionExp_FinalTable": "331faa587fbec3c11b2c610cedb60ae481bdc45dac11516dfad7b66a0af738a6",
+      "GetRegionExpRemovePositionBias": "9b812c8f9b3084d629b09c28112c7a9736698d7b149a98ee76c525ec1374faf0",
+      "GetGapPercentageofIntergenicRegionOverATU": "f09f7882c97f3591f5e815d51d8d3f2703a249dee6f49fecf176d537d67d6af1"
+    }
+  },
+  "opdetect": {
+    "package_versions": {
+      "keras": "3.9.0",
+      "pandas": "2.1.0",
+      "scikit-learn": "1.4.2",
+      "scipy": "1.11.2",
+      "numpy": "1.26.4",
+      "tensorflow": "2.19.0"
+    },
+    "model_redistribution_qualified": false
+  }
+}

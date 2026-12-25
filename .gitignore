@@ -1,0 +1,9 @@
+User Data/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+.bra-work-*/
+Software Core/Application/Runtime/Assets/
+*.zip.0??
+*.joining-*

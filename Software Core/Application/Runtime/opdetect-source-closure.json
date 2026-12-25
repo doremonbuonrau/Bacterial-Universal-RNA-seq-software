@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "development_only": false,
+  "redistribution_approved": true,
+  "runtime_id": "v30.0-portable",
+  "files": [
+    {
+      "name": "bundled_runtime_client.ps1",
+      "bytes": 21157,
+      "sha256": "21886cff4a5c0cd0b1a4ba55af82f6c3e1879b4c5e72ed660af11e8d3dbe5e5e"
+    },
+    {
+      "name": "guest_job_runner.py",
+      "bytes": 7321,
+      "sha256": "d756303ad784af7cda3e964f53b261d1c47c9c5fcf1847317294cbb2092825d3"
+    },
+    {
+      "name": "native_analysis_bridge.ps1",
+      "bytes": 30308,
+      "sha256": "2a544cb731e02b2964cf4f42287f6002d51b6032b5d430a6bc058ba847ca0561"
+    },
+    {
+      "name": "native_analysis_client.ps1",
+      "bytes": 11511,
+      "sha256": "208463019795272a0460d586ccc5c2c4cd727469c895d95367e9beb0b56e566b"
+    },
+    {
+      "name": "native_analysis_worker.ps1",
+      "bytes": 40603,
+      "sha256": "b35768cda86a84a23bb87a10304bdaf8c66ede6bfa43c71307c6206a7352201e"
+    },
+    {
+      "name": "native_database_library.ps1",
+      "bytes": 18947,
+      "sha256": "250aed04603b675d5393d69db7916475bc083963a0960b6f1203cd3d3b73e960"
+    },
+    {
+      "name": "native_opdetect_launch.ps1",
+      "bytes": 4661,
+      "sha256": "5db45bed9e7efee834d483a201c335b651f9ff4f633600511f625791eac49740"
+    },
+    {
+      "name": "native_operon_guest.py",
+      "bytes": 15634,
+      "sha256": "95f2e4befdfa8147a6d553da3541b67d288c8fb38b3a2173dea646244d7d9983"
+    },
+    {
+      "name": "native_operon_plan.ps1",
+      "bytes": 4043,
+      "sha256": "55a827ef72dcc6912501ee432f6ba390e9b802e1e2265eca9ae235fab351b8ff"
+    },
+    {
+      "name": "native_package_maintenance.ps1",
+      "bytes": 9189,
+      "sha256": "e866a9345e23662f20be8a7911f2f5796ce4fe41a691395796f55c407a44ab18"
+    },
+    {
+      "name": "native_reference_context.ps1",
+      "bytes": 10032,
+      "sha256": "2756a6216d7949f35820419a2ab0eb38a9af43a77c9df28b1a0180af64bdeb80"
+    },
+    {
+      "name": "native_rseqtu_component.ps1",
+      "bytes": 3394,
+      "sha256": "502c9927855334e1e1edd3ff7a0ca7f0478847f1a1b42ac38bc2b8bc54ebe0ca"
+    },
+    {
+      "name": "native_runtime_bootstrap.ps1",
+      "bytes": 20815,
+      "sha256": "256edd1cfa7155c02f89de54383a6a46a5b65a07fedb2ff76638924a6fa982ac"
+    },
+    {
+      "name": "native_runtime_lease.ps1",
+      "bytes": 1445,
+      "sha256": "154fb3aab6d91e05caaf93e5989b118dc0a7a084a6be17619c344562e8bd5184"
+    },
+    {
+      "name": "opdetect-pipeline-native.sh",
+      "bytes": 16281,
+      "sha256": "3ba403f993900db299282c3345ebf281d25e79953c7af8195b27d31b2d4c3125"
+    },
+    {
+      "name": "opdetect-private-contract.json",
+      "bytes": 2904,
+      "sha256": "69fce885dc3419ba44d9d01d37b44fd3f0bf12d4444a0f4c2029acb68683d500"
+    },
+    {
+      "name": "opdetect-release-contract.json",
+      "bytes": 3401,
+      "sha256": "d1f544d23f7ae3e9597ba3ea281001d0ff46153a710314ea48f213a723f9f00a"
+    },
+    {
+      "name": "opdetect_private_runtime.py",
+      "bytes": 2950,
+      "sha256": "39813361870ddf6fc902b6b4d1f92bd5566c921d275b9a04ba917c13d8980fe9"
+    },
+    {
+      "name": "operon-reference-contract.json",
+      "bytes": 2866,
+      "sha256": "4f14728eab5b2292b705fa24c9e7c39d4d56ce66d2febef240e18b418d4f2b22"
+    },
+    {
+      "name": "receive_native_results.ps1",
+      "bytes": 4353,
+      "sha256": "bac33cd1c04ca8f4e99f86d55e77358e23ad02cfa7dc0230af238a841302ee79"
+    },
+    {
+      "name": "rseqtu_runtime.py",
+      "bytes": 1393,
+      "sha256": "ea28a1d969fd9e55269cb98add39faea57bc965bcaaef2150f100d9197362623"
+    },
+    {
+      "name": "runtime_cloud_config_template.json",
+      "bytes": 1096,
+      "sha256": "b0ff519900f14879a1a1f84c2b1ca0cacf9c05bebf4266bd563b890f5b2b5ecc"
+    },
+    {
+      "name": "runtime_file_bridge.py",
+      "bytes": 14539,
+      "sha256": "fc7d0f2f393f7f06f75ec7e026d720546b3cfd82d12b435597f333edf2c238bd"
+    },
+    {
+      "name": "runtime_job_request_prototype.ps1",
+      "bytes": 3002,
+      "sha256": "f9bcb35052635c59c05ea19502ad531dca52b965568ba6e38174d1f6a1f526a4"
+    },
+    {
+      "name": "runtime_native_host.cs",
+      "bytes": 16002,
+      "sha256": "1845845641face6d8d71102a4d5e6e12b70367de802bf13aaf6fd30befe02f3d"
+    },
+    {
+      "name": "runtime_scope.ps1",
+      "bytes": 26955,
+      "sha256": "dda09de67a207cf5562cc3aa33204382434a2114e745026d51b55da05587eb07"
+    },
+    {
+      "name": "qualified_runtime_admission.ps1",
+      "bytes": 5766,
+      "sha256": "2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a"
+    }
+  ],
+  "execution_approved": true,
+  "release_acceptance_sha256": "0a4930c0825e26f7b9a2be4aea354404f352db4ed43474cbc85cd05077778214"
+}

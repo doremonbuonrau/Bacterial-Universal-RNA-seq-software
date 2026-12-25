@@ -1,0 +1,7 @@
+##gff-version 3
+synthetic_unit87	fixture	CDS	201	500	.	+	0	ID=FAKE_1;locus_tag=FAKE_1
+synthetic_unit87	fixture	CDS	601	900	.	+	0	ID=FAKE_2;locus_tag=FAKE_2
+synthetic_unit87	fixture	CDS	1001	1300	.	+	0	ID=FAKE_3;locus_tag=FAKE_3
+synthetic_unit87	fixture	CDS	1801	2100	.	-	0	ID=FAKE_4;locus_tag=FAKE_4
+synthetic_unit87	fixture	CDS	2201	2500	.	-	0	ID=FAKE_5;locus_tag=FAKE_5
+synthetic_unit87	fixture	CDS	2601	2900	.	-	0	ID=FAKE_6;locus_tag=FAKE_6

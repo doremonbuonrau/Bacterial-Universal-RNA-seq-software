@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "provider": "STRING",
+  "release": "12.5",
+  "filename": "STRING-12.5-species.txt",
+  "sha256": "4bb4c99c14db8d695decadf3b403a5b87ac490b468a842cbc54ec2e412400fec",
+  "bytes": 1023159,
+  "downloaded_utc": "2026-11-29T15:38:53.2923079Z",
+  "source_url": "https://stringdb-downloads.org/download/species.v12.5.txt",
+  "bacterial_organisms": 10756,
+  "label_format": "Species [taxid: NCBI_TAXON_ID]",
+  "license": "CC BY 4.0",
+  "license_url": "https://www.string-db.org/cgi/access",
+  "scope": "Organism catalogue only; no organism-specific interaction networks or MeSH mappings are included."
+}
