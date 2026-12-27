@@ -54,7 +54,7 @@ function Get-BraQualifiedExecutionProfile([string]$ProductRoot) {
     }
     $profilePath=Join-Path $root 'Application\Runtime\qualified-execution-profile.json'
     try{[byte[]]$bytes=Read-BraAdmissionBytes $profilePath 1048576}catch{throw ('Qualified execution profile missing or unreadable: '+$_.Exception.Message)}
-    if((Get-BraAdmissionDigest $bytes) -cne 'f4e73a253e67682ff6895a5ba923a88afc67c218128a4830f1a661f885be906f'){throw 'Qualified execution profile identity changed'}
+    if((Get-BraAdmissionDigest $bytes) -cne '60b34a68c814c885124525a7354a214f9c368189f63ffe3aa4d28dfc01c270b9'){throw 'Qualified execution profile identity changed'}
     $profile=[Text.Encoding]::UTF8.GetString($bytes)|ConvertFrom-Json
     if($profile.schema -ne 1 -or $profile.kind -cne 'qualified-native-execution' -or
         $profile.execution_approved -isnot [bool] -or -not $profile.execution_approved -or

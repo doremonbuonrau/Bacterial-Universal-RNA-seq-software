@@ -1096,8 +1096,8 @@
     },
     {
       "path": "Support/runtime_scope.ps1",
-      "bytes": 26955,
-      "sha256": "dda09de67a207cf5562cc3aa33204382434a2114e745026d51b55da05587eb07"
+      "bytes": 28104,
+      "sha256": "77f08bd9dbd7c0af24084c8d15dba031d3a7ce013ef055c52c651a5925b33c47"
     },
     {
       "path": "Support/native_reference_context.ps1",
@@ -1136,8 +1136,8 @@
     },
     {
       "path": "Support/qualified_runtime_admission.ps1",
-      "bytes": 5766,
-      "sha256": "2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a"
+      "bytes": 5687,
+      "sha256": "e358d7fef3654b5a4dd19780378f65020b36c3034f7006582d1c45c38bd07b30"
     },
     {
       "path": "Support/opdetect-release-contract.json",
@@ -1146,8 +1146,8 @@
     },
     {
       "path": "qualified-execution-profile.json",
-      "bytes": 19921,
-      "sha256": "f4e73a253e67682ff6895a5ba923a88afc67c218128a4830f1a661f885be906f"
+      "bytes": 19854,
+      "sha256": "60b34a68c814c885124525a7354a214f9c368189f63ffe3aa4d28dfc01c270b9"
     },
     {
       "path": "Support/native_package_maintenance.ps1",

@@ -1,6 +1,13 @@
 ﻿$ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 
+# Load Windows PowerShell's inbox modules by absolute path before the first
+# hash/path check. A foreign PSModulePath must never select PowerShell 7 modules.
+foreach($module in @('Microsoft.PowerShell.Utility','Microsoft.PowerShell.Management','CimCmdlets')){
+    Import-Module (Join-Path $PSHOME ('Modules\'+$module+'\'+$module+'.psd1')) -ErrorAction Stop
+}
+
+
 $script:AppRoot = $PSScriptRoot
 $script:SuiteRoot = Split-Path -Parent $PSScriptRoot
 . (Join-Path $script:AppRoot 'environment/result_output_guard.ps1')
@@ -21,7 +28,7 @@ if ($script:BraNativeDevelopment) {
     $qualifiedAdmission=(Join-Path $nativeSupport 'qualified_runtime_admission.ps1')
     $qualifiedHash=[Security.Cryptography.SHA256]::Create()
     try{$qualifiedBytes=[IO.File]::ReadAllBytes($(if($qualifiedAdmission.StartsWith('\\')){'\\?\UNC\'+$qualifiedAdmission.Substring(2)}else{'\\?\'+$qualifiedAdmission}));$qualifiedDigest=[BitConverter]::ToString($qualifiedHash.ComputeHash($qualifiedBytes)).Replace('-','').ToLowerInvariant()}finally{$qualifiedHash.Dispose()}
-    if($qualifiedDigest -cne '2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a'){throw 'Qualified admission loader identity changed'}
+    if($qualifiedDigest -cne 'e358d7fef3654b5a4dd19780378f65020b36c3034f7006582d1c45c38bd07b30'){throw 'Qualified admission loader identity changed'}
     . $qualifiedAdmission
     [void](Get-BraQualifiedExecutionProfile -ProductRoot (Split-Path -Parent $script:SuiteRoot))
     . (Join-Path $nativeSupport 'runtime_job_request_prototype.ps1')
@@ -892,6 +899,18 @@ function Invoke-SuiteLocalUpdate([object]$updateState) {
     } catch { [void][System.Windows.Forms.MessageBox]::Show($updateState.MainForm,$_.Exception.Message,'Update stopped') }
 }
 
+function Invoke-SuiteGitHubUpdate([object]$updateState) {
+    try {
+        $pipeline=$updateState.PipelineVariable.Value
+        if($pipeline-and-not$pipeline.HasExited){throw 'Finish or stop the current analysis normally before updating.'}
+        if($script:NativePipelineJob-and-not$script:NativePipelineJob.Process.HasExited){throw 'Finish or stop the current RNA analysis normally before updating.'}
+        $updater=Join-Path $updateState.SuiteRoot 'Tools\Updater\Update-GitHub.ps1'
+        $root=Split-Path -Parent $updateState.SuiteRoot
+        $arguments='-NoProfile -ExecutionPolicy Bypass -STA -File "'+$updater+'" -InstallRoot "'+$root+'"'
+        [void](Start-Process -FilePath (Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe') -ArgumentList $arguments -WindowStyle Hidden -PassThru)
+    } catch { [void][System.Windows.Forms.MessageBox]::Show($updateState.MainForm,$_.Exception.Message,'GitHub update stopped') }
+}
+
 function Invoke-SuitePackageUpdates([object]$packageState) {
     try {
         $pipelineProcess=$packageState.PipelineVariable.Value
@@ -943,15 +962,17 @@ $suiteMaintenance = @{
     AddButton=${function:Add-SuiteMaintenanceButton}
     'Package updates'=${function:Invoke-SuitePackageUpdates}
     'Update from ZIP'=${function:Invoke-SuiteLocalUpdate}
+    'Update from GitHub'=${function:Invoke-SuiteGitHubUpdate}
     MainForm=$form; SuiteRoot=$script:SuiteRoot
     PipelineVariable=(Get-Variable -Name PipelineProcess -Scope Script)
     Border=$border; Surface=$surface; Ink=$ink
 }
 $headerUpdates = New-Object System.Windows.Forms.Panel
 $headerUpdates.Name = 'SuiteHeaderUpdates'
-$headerUpdates.SetBounds(0, 25, 250, 34)
+$headerUpdates.SetBounds(0, 25, 404, 34)
 $zipUpdateButton = Add-SuiteMaintenanceButton $suiteMaintenance 'Update from ZIP' $headerUpdates 0 0 122 34
-$packageUpdateButton = Add-SuiteMaintenanceButton $suiteMaintenance 'Package updates' $headerUpdates 128 0 122 34
+$githubUpdateButton = Add-SuiteMaintenanceButton $suiteMaintenance 'Update from GitHub' $headerUpdates 128 0 148 34
+$packageUpdateButton = Add-SuiteMaintenanceButton $suiteMaintenance 'Package updates' $headerUpdates 282 0 122 34
 
 $resourceButton=New-Button 'CPU and RAM' ($headerUpdates.Width+6) 0 118 34
 $headerUpdates.Width+=124
@@ -971,13 +992,25 @@ $layoutHeaderUpdates = {
     $gap = [int](6 * $scale)
     $offset = if ($processing) { $helpButton.Width + $gap } else { 0 }
     $zipUpdateButton.Left = $offset
-    $packageUpdateButton.Left = $zipUpdateButton.Right + $gap
+    $githubUpdateButton.Left = $zipUpdateButton.Right + $gap
+    $packageUpdateButton.Left = $githubUpdateButton.Right + $gap
     $resourceButton.Left = $packageUpdateButton.Right + $gap
     $headerUpdates.Width = $resourceButton.Right
     $scope.Width = if ($processing) { [int](140 * $scale) } else { [int](225 * $scale) }
     $reserved = if ($showUpdates) { $headerUpdates.Width + 8 } else { 0 }
-    $scope.Left = $header.ClientSize.Width - $scope.Width - 20 - $reserved
-    $headerUpdates.Left = $scope.Right + 8
+    $compact = $showUpdates -and $header.ClientSize.Width -lt (1450 * $scale)
+    $headerHeight = [single]($(if($compact){132}else{88}) * $scale)
+    if([Math]::Abs($rootLayout.RowStyles[0].Height-$headerHeight)-gt0.5){$rootLayout.RowStyles[0].Height=$headerHeight}
+    if($compact){
+        $scope.Left=[int](98*$scale)
+        $scope.Top=[int](88*$scale)
+        $headerUpdates.Top=$scope.Top
+    }else{
+        $scope.Left = $header.ClientSize.Width - $scope.Width - 20 - $reserved
+        $scope.Top=[int](25*$scale)
+        $headerUpdates.Top=$scope.Top
+    }
+    $headerUpdates.Left = $scope.Right + [int](8*$scale)
     $headerUpdates.Visible = $showUpdates
 }.GetNewClosure()
 $header.Add_Resize($layoutHeaderUpdates)

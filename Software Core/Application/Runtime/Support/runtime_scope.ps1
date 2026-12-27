@@ -273,6 +273,34 @@ function Initialize-BraNativeLocalState([string]$StateRoot) {
     $env:LOCALAPPDATA=Join-Path $StateRoot 'profile\local';$env:APPDATA=Join-Path $StateRoot 'profile\roaming'
 }
 
+function Get-BraLegacyImportConflicts([object[]]$Processes,[int]$CallerId,[string]$LauncherPath) {
+    # Exempt only the verified direct parent from this installation. Other copies,
+    # workers and guests still block migration, including an unverified parent.
+    $ownLauncher=0
+    $callers=@($Processes|Where-Object {[int]$_.ProcessId -eq $CallerId})
+    if($callers.Count-eq1){
+        $caller=$callers[0]
+        $parents=@($Processes|Where-Object {[int]$_.ProcessId -eq [int]$caller.ParentProcessId})
+        if($parents.Count-eq1){
+            $parent=$parents[0]
+            if($parent.Name-ieq'Bacterial RNA Analysis.exe' -and
+                $parent.ExecutablePath -and
+                [string]::Equals([IO.Path]::GetFullPath([string]$parent.ExecutablePath),[IO.Path]::GetFullPath($LauncherPath),[StringComparison]::OrdinalIgnoreCase) -and
+                $caller.CreationDate -is [DateTime] -and $parent.CreationDate -is [DateTime] -and
+                $parent.CreationDate.ToUniversalTime() -le $caller.CreationDate.ToUniversalTime()){
+                $ownLauncher=[int]$parent.ProcessId
+            }
+        }
+    }
+    return @($Processes|Where-Object {
+        [int]$_.ProcessId-ne$CallerId-and[int]$_.ProcessId-ne$ownLauncher-and(
+            $_.Name-ieq'Bacterial RNA Analysis.exe'-or
+            $_.Name-match'^(qemu-system-|GuiHost[0-9]+\.exe$)'-or(
+                $_.Name-match'^(powershell|pwsh)\.exe$'-and
+                $_.CommandLine-match'native_analysis_worker|Launch-PortableDevelopment|Launch-OpDetectPrivateDevelopment'))
+    })
+}
+
 function Import-BraLegacyNativeState([string]$StateRoot,[string]$LegacyRoot='',[string]$LegacyProfileRoot='') {
     if($StateRoot-ine(Get-BraNativeDefaultStateRoot)){return}
     if(-not$LegacyRoot){$LegacyProfileRoot=[Environment]::GetFolderPath('LocalApplicationData');$LegacyRoot=Join-Path $LegacyProfileRoot 'Bacterial RNA Analysis\native-runtime-data'}
@@ -293,7 +321,9 @@ function Import-BraLegacyNativeState([string]$StateRoot,[string]$LegacyRoot='',[
         $sid=[Security.Principal.WindowsIdentity]::GetCurrent().User.Value
         $lock=Join-Path $LegacyRoot ('leases\'+$sid+'\worker.lock');Assert-BraNoReparsePath $lock
         if([IO.File]::Exists($lock)){$lease=[IO.File]::Open($lock,[IO.FileMode]::Open,[IO.FileAccess]::ReadWrite,[IO.FileShare]::Read)}
-        $active=@(Get-CimInstance Win32_Process -ErrorAction Stop|Where-Object {$_.ProcessId-ne$PID-and($_.Name-eq'Bacterial RNA Analysis.exe'-or$_.Name-match'^(qemu-system-|GuiHost[0-9]+\.exe$)'-or($_.Name-match'^(powershell|pwsh)\.exe$'-and$_.CommandLine-match'native_analysis_worker|Launch-PortableDevelopment|Launch-OpDetectPrivateDevelopment'))})
+        $processes=@(Get-CimInstance Win32_Process -ErrorAction Stop)
+        $launcher=Join-Path (Get-BraNativeInstallationRoot ([IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\..\..')))) 'Bacterial RNA Analysis.exe'
+        $active=@(Get-BraLegacyImportConflicts $processes $PID $launcher)
         if($active.Count){throw 'Close the other application/runtime before importing legacy settings'}
         $journal=Join-Path $StateRoot 'legacy-copy.json';$files=0;$bytes=0L;$copied=@()
         $queue=New-Object 'Collections.Generic.Queue[object]'

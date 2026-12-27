@@ -46,7 +46,7 @@ function Get-PackageNativeProduct {
 function Initialize-PackageNative {
  $selectedProduct=$ProductRoot
  $native=Get-PackageNativeProduct;if(-not$native){throw 'Bundled runtime is not installed beside this reference edition'}
- if((Package-Sha (Join-Path $native 'Application\Runtime\Support\qualified_runtime_admission.ps1'))-cne'2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a'){throw 'Qualified package runtime loader identity differs'}
+ if((Package-Sha (Join-Path $native 'Application\Runtime\Support\qualified_runtime_admission.ps1'))-cne'e358d7fef3654b5a4dd19780378f65020b36c3034f7006582d1c45c38bd07b30'){throw 'Qualified package runtime loader identity differs'}
  . (Join-Path $native 'Application\Runtime\Support\native_runtime_bootstrap.ps1') -StateRoot $StateRoot
  $ProductRoot=$selectedProduct
  Assert-BraPackageWorker (Join-Path $script:PackageToolRoot 'package_worker.py')

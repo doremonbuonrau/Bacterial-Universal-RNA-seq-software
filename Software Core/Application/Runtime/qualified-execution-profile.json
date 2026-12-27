@@ -135,8 +135,8 @@
     },
     {
       "name": "runtime_scope.ps1",
-      "bytes": 26955,
-      "sha256": "dda09de67a207cf5562cc3aa33204382434a2114e745026d51b55da05587eb07"
+      "bytes": 28104,
+      "sha256": "77f08bd9dbd7c0af24084c8d15dba031d3a7ce013ef055c52c651a5925b33c47"
     }
   ],
   "asset_metadata": [
@@ -399,5 +399,9 @@
   "final_audit_repairs": {
     "evidence_folder": "Project development cache/Evidence/Portable final audit repairs - 20261224",
     "scope": "Report/display/QC boundary and runtime inventory repairs; read matching repair report for qualification limits."
+  },
+  "startup_update_repair": {
+    "scope": "Verified direct-parent launcher migration exemption; Windows-only GitHub full-software updater. No scientific engine/default/result change. No universal cross-PC acceptance claim.",
+    "evidence": "Project development cache/Evidence/Portable startup and GitHub update repair - 20261227"
   }
 }

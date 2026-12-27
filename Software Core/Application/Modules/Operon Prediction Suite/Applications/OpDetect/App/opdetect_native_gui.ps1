@@ -17,7 +17,7 @@ function Assert-OpDetectNativeAdmission {
     $qualifiedAdmission=(Join-Path $script:OpDetectSupport 'qualified_runtime_admission.ps1')
     $qualifiedHash=[Security.Cryptography.SHA256]::Create()
     try{$qualifiedBytes=[IO.File]::ReadAllBytes($(if($qualifiedAdmission.StartsWith('\\')){'\\?\UNC\'+$qualifiedAdmission.Substring(2)}else{'\\?\'+$qualifiedAdmission}));$qualifiedDigest=[BitConverter]::ToString($qualifiedHash.ComputeHash($qualifiedBytes)).Replace('-','').ToLowerInvariant()}finally{$qualifiedHash.Dispose()}
-    if($qualifiedDigest -cne '2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a'){throw 'Qualified admission loader identity changed'}
+    if($qualifiedDigest -cne 'e358d7fef3654b5a4dd19780378f65020b36c3034f7006582d1c45c38bd07b30'){throw 'Qualified admission loader identity changed'}
     . $qualifiedAdmission
     [void](Get-BraQualifiedExecutionProfile -ProductRoot $script:OpDetectProduct)
 }

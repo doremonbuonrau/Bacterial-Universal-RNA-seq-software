@@ -1,6 +1,6 @@
 # Download and first-time setup (Windows)
 
-These steps are for the Portable Core release **BRA-Portable-20261225-5203312bc48d**. Your own inputs, results and databases are not part of the download.
+These steps are for the Portable Core release **BRA-Portable-20261227-73803abe14f3**. Your own inputs, results and databases are not part of the download.
 
 ## 1. Check your computer
 
@@ -14,30 +14,33 @@ Reference: [QEMU's Windows Hypervisor Platform setup](https://www.qemu.org/docs/
 
 ## 2. Open the correct download page
 
-Open the [Portable Core release](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases/tag/portable-20261225-5203312bc48d) and expand **Assets** if necessary.
+Open the [Portable Core release](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases/tag/portable-20261227-73803abe14f3) and expand **Assets** if necessary.
 
 Use the named release files below. GitHub's automatic **Source code (zip)** / **Source code (tar.gz)** and the repository's **Code → Download ZIP** are source checkouts; they do not contain the full runnable runtime.
 
-## 3. Download these ten files into ONE folder
+## 3. Download these thirteen files into ONE folder
 
-1. `Bacterial-RNA-Analysis-Portable-20261225.zip.001`
-2. `Bacterial-RNA-Analysis-Portable-20261225.zip.002`
-3. `Bacterial-RNA-Analysis-Portable-20261225.zip.003`
-4. `Bacterial-RNA-Analysis-Portable-20261225.zip.004`
-5. `Bacterial-RNA-Analysis-Portable-20261225.zip.005`
-6. `Bacterial-RNA-Analysis-Portable-20261225.zip.006`
-7. `Bacterial-RNA-Analysis-Portable-20261225.zip.007`
-8. `Portable-manifest.json`
-9. `Join-Portable.ps1`
-10. `Prepare-Portable.cmd`
+1. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.001`
+2. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.002`
+3. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.003`
+4. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.004`
+5. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.005`
+6. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.006`
+7. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.007`
+8. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.008`
+9. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.009`
+10. `Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.010`
+11. `Portable-manifest.json`
+12. `Join-Portable.ps1`
+13. `Prepare-Portable.cmd`
 
 `SHA256SUMS.txt` is an optional extra checksum reference. Keep original filenames and extensions. If a browser adds `(1)` to a filename, use the correct original copy. Wait until all downloads finish; `.partial`/`.crdownload` files are incomplete. In File Explorer, show **File name extensions** if names are unclear.
 
 ## 4. Verify and join
 
-Double-click **Prepare-Portable.cmd**. Its PowerShell helper checks all seven parts and creates:
+Double-click **Prepare-Portable.cmd**. Its PowerShell helper checks all ten parts and creates:
 
-`Bacterial-RNA-Analysis-Portable-20261225.zip`
+`Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip`
 
 Progress appears in the command window. Wait for **Verified ZIP ready** before closing it. This can take several minutes on a slow drive. The helper does not start the application, install anything or download more files. It retains the original parts and refuses to overwrite a different existing ZIP.
 
@@ -54,7 +57,7 @@ Software Core/
 
 Those two items must remain together. Open the extracted EXE, not an EXE inside the ZIP preview. A shortcut to the EXE is fine; moving the EXE away from Software Core is not.
 
-The separate [matching-source download](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases/tag/portable-sources-20261225-5203312bc48d) is available for source/build material and redistribution obligations; it is not required for normal execution.
+The separate [matching-source download](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases/tag/portable-sources-20261227-73803abe14f3) is available for source/build material and redistribution obligations; it is not required for normal execution.
 
 ## 6. Start and check the runtime
 
@@ -66,17 +69,25 @@ The separate [matching-source download](https://github.com/doremonbuonrau/Bacter
 
 Databases are downloaded on demand and cached under **User Data**. Internet access is required for uncached online resources. An organism can lack sufficient NSEA/MeSH coverage even when setup is correct; inspect that analysis's availability message.
 
-## Known startup issue found during download testing
+## Startup fixes in this build
 
-A fresh extracted copy on an existing Windows account can fail before showing the module chooser if old OpDetect/operon settings are present. The log says **Close the other application/runtime before importing legacy settings**, even though the active process can be its own launcher. This is an unresolved migration bug in this release; simply closing other apps may not resolve it. Do not delete your settings or disable checks to get past it. Report the error and wait for a tested fix. A computer/account without old application profiles has not yet been independently tested.
+The launcher now isolates Windows PowerShell's module discovery from inherited development environments. Legacy settings migration recognizes its own verified parent launcher while still refusing migration if another application or native worker is active. Existing profiles are copied with verification, not deleted.
 
-Launching from a PowerShell 7/custom development environment can also cause Windows PowerShell to fail to load `Get-FileHash`. Normal Windows PowerShell discovery passed the control test. For ordinary use, start the extracted EXE from File Explorer; do not change global environment/security settings to work around a failure.
+The full downloaded package was retested on the development computer. A first launch that needs legacy migration still requires other virtual machines and application workers to be closed safely. A separate clean Windows account/PC and every browser/security policy are not certified; see the [validation limits](DOWNLOAD_VALIDATION.md).
+
+## Updating the software later
+
+Use **Update from GitHub**, beside **Update from ZIP** in the main module chooser or RNA-processing header. Click **Check GitHub**, review the available release, then **Download update**. After all files are verified, save work and close the main application normally before clicking **Install verified update** in the separate updater window.
+
+The update includes the publisher-qualified bundled scientific packages, keeps User Data/results, and retains verified backups and rollback information. If optional matching sources are installed, their matching release is updated too. A locally activated package generation may need rollback through **Package updates** before a replacement base runtime can be installed. Do not interrupt installation.
+
+Existing older builds without this button need the complete current Portable download first. Keep your original installation and User Data until the new copy is verified; do not overwrite another person's User Data. **Package updates** remains the separate tool for supported optional package maintenance.
 
 ## 7. If first launch fails
 
 | Message or symptom | What to check |
 | --- | --- |
-| Missing part / checksum mismatch | All ten required files are in one folder, with exact names, from this release. Redownload the named part. |
+| Missing part / checksum mismatch | All thirteen required files are in one folder, with exact names, from this release. Redownload the named part. |
 | Existing ZIP differs | Choose a fresh download folder or move that ZIP aside. The helper intentionally does not overwrite it. |
 | EXE cannot find its files | Finish extracting the complete ZIP; keep the EXE beside the entire Software Core folder. |
 | Windows Hypervisor Platform unavailable | Enable BIOS/UEFI virtualization and the **Windows Hypervisor Platform** feature, then restart. On a managed PC, ask its administrator. |

@@ -1,53 +1,93 @@
 {
   "schema": 1,
   "kind": "Bacterial RNA Analysis Core-only split ZIP",
-  "release": "BRA-Portable-20261225-5203312bc48d",
-  "archive": "Bacterial-RNA-Analysis-Portable-20261225.zip",
-  "archive_bytes": 4866437803,
-  "archive_sha256": "21287f22546734835d583c11bd966f9c34a3cf5869be113794d16229a673888c",
-  "unpacked_bytes": 4996718640,
+  "release": "BRA-Portable-20261227-73803abe14f3",
+  "archive": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip",
+  "archive_bytes": 4866446861,
+  "archive_sha256": "ed9f03779a06a5e852b2ef2ff3d92a48b8b7d42d50b4f55735b95e65644f20a4",
+  "unpacked_bytes": 4996738700,
   "parts": [
     {
-      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.001",
-      "bytes": 1800000000,
-      "sha256": "9ef1e017e2b88b73c0562df8677b6ba9c1a332c42736b1ecd1f067e7321c2c8e"
-    },
-    {
-      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.002",
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.001",
       "bytes": 536870912,
-      "sha256": "6677632d3501364ad7a098b578db85e542bb10c3af56ab2c66fbb667a7b52c1d"
+      "sha256": "1e3b801ac3788ef57fc447025259cda7c1e069dad6e51d8e89496911049f1fdd"
     },
     {
-      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.003",
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.002",
       "bytes": 536870912,
-      "sha256": "ebc3e2c22b1c13259d3fccd0120d448b5c9bf0b5555fedc61b9af40f05a1e8b9"
+      "sha256": "0aeb96bd89611e84296b86b601314509963cbe682a315766811da66939e7bcd6"
     },
     {
-      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.004",
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.003",
       "bytes": 536870912,
-      "sha256": "9d981db32b45bba20bd3e8244526d5187f582675fa33fcc68e6b365b81279d54"
+      "sha256": "785b62d8877b8626608b5a7095a807a97fde08738d02a284a0962a64aa645c92"
     },
     {
-      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.005",
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.004",
       "bytes": 536870912,
-      "sha256": "59550f6221db36df67e655a1d27520641ff01212fa1840b863f44b368ab69517"
+      "sha256": "0e865e5d5547bc179c430d9cf845d408c0e8a46acb597ba301e6e9e3eb27b008"
     },
     {
-      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.006",
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.005",
       "bytes": 536870912,
-      "sha256": "c60b2a280687b8dd90ba9fd96eec6078d4f499640a90eec72c0f3aba23899f76"
+      "sha256": "186a214a3c49cce7ed88437644bec701e501db0ebd80dda342f5f2ba2673e3fe"
     },
     {
-      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.007",
-      "bytes": 382083243,
-      "sha256": "252e2bd1a1fe59eba480c80bc07d26536e87f7ebae2b9cb56f7bf4670a2cae39"
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.006",
+      "bytes": 536870912,
+      "sha256": "701d844312ad1ab2b07e7ed70f171ae3cb0818d930472fff4057a5600b02e0f7"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.007",
+      "bytes": 536870912,
+      "sha256": "cd359693abea4f47fe94fae99075c63f9b3ccc0061758ba9d0f8fe4466c70af7"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.008",
+      "bytes": 536870912,
+      "sha256": "d5a1b1b6b3b1ce57d1be8e4be214af780e23000acfef6e6ded9584dd0d97cbad"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.009",
+      "bytes": 536870912,
+      "sha256": "6786a59d3efeb26d73d89f4c14f29020676b6f1cacdcb65b0b4261cf2ab1ab92"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261227-73803abe14f3.zip.010",
+      "bytes": 34608653,
+      "sha256": "8e4c78673314888e222fe7831ea9831f358dc257ab919904514cbe2c9446162f"
     }
   ],
   "members": [
     {
       "path": "Bacterial RNA Analysis.exe",
-      "bytes": 33792,
-      "sha256": "360eaa5f7e8dadd9e98c8422e4bb2c6b1a284b12e228fcef1cec36d313c62e0c"
+      "bytes": 34304,
+      "sha256": "0d3f98e64260dc66ced1b7da6a13dbbc1a3a0d463a14054033935895d34f000d"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/LICENSE-ISC.txt",
+      "bytes": 810,
+      "sha256": "7abc36827057c8f88b4c7882b8358ec446429060729ffa355373aa1371d73df0"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/README.upstream.md",
+      "bytes": 7403,
+      "sha256": "f8eb5b69e6ef1c109c1651e26940bd2f87d29c1845bf6453620a242e0cd5012b"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/SOURCE.json",
+      "bytes": 479,
+      "sha256": "6838852997e599e28c06704fe15ddee3c88069cf118f3aad7cfb41f6de86c2ce"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/package.json",
+      "bytes": 957,
+      "sha256": "56fdaacabf99f01dc8c71c0c02b1575739c32dbd30f3b56ae49e567344c47902"
+    },
+    {
+      "path": "Software Core/Application/App/assets/SwissBioPics/swissbiopics.js",
+      "bytes": 9017,
+      "sha256": "dba79450a9f6f59b1d25295aae57a6986e0a50865648e95e945342b63713e7d7"
     },
     {
       "path": "Software Core/Application/App/assets/bacterial_cell_component_base.png",
@@ -63,31 +103,6 @@
       "path": "Software Core/Application/App/assets/rnaseq_suite.png",
       "bytes": 257074,
       "sha256": "42f78e68d2dea9c5eb79f50dac5b24d6c1e7f0567c75403ce57d6aa547dc56e0"
-    },
-    {
-      "path": "Software Core/Application/App/assets/SwissBioPics/LICENSE-ISC.txt",
-      "bytes": 810,
-      "sha256": "7abc36827057c8f88b4c7882b8358ec446429060729ffa355373aa1371d73df0"
-    },
-    {
-      "path": "Software Core/Application/App/assets/SwissBioPics/package.json",
-      "bytes": 957,
-      "sha256": "56fdaacabf99f01dc8c71c0c02b1575739c32dbd30f3b56ae49e567344c47902"
-    },
-    {
-      "path": "Software Core/Application/App/assets/SwissBioPics/README.upstream.md",
-      "bytes": 7403,
-      "sha256": "f8eb5b69e6ef1c109c1651e26940bd2f87d29c1845bf6453620a242e0cd5012b"
-    },
-    {
-      "path": "Software Core/Application/App/assets/SwissBioPics/SOURCE.json",
-      "bytes": 479,
-      "sha256": "6838852997e599e28c06704fe15ddee3c88069cf118f3aad7cfb41f6de86c2ce"
-    },
-    {
-      "path": "Software Core/Application/App/assets/SwissBioPics/swissbiopics.js",
-      "bytes": 9017,
-      "sha256": "dba79450a9f6f59b1d25295aae57a6986e0a50865648e95e945342b63713e7d7"
     },
     {
       "path": "Software Core/Application/App/backend/rnaseq_suite/__init__.py",
@@ -256,18 +271,13 @@
     },
     {
       "path": "Software Core/Application/App/rnaseq_gui.ps1",
-      "bytes": 385759,
-      "sha256": "faa783608cb050b7b613ff3a0d7073ca0f3819202dd8cd5b8f08f8680afb1820"
+      "bytes": 381192,
+      "sha256": "6145db6fc561f3f1f8ae1061b2292ee0038c3f351855682abcba3a6c1558d26c"
     },
     {
       "path": "Software Core/Application/App/tool_option_catalog.json",
       "bytes": 48345,
       "sha256": "a346a9a4aa96d7c5aac5c3340ff8259150f81444c8121509e7a720154c67d88f"
-    },
-    {
-      "path": "Software Core/Application/App/tools/RSeQC-5.0.5/geneBody_coverage.py",
-      "bytes": 7822,
-      "sha256": "725e6e64b3f0c4a03f2326f30c47774ab13990c7cf881d5cd308e9121f8cd90e"
     },
     {
       "path": "Software Core/Application/App/tools/RSeQC-5.0.5/LICENSE",
@@ -278,6 +288,11 @@
       "path": "Software Core/Application/App/tools/RSeQC-5.0.5/PROVENANCE.json",
       "bytes": 1041,
       "sha256": "92753425b709b1a78599851205a1266633f23af9c7207ecccc4a6c7fa911ca39"
+    },
+    {
+      "path": "Software Core/Application/App/tools/RSeQC-5.0.5/geneBody_coverage.py",
+      "bytes": 7822,
+      "sha256": "725e6e64b3f0c4a03f2326f30c47774ab13990c7cf881d5cd308e9121f8cd90e"
     },
     {
       "path": "Software Core/Application/App/tools/RSeQC-5.0.5/rseqc-5.0.5-py3-none-any.whl",
@@ -313,6 +328,421 @@
       "path": "Software Core/Application/Documentation/Archify license.txt",
       "bytes": 1102,
       "sha256": "b799ab081703e7821ae5096d2c1abdf14bbdc75e8ea1c4045998c36ed6db9706"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Differential expression plots and IGV.md",
+      "bytes": 5492,
+      "sha256": "69a36d560ddad10b04305a77d94fc9c16cfdb1e356dcc2f9da8a8d8732ed16e3"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Dorado SUP setup.md",
+      "bytes": 3817,
+      "sha256": "1d6f60548bb47746985ae8dc3318d7d0ab451e370c606f7b9c3b44082488ee98"
+    },
+    {
+      "path": "Software Core/Application/Documentation/GO_knowledge_mining.md",
+      "bytes": 22474,
+      "sha256": "ad93dfd5d6d4249a70b98d50cfd9da8bef304f7fddcd66449a6150946eebadfc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/KEGG_pathway_expression_maps.md",
+      "bytes": 13592,
+      "sha256": "d62d614e05696135b7faa689801c68de91f75c693d491b1c0210ce5c64f6505e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Linked interactive spreadsheets.md",
+      "bytes": 3098,
+      "sha256": "3c171a399c8bf1828e6c1080e41fbc2550846be66075c0c762f22ecc8c9604d5"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Local Updates.html",
+      "bytes": 4744,
+      "sha256": "dc3bad633ea23d9f46a146333d0e803624e308f45988caba78ce2c0447f40408"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual DE annotations.html",
+      "bytes": 7696,
+      "sha256": "66cd10d062edd876df0622b580758e0dfb0cf2ddd4d722a7ab200b6d14221f34"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/README.html",
+      "bytes": 5953,
+      "sha256": "3d43d51f00eeb79d300c605db2e4d480351ef9febb4ade0fc9528843c8814e98"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/de_core.R",
+      "bytes": 5872,
+      "sha256": "8ca38d912df8ca60fd77f34526f69c4f901491a74c2426caad1f941dbbaf54ef"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/de_example_inputs.R",
+      "bytes": 1273,
+      "sha256": "ffa842a772ca46d517b38413356dba0dce1c1ba29ebbc2e476240cbe71edc12d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/functional_core.R",
+      "bytes": 4062,
+      "sha256": "2d27740f54a14d58a833251ac89aea068711716de28f4ab098e6e6bb26740ed6"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/functional_example_inputs.py",
+      "bytes": 2415,
+      "sha256": "fd94728e86956e65a4397574b63493f3040e0a807be596f60b7153602ee32d7f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/go_ora_core.R",
+      "bytes": 3005,
+      "sha256": "939a4b23698e43fa7ca6c3d65d5a475e80462662b210604f9953880289fe15ab"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/go_semantic_core.R",
+      "bytes": 3864,
+      "sha256": "7650a3f9086b2ed327b32d03853440a04bca6f4adcd4d7ffd60d2b8ffa40171d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/network_core.R",
+      "bytes": 4580,
+      "sha256": "1ff40cda00351ef04c9b00eecc8be2d4c367f8e4b0e467d4740a6ba70e51387b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/network_example_inputs.R",
+      "bytes": 1246,
+      "sha256": "b86faedfa8813829878dc05fa5bd5e6e2d418c8e9c279b899d67ba28b9e84ad2"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/pathway_core.py",
+      "bytes": 3122,
+      "sha256": "18396d2e2ed6947747e1ab95c471a97d2cfdf79cbe4599ae8bb0d9f9faa78049"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/processing_example.py",
+      "bytes": 3584,
+      "sha256": "050fbef25d6c0d96efe1c687ae56c4131c2f76b90f39ff1fbea7b35906f9943e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Manual workflows/topgo_core.R",
+      "bytes": 4419,
+      "sha256": "2eae514ddb86a848ce94d1887dc7d31f39ce8c2b1279c77e92cc810f5a84a3b5"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Official documentation availability.html",
+      "bytes": 19279,
+      "sha256": "39304739aa684caa4888ff9eda1418312438502d7630545073acbb7b9d9396fd"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Functional annotation/DIAMOND.html",
+      "bytes": 3258,
+      "sha256": "1dea0203cd85e63c26dd378e4de223dc4ec85147e3206815c9cb772dc6b3f41a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Functional annotation/UniProtKB.html",
+      "bytes": 2643,
+      "sha256": "2e32a023fe372fae986c43ee28fa3b6e9f7aa20e490b256714c6888c0ebdf412"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Offline manual index.html",
+      "bytes": 4658,
+      "sha256": "05ccac9ff394031bb3784ee424a8391b09cb888bd26a4e9e64861ccfbd3c96f7"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bamcoverage.html",
+      "bytes": 2868,
+      "sha256": "0ffcb4dacbc5b10c7c8a834dfa5017cf56debf3976e9e7cc14eae25480830997"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bowtie2.html",
+      "bytes": 3612,
+      "sha256": "500baed8873675b509b6e9c76740651bd41ba59877d12eb23b6bec9d2badd182"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bowtie2_build.html",
+      "bytes": 2442,
+      "sha256": "44140a2372ba4b03079412ce3416f2192fa3b5bbbde05f29d2213cc50d5dfe63"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bwa_mem2.html",
+      "bytes": 2687,
+      "sha256": "dafdad3ee433260f5fa368f1f20ccac01d9e7de94abf71531eae9de9159e1fd5"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bwa_mem2_index.html",
+      "bytes": 1827,
+      "sha256": "1c490ca33ee4dfd5d0816abbcb726263c67236a3f7149c1feecc1bdc7825fa4a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/chopper.html",
+      "bytes": 2177,
+      "sha256": "5cb68df19a960af727e597858f42ce3db8b25fead9a75dba0b2daebc7d2d2769"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/cutadapt.html",
+      "bytes": 2948,
+      "sha256": "60c2bab6fe3e248f1cc7c24bddb8fcb20b673e54d05f53808780b5040285584c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/dorado.html",
+      "bytes": 2761,
+      "sha256": "77ae0c44122c8078d1ff2596f716774374bc4d09ef8b84ec2a0f84d1c6807c7b"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fadu.html",
+      "bytes": 1832,
+      "sha256": "ec69b1f33eece5f9d0185cab9c1b88a76e0b483194ff96804b6254f1cab45026"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fastp.html",
+      "bytes": 2655,
+      "sha256": "ffddedfdd614b01a989b547d82b28a58ceefd2598a188e4381e6d20bf04cd7e1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fastqc.html",
+      "bytes": 2311,
+      "sha256": "c91dc9665f380e6c2d58d076b7e86775036f5fe940d9ad2352beafff5d7ba767"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/featurecounts.html",
+      "bytes": 2871,
+      "sha256": "8204cef3836f911b613fd169fac72d51001e90f61c041ff79545652605e44de3"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/hisat2.html",
+      "bytes": 2819,
+      "sha256": "555105dadd324ed8b0cd6a97dfda1810bd76775188548289610f69dda1de67a4"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/hisat2_build.html",
+      "bytes": 2427,
+      "sha256": "bc5cd4e1726aff0c19ce3ef214030a5a798f95de1f4b503b697c9e4b8bcd41d8"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/htseq_count.html",
+      "bytes": 2646,
+      "sha256": "e222844f04616b4ccfc00efd546292691868436d7f020f4e89d193d9fb64cd17"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/longqc.html",
+      "bytes": 1857,
+      "sha256": "866646c15b5adbf641f5c6c763a4dbc6da71f676e7b12f9bcdfecf2689eb590f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/meryl_count.html",
+      "bytes": 2071,
+      "sha256": "cebf4724fb056f456486e5052b14d53d641572461be72584976a6b291ca0915a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/meryl_print.html",
+      "bytes": 1830,
+      "sha256": "771a08e91f34ba1c91ab238bd8e7fa7c607b5bffeaff33080625dcebb595089c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/minimap2.html",
+      "bytes": 2870,
+      "sha256": "6bc5539ac3a8e0f804d63e1b67bbd24ffc1d9cfffc40b2bc39e157c751df1a5e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/multiqc.html",
+      "bytes": 2447,
+      "sha256": "e2ba4382e5e7abd31a05331e44983d92359898e36fc1d1a56f516f098528bdc1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/nanoplot.html",
+      "bytes": 2576,
+      "sha256": "0546536fee98564da41021b1546f8af42a4c8da6ee176d0b21b56ab8ee525b9e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/pigz.html",
+      "bytes": 2500,
+      "sha256": "ef551670b3c9bcc0ab1092134898215c9c85f83abc76791d035433a2c711350e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_faidx.html",
+      "bytes": 1836,
+      "sha256": "236bdf3891d0d17ab3f80eb910441bc27e79058b0a64e39979b602e5c2926c06"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_fastq.html",
+      "bytes": 2418,
+      "sha256": "2e124ed17a9f54aaf4c03092cfd8b58cc8114860bbceff0bea5f658e15d5b952"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_flagstat.html",
+      "bytes": 1925,
+      "sha256": "1c37bc97d25190ebb0129df8ef940124949d601db9b6eab665407b29efabc498"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_idxstats.html",
+      "bytes": 1844,
+      "sha256": "71891cba2f390ca34f33cc81e08b9572e98bc82083957d129f6a45fbe165e3cc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_index.html",
+      "bytes": 1834,
+      "sha256": "caf882ee98c632ea13faf5b4b2a58f012615f3df08e15a03da5ebe5c05817ff8"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_merge.html",
+      "bytes": 2301,
+      "sha256": "050460ecb634a43479cd92fc1b1bdf845cc7e4f0c398de8dff8ae3221f67c4d9"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_quickcheck.html",
+      "bytes": 1862,
+      "sha256": "b0d97f334f58f2391e81be05e87e9e9edf9fc8327f4e6b45916773e9e4679b1c"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_sort.html",
+      "bytes": 2359,
+      "sha256": "50801294aa307e65342b8c5f1944b684628c678cf3dec6f3fd637f7b76a790fa"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_stats.html",
+      "bytes": 2314,
+      "sha256": "8a0faa1af121c59b0402ca3a9e720c8f14490e83422c5ab7bfcacd7a5848958d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/winnowmap.html",
+      "bytes": 2797,
+      "sha256": "10924165be6f2cc40692eababfe744da0f6c53b22a23e5a407ff86bf002ee163"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/CEMiTool.html",
+      "bytes": 2162,
+      "sha256": "4c4d99a7d88c29707d8b2bcc4fe861424f88c85e8d07b8677fce9c086fa3b1b4"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/DESeq2.html",
+      "bytes": 2211,
+      "sha256": "3eebbee70d6cfb79aabcb04258bc79f6f59a26367f0ecbf1c0877726f34966d1"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/GENIE3.html",
+      "bytes": 2053,
+      "sha256": "bc6c6c6c229b5e475e1e477dda3e915d943ae9cac194c33b3a5c2e6b26bef2fc"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/WGCNA.html",
+      "bytes": 2558,
+      "sha256": "7b3587745413a955b1997cfc88097c1b165fe8e26cb4b7c76e708b4c8449b8ae"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/clusterProfiler.html",
+      "bytes": 2009,
+      "sha256": "f90c54a65beb6f1a0fffed0f37ff40cacababe895e0690f5d66aead0481880ed"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/edgeR.html",
+      "bytes": 3847,
+      "sha256": "cadb06784b065e83d0823c5cbc0fd65414e6556cb9c1bb18450ce53a4f8acabe"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/fgsea.html",
+      "bytes": 1931,
+      "sha256": "37bed7022dac79347a1595a65e06a88f8e34523b903fea30c6087ac3ad93a083"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/limma.html",
+      "bytes": 2466,
+      "sha256": "74d251f4b2c3069aca5152d192c6d006f99160cefc6e8cc679e429a1f7839145"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/topGO.html",
+      "bytes": 2531,
+      "sha256": "8785fe2931e28d1a8154d87f58ae3680c57c12a4ddeb56a4f9f6618c8112f516"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Optional Workflows and Reproducibility.html",
+      "bytes": 6120,
+      "sha256": "468190d155eb11764e6e76da76e81880ada4829de3f9d3c07ae62ac4ad859ef4"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Output files.md",
+      "bytes": 11193,
+      "sha256": "589955d993eab1bc44874a542bae3e516c904ccce4daead2ec488fe99f7e2b79"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Package Updates.html",
+      "bytes": 8313,
+      "sha256": "8150f86bda38a73d42d6203a506c8eb2cfd57402fe5ada9f582db74128a33c66"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Package layout.md",
+      "bytes": 2845,
+      "sha256": "ab6546f65fd3f7e8a2776ebb706c7a7de4cd212b285d8d6977a95f314cabb9ed"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Portable Runtime Guide.html",
+      "bytes": 12263,
+      "sha256": "9602e9cd9adfeb6b0cf4fe4a1ff18a35aea003841779322358207ed307573408"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Portable current workflows.md",
+      "bytes": 4869,
+      "sha256": "6e8dbeb7a960e0d6e0a229367ded60c64336a4712bcedea7cd45d2b87b4a3224"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Publication bundle.md",
+      "bytes": 4503,
+      "sha256": "68e216aa45283affc2923ff121c846a44cdb317ff255ed1bd2bef26380017f80"
+    },
+    {
+      "path": "Software Core/Application/Documentation/RNA-seq Processing Guide.html",
+      "bytes": 50916,
+      "sha256": "acf351fe0f36a7dba3bacd17c615ba798c45863c404ea2095da8ea999fc0ce66"
+    },
+    {
+      "path": "Software Core/Application/Documentation/STRING and manual Excel update.txt",
+      "bytes": 7585,
+      "sha256": "9925852dc3ff0cecc16254d93b82f30c6ca390f5f1cffa15ad7d2202a5b6e9a2"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Scientific rationale.md",
+      "bytes": 5394,
+      "sha256": "2c7671ca5f2f29075c3a8f50f498582f564e3c433c6a37504d0d2fd60a133404"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Shared Database Library.md",
+      "bytes": 6556,
+      "sha256": "07e1d0d2a34af6b307b45cda52f1abb85cc50bee761f74bf6b37e7e4714c0e3f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/SnapGene and GenBank references.md",
+      "bytes": 4121,
+      "sha256": "48e971dbebd4a304adcb93c5f1f4d21033eed61be7629eefc64727d58c0c3d8a"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Software Workflow Map.html",
+      "bytes": 851294,
+      "sha256": "bd49dc8f10c572356a3f8e3e1f09775e29884ae31a3bed9573d547771431538e"
+    },
+    {
+      "path": "Software Core/Application/Documentation/TOmicsVis and Shiny-Seq comparison.md",
+      "bytes": 8323,
+      "sha256": "d1be5dc63964da55d10fc9152cac18aad5a313ebc7c77682ef5b48585aeb1d15"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Third-party tools.md",
+      "bytes": 5446,
+      "sha256": "7446d2f369fc604ee265af2b40a47da8e59b58efda8b41ded006b4001fb3c27f"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Troubleshooting.md",
+      "bytes": 9010,
+      "sha256": "fe66f077a005fa3cd6bbf1fb45da802e816ef4152a7a50bee8450322cfecf5f9"
+    },
+    {
+      "path": "Software Core/Application/Documentation/User Guide.html",
+      "bytes": 35361,
+      "sha256": "4a43b1ed0b83fc4c64b41f5e70200f0a6dc1a796a84c80d2db185c3ee73474b6"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Visualization typography controls.md",
+      "bytes": 2812,
+      "sha256": "afb245a5a79ea0b3922d54e8711e3697ab4cf5cc9ad2453765bdc3ddc8ca9f4d"
+    },
+    {
+      "path": "Software Core/Application/Documentation/Workflow and result maps.md",
+      "bytes": 4297,
+      "sha256": "5d4fdd093b3b7544e726006a8b34570e5fdf1979a596dc4217dcc4eb138ba25e"
     },
     {
       "path": "Software Core/Application/Documentation/assets/gui/refresh-20261205/de-comparisons.png",
@@ -590,421 +1020,6 @@
       "sha256": "2320a890b0b95cd73b0a4e0c85d7344a9ecbe6f7b78a1410f95165d5a82bb5d1"
     },
     {
-      "path": "Software Core/Application/Documentation/Differential expression plots and IGV.md",
-      "bytes": 5492,
-      "sha256": "69a36d560ddad10b04305a77d94fc9c16cfdb1e356dcc2f9da8a8d8732ed16e3"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Dorado SUP setup.md",
-      "bytes": 3817,
-      "sha256": "1d6f60548bb47746985ae8dc3318d7d0ab451e370c606f7b9c3b44082488ee98"
-    },
-    {
-      "path": "Software Core/Application/Documentation/GO_knowledge_mining.md",
-      "bytes": 22474,
-      "sha256": "ad93dfd5d6d4249a70b98d50cfd9da8bef304f7fddcd66449a6150946eebadfc"
-    },
-    {
-      "path": "Software Core/Application/Documentation/KEGG_pathway_expression_maps.md",
-      "bytes": 13592,
-      "sha256": "d62d614e05696135b7faa689801c68de91f75c693d491b1c0210ce5c64f6505e"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Linked interactive spreadsheets.md",
-      "bytes": 3098,
-      "sha256": "3c171a399c8bf1828e6c1080e41fbc2550846be66075c0c762f22ecc8c9604d5"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Local Updates.html",
-      "bytes": 4744,
-      "sha256": "dc3bad633ea23d9f46a146333d0e803624e308f45988caba78ce2c0447f40408"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual DE annotations.html",
-      "bytes": 7696,
-      "sha256": "66cd10d062edd876df0622b580758e0dfb0cf2ddd4d722a7ab200b6d14221f34"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/de_core.R",
-      "bytes": 5872,
-      "sha256": "8ca38d912df8ca60fd77f34526f69c4f901491a74c2426caad1f941dbbaf54ef"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/de_example_inputs.R",
-      "bytes": 1273,
-      "sha256": "ffa842a772ca46d517b38413356dba0dce1c1ba29ebbc2e476240cbe71edc12d"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/functional_core.R",
-      "bytes": 4062,
-      "sha256": "2d27740f54a14d58a833251ac89aea068711716de28f4ab098e6e6bb26740ed6"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/functional_example_inputs.py",
-      "bytes": 2415,
-      "sha256": "fd94728e86956e65a4397574b63493f3040e0a807be596f60b7153602ee32d7f"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/go_ora_core.R",
-      "bytes": 3005,
-      "sha256": "939a4b23698e43fa7ca6c3d65d5a475e80462662b210604f9953880289fe15ab"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/go_semantic_core.R",
-      "bytes": 3864,
-      "sha256": "7650a3f9086b2ed327b32d03853440a04bca6f4adcd4d7ffd60d2b8ffa40171d"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/network_core.R",
-      "bytes": 4580,
-      "sha256": "1ff40cda00351ef04c9b00eecc8be2d4c367f8e4b0e467d4740a6ba70e51387b"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/network_example_inputs.R",
-      "bytes": 1246,
-      "sha256": "b86faedfa8813829878dc05fa5bd5e6e2d418c8e9c279b899d67ba28b9e84ad2"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/pathway_core.py",
-      "bytes": 3122,
-      "sha256": "18396d2e2ed6947747e1ab95c471a97d2cfdf79cbe4599ae8bb0d9f9faa78049"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/processing_example.py",
-      "bytes": 3584,
-      "sha256": "050fbef25d6c0d96efe1c687ae56c4131c2f76b90f39ff1fbea7b35906f9943e"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/README.html",
-      "bytes": 5953,
-      "sha256": "3d43d51f00eeb79d300c605db2e4d480351ef9febb4ade0fc9528843c8814e98"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Manual workflows/topgo_core.R",
-      "bytes": 4419,
-      "sha256": "2eae514ddb86a848ce94d1887dc7d31f39ce8c2b1279c77e92cc810f5a84a3b5"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Official documentation availability.html",
-      "bytes": 19279,
-      "sha256": "39304739aa684caa4888ff9eda1418312438502d7630545073acbb7b9d9396fd"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Functional annotation/DIAMOND.html",
-      "bytes": 3258,
-      "sha256": "1dea0203cd85e63c26dd378e4de223dc4ec85147e3206815c9cb772dc6b3f41a"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Functional annotation/UniProtKB.html",
-      "bytes": 2643,
-      "sha256": "2e32a023fe372fae986c43ee28fa3b6e9f7aa20e490b256714c6888c0ebdf412"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Offline manual index.html",
-      "bytes": 4658,
-      "sha256": "05ccac9ff394031bb3784ee424a8391b09cb888bd26a4e9e64861ccfbd3c96f7"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bamcoverage.html",
-      "bytes": 2868,
-      "sha256": "0ffcb4dacbc5b10c7c8a834dfa5017cf56debf3976e9e7cc14eae25480830997"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bowtie2.html",
-      "bytes": 3612,
-      "sha256": "500baed8873675b509b6e9c76740651bd41ba59877d12eb23b6bec9d2badd182"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bowtie2_build.html",
-      "bytes": 2442,
-      "sha256": "44140a2372ba4b03079412ce3416f2192fa3b5bbbde05f29d2213cc50d5dfe63"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bwa_mem2.html",
-      "bytes": 2687,
-      "sha256": "dafdad3ee433260f5fa368f1f20ccac01d9e7de94abf71531eae9de9159e1fd5"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/bwa_mem2_index.html",
-      "bytes": 1827,
-      "sha256": "1c490ca33ee4dfd5d0816abbcb726263c67236a3f7149c1feecc1bdc7825fa4a"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/chopper.html",
-      "bytes": 2177,
-      "sha256": "5cb68df19a960af727e597858f42ce3db8b25fead9a75dba0b2daebc7d2d2769"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/cutadapt.html",
-      "bytes": 2948,
-      "sha256": "60c2bab6fe3e248f1cc7c24bddb8fcb20b673e54d05f53808780b5040285584c"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/dorado.html",
-      "bytes": 2761,
-      "sha256": "77ae0c44122c8078d1ff2596f716774374bc4d09ef8b84ec2a0f84d1c6807c7b"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fadu.html",
-      "bytes": 1832,
-      "sha256": "ec69b1f33eece5f9d0185cab9c1b88a76e0b483194ff96804b6254f1cab45026"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fastp.html",
-      "bytes": 2655,
-      "sha256": "ffddedfdd614b01a989b547d82b28a58ceefd2598a188e4381e6d20bf04cd7e1"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/fastqc.html",
-      "bytes": 2311,
-      "sha256": "c91dc9665f380e6c2d58d076b7e86775036f5fe940d9ad2352beafff5d7ba767"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/featurecounts.html",
-      "bytes": 2871,
-      "sha256": "8204cef3836f911b613fd169fac72d51001e90f61c041ff79545652605e44de3"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/hisat2.html",
-      "bytes": 2819,
-      "sha256": "555105dadd324ed8b0cd6a97dfda1810bd76775188548289610f69dda1de67a4"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/hisat2_build.html",
-      "bytes": 2427,
-      "sha256": "bc5cd4e1726aff0c19ce3ef214030a5a798f95de1f4b503b697c9e4b8bcd41d8"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/htseq_count.html",
-      "bytes": 2646,
-      "sha256": "e222844f04616b4ccfc00efd546292691868436d7f020f4e89d193d9fb64cd17"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/longqc.html",
-      "bytes": 1857,
-      "sha256": "866646c15b5adbf641f5c6c763a4dbc6da71f676e7b12f9bcdfecf2689eb590f"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/meryl_count.html",
-      "bytes": 2071,
-      "sha256": "cebf4724fb056f456486e5052b14d53d641572461be72584976a6b291ca0915a"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/meryl_print.html",
-      "bytes": 1830,
-      "sha256": "771a08e91f34ba1c91ab238bd8e7fa7c607b5bffeaff33080625dcebb595089c"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/minimap2.html",
-      "bytes": 2870,
-      "sha256": "6bc5539ac3a8e0f804d63e1b67bbd24ffc1d9cfffc40b2bc39e157c751df1a5e"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/multiqc.html",
-      "bytes": 2447,
-      "sha256": "e2ba4382e5e7abd31a05331e44983d92359898e36fc1d1a56f516f098528bdc1"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/nanoplot.html",
-      "bytes": 2576,
-      "sha256": "0546536fee98564da41021b1546f8af42a4c8da6ee176d0b21b56ab8ee525b9e"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/pigz.html",
-      "bytes": 2500,
-      "sha256": "ef551670b3c9bcc0ab1092134898215c9c85f83abc76791d035433a2c711350e"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_faidx.html",
-      "bytes": 1836,
-      "sha256": "236bdf3891d0d17ab3f80eb910441bc27e79058b0a64e39979b602e5c2926c06"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_fastq.html",
-      "bytes": 2418,
-      "sha256": "2e124ed17a9f54aaf4c03092cfd8b58cc8114860bbceff0bea5f658e15d5b952"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_flagstat.html",
-      "bytes": 1925,
-      "sha256": "1c37bc97d25190ebb0129df8ef940124949d601db9b6eab665407b29efabc498"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_idxstats.html",
-      "bytes": 1844,
-      "sha256": "71891cba2f390ca34f33cc81e08b9572e98bc82083957d129f6a45fbe165e3cc"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_index.html",
-      "bytes": 1834,
-      "sha256": "caf882ee98c632ea13faf5b4b2a58f012615f3df08e15a03da5ebe5c05817ff8"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_merge.html",
-      "bytes": 2301,
-      "sha256": "050460ecb634a43479cd92fc1b1bdf845cc7e4f0c398de8dff8ae3221f67c4d9"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_quickcheck.html",
-      "bytes": 1862,
-      "sha256": "b0d97f334f58f2391e81be05e87e9e9edf9fc8327f4e6b45916773e9e4679b1c"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_sort.html",
-      "bytes": 2359,
-      "sha256": "50801294aa307e65342b8c5f1944b684628c678cf3dec6f3fd637f7b76a790fa"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/samtools_stats.html",
-      "bytes": 2314,
-      "sha256": "8a0faa1af121c59b0402ca3a9e720c8f14490e83422c5ab7bfcacd7a5848958d"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/RNA-seq processing/winnowmap.html",
-      "bytes": 2797,
-      "sha256": "10924165be6f2cc40692eababfe744da0f6c53b22a23e5a407ff86bf002ee163"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/CEMiTool.html",
-      "bytes": 2162,
-      "sha256": "4c4d99a7d88c29707d8b2bcc4fe861424f88c85e8d07b8677fce9c086fa3b1b4"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/clusterProfiler.html",
-      "bytes": 2009,
-      "sha256": "f90c54a65beb6f1a0fffed0f37ff40cacababe895e0690f5d66aead0481880ed"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/DESeq2.html",
-      "bytes": 2211,
-      "sha256": "3eebbee70d6cfb79aabcb04258bc79f6f59a26367f0ecbf1c0877726f34966d1"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/edgeR.html",
-      "bytes": 3847,
-      "sha256": "cadb06784b065e83d0823c5cbc0fd65414e6556cb9c1bb18450ce53a4f8acabe"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/fgsea.html",
-      "bytes": 1931,
-      "sha256": "37bed7022dac79347a1595a65e06a88f8e34523b903fea30c6087ac3ad93a083"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/GENIE3.html",
-      "bytes": 2053,
-      "sha256": "bc6c6c6c229b5e475e1e477dda3e915d943ae9cac194c33b3a5c2e6b26bef2fc"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/limma.html",
-      "bytes": 2466,
-      "sha256": "74d251f4b2c3069aca5152d192c6d006f99160cefc6e8cc679e429a1f7839145"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/topGO.html",
-      "bytes": 2531,
-      "sha256": "8785fe2931e28d1a8154d87f58ae3680c57c12a4ddeb56a4f9f6618c8112f516"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Offline manuals/Statistical packages/WGCNA.html",
-      "bytes": 2558,
-      "sha256": "7b3587745413a955b1997cfc88097c1b165fe8e26cb4b7c76e708b4c8449b8ae"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Optional Workflows and Reproducibility.html",
-      "bytes": 6120,
-      "sha256": "468190d155eb11764e6e76da76e81880ada4829de3f9d3c07ae62ac4ad859ef4"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Output files.md",
-      "bytes": 11193,
-      "sha256": "589955d993eab1bc44874a542bae3e516c904ccce4daead2ec488fe99f7e2b79"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Package layout.md",
-      "bytes": 2845,
-      "sha256": "ab6546f65fd3f7e8a2776ebb706c7a7de4cd212b285d8d6977a95f314cabb9ed"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Package Updates.html",
-      "bytes": 8313,
-      "sha256": "8150f86bda38a73d42d6203a506c8eb2cfd57402fe5ada9f582db74128a33c66"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Portable current workflows.md",
-      "bytes": 4869,
-      "sha256": "6e8dbeb7a960e0d6e0a229367ded60c64336a4712bcedea7cd45d2b87b4a3224"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Portable Runtime Guide.html",
-      "bytes": 12263,
-      "sha256": "9602e9cd9adfeb6b0cf4fe4a1ff18a35aea003841779322358207ed307573408"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Publication bundle.md",
-      "bytes": 4503,
-      "sha256": "68e216aa45283affc2923ff121c846a44cdb317ff255ed1bd2bef26380017f80"
-    },
-    {
-      "path": "Software Core/Application/Documentation/RNA-seq Processing Guide.html",
-      "bytes": 50916,
-      "sha256": "acf351fe0f36a7dba3bacd17c615ba798c45863c404ea2095da8ea999fc0ce66"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Scientific rationale.md",
-      "bytes": 5394,
-      "sha256": "2c7671ca5f2f29075c3a8f50f498582f564e3c433c6a37504d0d2fd60a133404"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Shared Database Library.md",
-      "bytes": 6556,
-      "sha256": "07e1d0d2a34af6b307b45cda52f1abb85cc50bee761f74bf6b37e7e4714c0e3f"
-    },
-    {
-      "path": "Software Core/Application/Documentation/SnapGene and GenBank references.md",
-      "bytes": 4121,
-      "sha256": "48e971dbebd4a304adcb93c5f1f4d21033eed61be7629eefc64727d58c0c3d8a"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Software Workflow Map.html",
-      "bytes": 851294,
-      "sha256": "bd49dc8f10c572356a3f8e3e1f09775e29884ae31a3bed9573d547771431538e"
-    },
-    {
-      "path": "Software Core/Application/Documentation/STRING and manual Excel update.txt",
-      "bytes": 7585,
-      "sha256": "9925852dc3ff0cecc16254d93b82f30c6ca390f5f1cffa15ad7d2202a5b6e9a2"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Third-party tools.md",
-      "bytes": 5446,
-      "sha256": "7446d2f369fc604ee265af2b40a47da8e59b58efda8b41ded006b4001fb3c27f"
-    },
-    {
-      "path": "Software Core/Application/Documentation/TOmicsVis and Shiny-Seq comparison.md",
-      "bytes": 8323,
-      "sha256": "d1be5dc63964da55d10fc9152cac18aad5a313ebc7c77682ef5b48585aeb1d15"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Troubleshooting.md",
-      "bytes": 9010,
-      "sha256": "fe66f077a005fa3cd6bbf1fb45da802e816ef4152a7a50bee8450322cfecf5f9"
-    },
-    {
-      "path": "Software Core/Application/Documentation/User Guide.html",
-      "bytes": 34058,
-      "sha256": "e239f1d2c61056e0e74f419623c91c65763d62c26d1bf1ab98682393781e5dcc"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Visualization typography controls.md",
-      "bytes": 2812,
-      "sha256": "afb245a5a79ea0b3922d54e8711e3697ab4cf5cc9ad2453765bdc3ddc8ca9f4d"
-    },
-    {
-      "path": "Software Core/Application/Documentation/Workflow and result maps.md",
-      "bytes": 4297,
-      "sha256": "5d4fdd093b3b7544e726006a8b34570e5fdf1979a596dc4217dcc4eb138ba25e"
-    },
-    {
       "path": "Software Core/Application/Examples/Practice samples/DE/annotation.tsv",
       "bytes": 15330,
       "sha256": "339782f5c07f442057b91198ea87174579847c37fada8a1f13e105f36836d623"
@@ -1023,21 +1038,6 @@
       "path": "Software Core/Application/Examples/Practice samples/DE/sample metadata.tsv",
       "bytes": 219,
       "sha256": "c4091dcae4a6d4a5726d494c8b8bcd320ac68450741155e0cf1e664691441cb5"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/Functional/config.template.json",
-      "bytes": 1386,
-      "sha256": "1061938196d9cadc648d0f8ca8067b86eefd46c98d85f20562c9117fa0e48091"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/Functional/custom mapping.tsv",
-      "bytes": 19061,
-      "sha256": "5b410c83b3d168391ca0e108c469ae30fdecc82af7485c489f7f5d3d44dbe4ed"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/Functional/custom universe.tsv",
-      "bytes": 1806,
-      "sha256": "bf09da62d47213233dff2e6129aafa9507670a545679a55bcb7b0b7b02902a06"
     },
     {
       "path": "Software Core/Application/Examples/Practice samples/Functional/DrugA vs Control.tsv",
@@ -1063,6 +1063,21 @@
       "path": "Software Core/Application/Examples/Practice samples/Functional/EXPECTED DrugB mapped down genes.tsv",
       "bytes": 471,
       "sha256": "61c01b6cadb63044fb5898b796434b8f36a306a56cc5d409b96aaf452cfa0e81"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/config.template.json",
+      "bytes": 1386,
+      "sha256": "1061938196d9cadc648d0f8ca8067b86eefd46c98d85f20562c9117fa0e48091"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/custom mapping.tsv",
+      "bytes": 19061,
+      "sha256": "5b410c83b3d168391ca0e108c469ae30fdecc82af7485c489f7f5d3d44dbe4ed"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/Functional/custom universe.tsv",
+      "bytes": 1806,
+      "sha256": "bf09da62d47213233dff2e6129aafa9507670a545679a55bcb7b0b7b02902a06"
     },
     {
       "path": "Software Core/Application/Examples/Practice samples/Functional/normalized counts.tsv",
@@ -1100,6 +1115,16 @@
       "sha256": "4abec1cc57a628df725c13eb517bd5797b344cd1cede97c2357dd50fa2ee9363"
     },
     {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/Retained example results/Gene pair predictions.xlsx",
+      "bytes": 5043,
+      "sha256": "f17c16bd9f05305d5ff346e968bebc7068e886b7b25b52ca5dab1aa80864f786"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/OpDetect/Retained example results/Predicted operons.xlsx",
+      "bytes": 3618,
+      "sha256": "1082ce9b30d2ca280f65aba809573496b59d368062d0469911b44c311b535a66"
+    },
+    {
       "path": "Software Core/Application/Examples/Practice samples/OpDetect/config.template.json",
       "bytes": 700,
       "sha256": "5dae9808fde0addbaf623f77221c796af93e952e9f7b69ed5c83cb918312d731"
@@ -1130,14 +1155,14 @@
       "sha256": "2385aa139e6e9726ccdcfe88262654fcf355e2cfb2e49f16a9eb1a562f370099"
     },
     {
-      "path": "Software Core/Application/Examples/Practice samples/OpDetect/Retained example results/Gene pair predictions.xlsx",
-      "bytes": 5043,
-      "sha256": "f17c16bd9f05305d5ff346e968bebc7068e886b7b25b52ca5dab1aa80864f786"
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_DirectRNA_3/synthetic-signal.pod5",
+      "bytes": 27176,
+      "sha256": "7c00e9ce3a8be2e7f7ecb22cce1fb8da9a0d49523f9004c2d189218b4c217ed4"
     },
     {
-      "path": "Software Core/Application/Examples/Practice samples/OpDetect/Retained example results/Predicted operons.xlsx",
-      "bytes": 3618,
-      "sha256": "1082ce9b30d2ca280f65aba809573496b59d368062d0469911b44c311b535a66"
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_DirectRNA_4/synthetic-signal.pod5",
+      "bytes": 27160,
+      "sha256": "eac6309b9e113da6934dd26c9d0e8c1010bca7a44ce31a3762a604d75f8120e0"
     },
     {
       "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_cDNA_1/synthetic-signal.pod5",
@@ -1150,24 +1175,19 @@
       "sha256": "0324b2ab21f834718cdd2e57944439add9e34ec77d8d2ce6f58f357d45390983"
     },
     {
-      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_DirectRNA_3/synthetic-signal.pod5",
-      "bytes": 27176,
-      "sha256": "7c00e9ce3a8be2e7f7ecb22cce1fb8da9a0d49523f9004c2d189218b4c217ed4"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Control_DirectRNA_4/synthetic-signal.pod5",
-      "bytes": 27160,
-      "sha256": "eac6309b9e113da6934dd26c9d0e8c1010bca7a44ce31a3762a604d75f8120e0"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/samples.template.csv",
-      "bytes": 643,
-      "sha256": "1eb8fc64766f65ef5ab3151ac9603cca09d5207ae0392ce5594304628fdb3237"
-    },
-    {
       "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/SIGNAL TRUTH.json",
       "bytes": 4999,
       "sha256": "7b30a231ce80f9c16d1dcae8425c192e5861e0899eb3bfa13cab6d4814b21146"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_DirectRNA_3/synthetic-signal.pod5",
+      "bytes": 27136,
+      "sha256": "2b8c9033161db7dc0b02310e938e2f5f47e4e0fa08567d2352d95b5d6d29b15e"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_DirectRNA_4/synthetic-signal.pod5",
+      "bytes": 27144,
+      "sha256": "735e50feb738038e25c1f0d506935c080184fad32bc291fbe5de1cd4aa022b69"
     },
     {
       "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_cDNA_1/synthetic-signal.pod5",
@@ -1180,14 +1200,9 @@
       "sha256": "f1ec4b4eecc5f92d624d5265099ff502d8ed6fe9c1549fada2d89e4f0e6accf8"
     },
     {
-      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_DirectRNA_3/synthetic-signal.pod5",
-      "bytes": 27136,
-      "sha256": "2b8c9033161db7dc0b02310e938e2f5f47e4e0fa08567d2352d95b5d6d29b15e"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/Treatment_DirectRNA_4/synthetic-signal.pod5",
-      "bytes": 27144,
-      "sha256": "735e50feb738038e25c1f0d506935c080184fad32bc291fbe5de1cd4aa022b69"
+      "path": "Software Core/Application/Examples/Practice samples/POD5-format-only/samples.template.csv",
+      "bytes": 643,
+      "sha256": "1eb8fc64766f65ef5ab3151ac9603cca09d5207ae0392ce5594304628fdb3237"
     },
     {
       "path": "Software Core/Application/Examples/Practice samples/PRACTICE FILES.json",
@@ -1215,11 +1230,6 @@
       "sha256": "c0aeadd145ac676eb627989b6a31a25b5a6e5b76bce7fbf640cd72a8ec2156a5"
     },
     {
-      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/annotation.gff3",
-      "bytes": 4369,
-      "sha256": "dd4e28c9900de1fe2415e7e304b79c75a7c443e53ac3bcd2064c4b6d73348a76"
-    },
-    {
       "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Control_ont_cdna.fastq.gz",
       "bytes": 15620,
       "sha256": "a34372decefea886d59220b9a71826178bf969bdd081c81bebc5d36b66675bf4"
@@ -1245,16 +1255,6 @@
       "sha256": "a4b0ad9b443b8aedbb3d5836b2f9d3dcc4c1810cb6b85d1b48e724ee68705390"
     },
     {
-      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/project.template.json",
-      "bytes": 4143,
-      "sha256": "a45e194604d24fd46ae77e092f1080ec9a60b7e6c8cfb70c76fc4b08dfb410a4"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/reference.fasta",
-      "bytes": 36475,
-      "sha256": "dd7ec1d7c473ffe49ecf4c98ea0316521dc0b27ffb02e46690b1678910d022dd"
-    },
-    {
       "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/Treatment_ont_cdna.fastq.gz",
       "bytes": 16125,
       "sha256": "bc4051ab31d3e2ea5d0dc921d2c3667bbee6593cbb0bd213336104d728c86be4"
@@ -1275,6 +1275,26 @@
       "sha256": "55c714a62b838b961cec01bc80935066b8170c2cb11acf87653555123cded001"
     },
     {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/annotation.gff3",
+      "bytes": 4369,
+      "sha256": "dd4e28c9900de1fe2415e7e304b79c75a7c443e53ac3bcd2064c4b6d73348a76"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/project.template.json",
+      "bytes": 4143,
+      "sha256": "a45e194604d24fd46ae77e092f1080ec9a60b7e6c8cfb70c76fc4b08dfb410a4"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/RNA-FASTQ/reference.fasta",
+      "bytes": 36475,
+      "sha256": "dd7ec1d7c473ffe49ecf4c98ea0316521dc0b27ffb02e46690b1678910d022dd"
+    },
+    {
+      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/Retained example results/Final TU Table.xlsx",
+      "bytes": 8211,
+      "sha256": "017e6b3406feacfd3b0db199c1600ae4782d32313f7ac3ab84a2ea0b6273a030"
+    },
+    {
       "path": "Software Core/Application/Examples/Practice samples/rSeqTU/config.template.json",
       "bytes": 226,
       "sha256": "a7d9e369424518afc0c55108ae42efe91a27083210fa33e4d0df63c84abdafdf"
@@ -1283,11 +1303,6 @@
       "path": "Software Core/Application/Examples/Practice samples/rSeqTU/reference.fasta",
       "bytes": 24614,
       "sha256": "d24d2af147edd401d18803009b476e7d4078af7450c563f00a05c4deb739ddc7"
-    },
-    {
-      "path": "Software Core/Application/Examples/Practice samples/rSeqTU/Retained example results/Final TU Table.xlsx",
-      "bytes": 8211,
-      "sha256": "017e6b3406feacfd3b0db199c1600ae4782d32313f7ac3ab84a2ea0b6273a030"
     },
     {
       "path": "Software Core/Application/Examples/Practice samples/rSeqTU/synthetic.bam",
@@ -1335,11 +1350,6 @@
       "sha256": "ea88a557fc0f2456854063bf67a19ffb76cd3427b57d0f640f28ff26abbea62e"
     },
     {
-      "path": "Software Core/Application/Maintenance/maintenance_wsl.ps1",
-      "bytes": 1408,
-      "sha256": "ffde85497b96b05b5fe17d0dbc6d7ac32bb6b2f4fa9db5c218c6214a0f16485f"
-    },
-    {
       "path": "Software Core/Application/Maintenance/Open Linux Terminal.bat",
       "bytes": 478,
       "sha256": "d5ce600e0b34270965a606bd2b4dc83601a610b451d92838c2b63389e96c0966"
@@ -1348,6 +1358,11 @@
       "path": "Software Core/Application/Maintenance/Uninstall Bacterial RNA Analysis.bat",
       "bytes": 433,
       "sha256": "607776a430169e4b7b42627fdd6665b04a065f8228ad404339fdd6ec6ed02981"
+    },
+    {
+      "path": "Software Core/Application/Maintenance/maintenance_wsl.ps1",
+      "bytes": 1408,
+      "sha256": "ffde85497b96b05b5fe17d0dbc6d7ac32bb6b2f4fa9db5c218c6214a0f16485f"
     },
     {
       "path": "Software Core/Application/Maintenance/uninstall_environment.ps1",
@@ -1491,8 +1506,8 @@
     },
     {
       "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/opdetect_native_gui.ps1",
-      "bytes": 15365,
-      "sha256": "711b77a603fcc1e3964a1f903f5dd02e50c3918f37fd97249b7364771e0d8459"
+      "bytes": 15138,
+      "sha256": "ab7a89c13b84af5a6c91a18d20167dde1f3ba7232be03dd8c4d8d485b045a31d"
     },
     {
       "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/OpDetect/App/open_opdetect_terminal.ps1",
@@ -1625,21 +1640,6 @@
       "sha256": "1c8eb28754c7864ba2b1371bab5592201234082eacbfc234c959b39e13fa9e63"
     },
     {
-      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU backend.R",
-      "bytes": 74192,
-      "sha256": "755b0d4c90b8cb28415dfd216bf7f15511052e684aea9ee0597f0a46c9aec332"
-    },
-    {
-      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU GUI.ps1",
-      "bytes": 144952,
-      "sha256": "2bfba50ff1cc05beaa42ba6d4e7d5bcf6adb54807889b88aea5f80021bcbad3e"
-    },
-    {
-      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Instructions.html",
-      "bytes": 91242,
-      "sha256": "a9c4fd858c4a2d80be805389a0fb9911c60328293d0cd3eaf028e67f783b860a"
-    },
-    {
       "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/TU Architecture/App/tu_architecture_gui.ps1",
       "bytes": 23644,
       "sha256": "8aedaf24955f59360ebf5cf50ad5d4e25d0d2cf1f3cfa1e319d4f3c950852edb"
@@ -1648,6 +1648,21 @@
       "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/TU Architecture/Instructions.html",
       "bytes": 11525,
       "sha256": "553da6dbe5ce80585d5a1cd1724613301e1503ea8d0d221283b5d81e12d69f97"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU GUI.ps1",
+      "bytes": 144952,
+      "sha256": "2bfba50ff1cc05beaa42ba6d4e7d5bcf6adb54807889b88aea5f80021bcbad3e"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Application Files/rSeqTU backend.R",
+      "bytes": 74192,
+      "sha256": "755b0d4c90b8cb28415dfd216bf7f15511052e684aea9ee0597f0a46c9aec332"
+    },
+    {
+      "path": "Software Core/Application/Modules/Operon Prediction Suite/Applications/rSeqTU/Instructions.html",
+      "bytes": 91242,
+      "sha256": "a9c4fd858c4a2d80be805389a0fb9911c60328293d0cd3eaf028e67f783b860a"
     },
     {
       "path": "Software Core/Application/Modules/Scientific Expansion/Backend/science_job.py",
@@ -1750,11 +1765,6 @@
       "sha256": "f84592b19ee7caf7dfc1b3a4e0e6d698fdd12a73c159c37ed751f55b5443c0f4"
     },
     {
-      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/Knowledge/manifest.json",
-      "bytes": 625,
-      "sha256": "dc5136da1eda8469d10040374c53bc77c7c876785fa7d00ec965b4fcecdb93a5"
-    },
-    {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/Knowledge/README.md",
       "bytes": 1029,
       "sha256": "232cafcff8e9c7faa2f69631b59cf0067295bc4cd7db7697dfea1fc84b8ec07e"
@@ -1763,6 +1773,11 @@
       "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/Knowledge/STRING-12.5-species.txt",
       "bytes": 1023159,
       "sha256": "4bb4c99c14db8d695decadf3b403a5b87ac490b468a842cbc54ec2e412400fec"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/Knowledge/manifest.json",
+      "bytes": 625,
+      "sha256": "dc5136da1eda8469d10040374c53bc77c7c876785fa7d00ec965b4fcecdb93a5"
     },
     {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Assets/SwissBioPics/images/bacteria-coccus-one-membrane.svg",
@@ -1845,11 +1860,6 @@
       "sha256": "8baed154d5445331332527dd2da7f8864ba8415743bbad3ab71656e094c821cb"
     },
     {
-      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/counts_example.tsv",
-      "bytes": 22833,
-      "sha256": "183fa91483e411bf4ef7e7fc09c95eabe19105606db2e15b63b3fa25190e1801"
-    },
-    {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Differential Expression example inputs.xlsx",
       "bytes": 9191,
       "sha256": "534b8c816b9ef5ed118399b545e55a255e04fb9d1951a7325d94007e1124e032"
@@ -1860,11 +1870,6 @@
       "sha256": "15f37575d8c14a5e5ce121355bf3bc168879ee1163ecea92f39a52a9a3989479"
     },
     {
-      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/gene_coordinates_example.tsv",
-      "bytes": 8706,
-      "sha256": "25ea5b337b8dd601c9376f8b70c23939219ac5a77d07631a9319ad9cb9d34761"
-    },
-    {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/GO Enrichment and Pathways example inputs.xlsx",
       "bytes": 9542,
       "sha256": "5987e798529dca01fee1fc2decda612b4fa3cc2366e5cd212da504203de07eb6"
@@ -1873,16 +1878,6 @@
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/KEGG_gene_ID_mapping_template.tsv",
       "bytes": 22,
       "sha256": "626a33115e1bf6f70c32e2efc457de5f364316b35535f1440f71fcbd4b2bf37d"
-    },
-    {
-      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/combined.json",
-      "bytes": 18015,
-      "sha256": "06bd762eb29f18479548a03399ed6fed2e65fb0b4ee565cfa1948415b617aa41"
-    },
-    {
-      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/de.json",
-      "bytes": 5976,
-      "sha256": "03117b6e8738958d29d54676a2083d39d2eff69fb9bb0317b0380d9d4e6901b6"
     },
     {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual Co-expression and Network input.xlsx",
@@ -1910,14 +1905,24 @@
       "sha256": "16589d4629f50676d2730ac958063a1afa5a47cfa484cec3e88f01d0e6ed95d6"
     },
     {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual TU Architecture input.xlsx",
+      "bytes": 12018,
+      "sha256": "9937461662dbf9c1f1be9c646a1984ef2735cc48da06d87132c0f7d1bf0e614b"
+    },
+    {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual Transcript Discovery input.xlsx",
       "bytes": 9851,
       "sha256": "3b288b69979d1d8d78b79fe1a42c8cdd89627bd46ff0878a6bd3616a09936a00"
     },
     {
-      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/Manual TU Architecture input.xlsx",
-      "bytes": 12018,
-      "sha256": "9937461662dbf9c1f1be9c646a1984ef2735cc48da06d87132c0f7d1bf0e614b"
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/combined.json",
+      "bytes": 18015,
+      "sha256": "06bd762eb29f18479548a03399ed6fed2e65fb0b4ee565cfa1948415b617aa41"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/de.json",
+      "bytes": 5976,
+      "sha256": "03117b6e8738958d29d54676a2083d39d2eff69fb9bb0317b0380d9d4e6901b6"
     },
     {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/Manual input workbooks/network.json",
@@ -1945,14 +1950,24 @@
       "sha256": "8186c1f5a3fde18369629513b6f706e965c2cdd423ef1c3b8b8bcf7bf8afc1f5"
     },
     {
-      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/metadata_example.tsv",
-      "bytes": 410,
-      "sha256": "b9ccda40aa27247a270552573878be7628c8ba62c182d681a7571606028386db"
-    },
-    {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/README.txt",
       "bytes": 3066,
       "sha256": "8a1d80f5afe99864646f8a8dc78691c9dc1490c36bd47f72c49f48208dfc5db3"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/counts_example.tsv",
+      "bytes": 22833,
+      "sha256": "183fa91483e411bf4ef7e7fc09c95eabe19105606db2e15b63b3fa25190e1801"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/gene_coordinates_example.tsv",
+      "bytes": 8706,
+      "sha256": "25ea5b337b8dd601c9376f8b70c23939219ac5a77d07631a9319ad9cb9d34761"
+    },
+    {
+      "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/metadata_example.tsv",
+      "bytes": 410,
+      "sha256": "b9ccda40aa27247a270552573878be7628c8ba62c182d681a7571606028386db"
     },
     {
       "path": "Software Core/Application/Modules/Shared Downstream Components/Examples/regulators_example.tsv",
@@ -2200,11 +2215,6 @@
       "sha256": "8a29023a86fd9afecbddec955391605469a329adb2bd2509f9c59594c776291f"
     },
     {
-      "path": "Software Core/Application/Runtime/Assets/openssh/clients/libcrypto.dll",
-      "bytes": 1769032,
-      "sha256": "4652e861c0335ee80a51306ceab75aa35c8865b235f97ce7dd5a0fd9dab44b5d"
-    },
-    {
       "path": "Software Core/Application/Runtime/Assets/openssh/clients/LICENSE.txt",
       "bytes": 21552,
       "sha256": "568c41f330a50a7d2d2eba9d3f7807caaaf4e091705ab6652ec26a3f9d1acfdb"
@@ -2213,6 +2223,11 @@
       "path": "Software Core/Application/Runtime/Assets/openssh/clients/NOTICE.txt",
       "bytes": 36008,
       "sha256": "2cd5f5d0064bc909dfe0f0fc8f4787882c7c379f2730d89e5faa0c2bc57c620b"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/openssh/clients/libcrypto.dll",
+      "bytes": 1769032,
+      "sha256": "4652e861c0335ee80a51306ceab75aa35c8865b235f97ce7dd5a0fd9dab44b5d"
     },
     {
       "path": "Software Core/Application/Runtime/Assets/openssh/clients/scp.exe",
@@ -2260,9 +2275,29 @@
       "sha256": "8ef9ed0b1a5e1d113c4ba59e0307d6dba1ced1f5ed966c8bbcb5f87b4f6ce439"
     },
     {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/SDL2.dll",
+      "bytes": 2401788,
+      "sha256": "2e44d5bae9a97859eccde14ad4467df14bae7468594bba7fe8eb417f517ce31b"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/SDL2_image.dll",
+      "bytes": 137439,
+      "sha256": "dfdfda9af071d1b8a5ed80732821fe5146ec32a06ead120d3a12d4da5ee13b86"
+    },
+    {
       "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/freebl3.dll",
       "bytes": 1290063,
       "sha256": "88e0b544636aa4d1d67d627289cf28aa6f46c52e89830212727c1cbbe8eb31e4"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libLerc.dll",
+      "bytes": 803103,
+      "sha256": "1ffee78579c25b073267bcac8d0a6045d9bd446e010c7953b569b2629ca8a58a"
+    },
+    {
+      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libSvtAv1Enc-4.dll",
+      "bytes": 7566075,
+      "sha256": "34f015c70ac283ba90bf5bbe0fec6e6af0fcbd50762566826405c8ccfade6e75"
     },
     {
       "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libaom.dll",
@@ -2700,11 +2735,6 @@
       "sha256": "af1ea69faa321706baa64c02ea0f36c1cfa8c136c4fae02e7f4074b670060043"
     },
     {
-      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libLerc.dll",
-      "bytes": 803103,
-      "sha256": "1ffee78579c25b073267bcac8d0a6045d9bd446e010c7953b569b2629ca8a58a"
-    },
-    {
       "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/liblz4.dll",
       "bytes": 161286,
       "sha256": "5e83fd34144fa033c12e22718317ec2123f8a3460903932b0bfddb8aad379cfd"
@@ -2925,11 +2955,6 @@
       "sha256": "b70223508ddf99b98bacfb9d1484e729dcb9922982137f842e601a969da7a17c"
     },
     {
-      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libSvtAv1Enc-4.dll",
-      "bytes": 7566075,
-      "sha256": "34f015c70ac283ba90bf5bbe0fec6e6af0fcbd50762566826405c8ccfade6e75"
-    },
-    {
       "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/libsystre-0.dll",
       "bytes": 11002,
       "sha256": "f933efd15c898dd2040e21f15801e3c7dc186f5b2cee353c9747afc9e5b54000"
@@ -3050,16 +3075,6 @@
       "sha256": "a812b50865ffcc7ddd43f9c33e9bb1ed7b3501c1f847ee99ede8d4b4a4a93742"
     },
     {
-      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/SDL2.dll",
-      "bytes": 2401788,
-      "sha256": "2e44d5bae9a97859eccde14ad4467df14bae7468594bba7fe8eb417f517ce31b"
-    },
-    {
-      "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/SDL2_image.dll",
-      "bytes": 137439,
-      "sha256": "dfdfda9af071d1b8a5ed80732821fe5146ec32a06ead120d3a12d4da5ee13b86"
-    },
-    {
       "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/bin/smime3.dll",
       "bytes": 175414,
       "sha256": "f358e647c781335f2796052637f73476d1c1f446d20885e5e7b53b91f4502246"
@@ -3123,21 +3138,6 @@
       "path": "Software Core/Application/Runtime/Assets/qemu/ucrt64/share/qemu/vgabios.bin",
       "bytes": 38912,
       "sha256": "a7ea86bb06a58ff969fd0942e73b8eae00cb58e4c90bccbd900f6a3a01f54fbb"
-    },
-    {
-      "path": "Software Core/Application/Runtime/opdetect-source-closure.json",
-      "bytes": 4767,
-      "sha256": "55247986c23108ebe980bf62277ef5dfaf8d0fee294b59f62a76b0f7a8e529c0"
-    },
-    {
-      "path": "Software Core/Application/Runtime/qualified-execution-profile.json",
-      "bytes": 19921,
-      "sha256": "f4e73a253e67682ff6895a5ba923a88afc67c218128a4830f1a661f885be906f"
-    },
-    {
-      "path": "Software Core/Application/Runtime/runtime-manifest.json",
-      "bytes": 46647,
-      "sha256": "345b5272c8c792ee3cc62c7b8c0c8c40cdafddd8422ae627acf878efa03f02a1"
     },
     {
       "path": "Software Core/Application/Runtime/Support/bundled_runtime_client.ps1",
@@ -3236,8 +3236,8 @@
     },
     {
       "path": "Software Core/Application/Runtime/Support/qualified_runtime_admission.ps1",
-      "bytes": 5766,
-      "sha256": "2d64ad95465d7875b75bb50fd05779e71d3fd1835ceec1eae3b902ce50ad175a"
+      "bytes": 5687,
+      "sha256": "e358d7fef3654b5a4dd19780378f65020b36c3034f7006582d1c45c38bd07b30"
     },
     {
       "path": "Software Core/Application/Runtime/Support/receive_native_results.ps1",
@@ -3271,28 +3271,28 @@
     },
     {
       "path": "Software Core/Application/Runtime/Support/runtime_scope.ps1",
-      "bytes": 26955,
-      "sha256": "dda09de67a207cf5562cc3aa33204382434a2114e745026d51b55da05587eb07"
+      "bytes": 28104,
+      "sha256": "77f08bd9dbd7c0af24084c8d15dba031d3a7ce013ef055c52c651a5925b33c47"
     },
     {
-      "path": "Software Core/Application/Tools/PackageMaintenance/package-catalog.json",
-      "bytes": 165827,
-      "sha256": "a2d6d7382b8adfba6e120af528cb537e610580fcdb979c703b7151a9b8dd98b2"
+      "path": "Software Core/Application/Runtime/opdetect-source-closure.json",
+      "bytes": 4767,
+      "sha256": "55247986c23108ebe980bf62277ef5dfaf8d0fee294b59f62a76b0f7a8e529c0"
     },
     {
-      "path": "Software Core/Application/Tools/PackageMaintenance/Package-Maintenance.ps1",
-      "bytes": 36865,
-      "sha256": "7fdda3242eff0369fe475ce3e64b280c2c370d24a208dc9be23db11fb4b27340"
+      "path": "Software Core/Application/Runtime/portable-release.json",
+      "bytes": 225,
+      "sha256": "d65eb7aa8235b9e1c862d42228bafd0f0b39ef56dd791b9674973025f30a5101"
     },
     {
-      "path": "Software Core/Application/Tools/PackageMaintenance/package_worker.py",
-      "bytes": 33003,
-      "sha256": "26694486733e34c5c615ae320f524dbcf31788ba47de1d9e656acd557c2b9671"
+      "path": "Software Core/Application/Runtime/qualified-execution-profile.json",
+      "bytes": 19854,
+      "sha256": "60b34a68c814c885124525a7354a214f9c368189f63ffe3aa4d28dfc01c270b9"
     },
     {
-      "path": "Software Core/Application/Tools/PackageMaintenance/README.md",
-      "bytes": 1323,
-      "sha256": "b109334d9ce655f06cfb03cfd50695960765a2314bc6e9bdae05ee11b9d01dba"
+      "path": "Software Core/Application/Runtime/runtime-manifest.json",
+      "bytes": 45400,
+      "sha256": "025a88b30300ac076408fa2006b63c67bcd295d1455ff6aed6ac84fc4bc3a22a"
     },
     {
       "path": "Software Core/Application/Tools/POD5 GPU/GPU GUIDE.html",
@@ -3310,19 +3310,39 @@
       "sha256": "867b660818c25815c1d5b3abbcbb83beb9ba7d717be2592ae47a5234368e4474"
     },
     {
+      "path": "Software Core/Application/Tools/PackageMaintenance/Package-Maintenance.ps1",
+      "bytes": 36467,
+      "sha256": "d425615bfa63629cae1c2905888ad08a2a32b9d0a69716abaa0d1e1a5b832099"
+    },
+    {
+      "path": "Software Core/Application/Tools/PackageMaintenance/README.md",
+      "bytes": 1323,
+      "sha256": "b109334d9ce655f06cfb03cfd50695960765a2314bc6e9bdae05ee11b9d01dba"
+    },
+    {
+      "path": "Software Core/Application/Tools/PackageMaintenance/package-catalog.json",
+      "bytes": 165827,
+      "sha256": "a2d6d7382b8adfba6e120af528cb537e610580fcdb979c703b7151a9b8dd98b2"
+    },
+    {
+      "path": "Software Core/Application/Tools/PackageMaintenance/package_worker.py",
+      "bytes": 33003,
+      "sha256": "26694486733e34c5c615ae320f524dbcf31788ba47de1d9e656acd557c2b9671"
+    },
+    {
       "path": "Software Core/Application/Tools/Updater/Install-Update.ps1",
       "bytes": 34039,
       "sha256": "058b7cdb4796c279d3b14d8b3b9a0e42669d0b16ec20a8bfbf02a40cb6c337f0"
     },
     {
       "path": "Software Core/Application/Tools/Updater/README.md",
-      "bytes": 3141,
-      "sha256": "392b87551d48e4b69fd99d7a645110a65729d7c6f85af9610022550e18a032c6"
+      "bytes": 3674,
+      "sha256": "1cf9fb7a733bf29fcb71616c6e28756098785c8198f74358b7c7bd248ea711f5"
     },
     {
-      "path": "Software Core/Licenses/conda-declared-license-index.json",
-      "bytes": 339686,
-      "sha256": "aa40fa98529dfb15aa50853fa3ff506c13137da97307adfb3e483570423d0c79"
+      "path": "Software Core/Application/Tools/Updater/Update-GitHub.ps1",
+      "bytes": 22923,
+      "sha256": "0d962074724df1b6e1cca18fd8fcc49ac5776b296190876f5bc966dad2b85d6c"
     },
     {
       "path": "Software Core/Licenses/OpDetect-GPL-3.0.txt",
@@ -3345,9 +3365,34 @@
       "sha256": "bb49913a0454472acd35d96678c32c244fbdf252a3f4d00963e5480555d1d0cf"
     },
     {
-      "path": "Software Core/Licenses/python-wheel-notice-index.json",
-      "bytes": 79800,
-      "sha256": "f2eb874cb7acb3dd103c8e005f94018631580907a505e159e4880246d7374771"
+      "path": "Software Core/Licenses/Python-wheel-notices/Markdown-0-7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca.txt",
+      "bytes": 1650,
+      "sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/MarkupSafe-0-489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea.txt",
+      "bytes": 1475,
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Pillow-0-2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1.txt",
+      "bytes": 31127,
+      "sha256": "2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Pygments-0-0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0.txt",
+      "bytes": 10873,
+      "sha256": "0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Pygments-1-a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17.txt",
+      "bytes": 1331,
+      "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+    },
+    {
+      "path": "Software Core/Licenses/Python-wheel-notices/Werkzeug-0-3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b.txt",
+      "bytes": 1475,
+      "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
     },
     {
       "path": "Software Core/Licenses/Python-wheel-notices/absl-py-0-6282ee76cca569083b5b998b9f816ba1032e127b8dc7c46942b86477fc6fbfa5.txt",
@@ -3515,11 +3560,6 @@
       "sha256": "41d49dd406aa0e1548a6d5f21a30d6bf638b3cd96eb7289dd348d83ed2e40392"
     },
     {
-      "path": "Software Core/Licenses/Python-wheel-notices/Markdown-0-7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca.txt",
-      "bytes": 1650,
-      "sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca"
-    },
-    {
       "path": "Software Core/Licenses/Python-wheel-notices/markdown-it-py-0-4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484.txt",
       "bytes": 1078,
       "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
@@ -3528,11 +3568,6 @@
       "path": "Software Core/Licenses/Python-wheel-notices/markdown-it-py-1-792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473.txt",
       "bytes": 1073,
       "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
-    },
-    {
-      "path": "Software Core/Licenses/Python-wheel-notices/MarkupSafe-0-489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea.txt",
-      "bytes": 1475,
-      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
     },
     {
       "path": "Software Core/Licenses/Python-wheel-notices/matplotlib-0-5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc.txt",
@@ -3600,11 +3635,6 @@
       "sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26"
     },
     {
-      "path": "Software Core/Licenses/Python-wheel-notices/Pillow-0-2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1.txt",
-      "bytes": 31127,
-      "sha256": "2bdd118e019a61e0f0f14e866a512b7f1fa40fcea645815dbeb741bd8f7df4d1"
-    },
-    {
       "path": "Software Core/Licenses/Python-wheel-notices/protobuf-0-6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d.txt",
       "bytes": 1732,
       "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
@@ -3623,16 +3653,6 @@
       "path": "Software Core/Licenses/Python-wheel-notices/pycparser-0-0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1.txt",
       "bytes": 1543,
       "sha256": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1"
-    },
-    {
-      "path": "Software Core/Licenses/Python-wheel-notices/Pygments-0-0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0.txt",
-      "bytes": 10873,
-      "sha256": "0db603a5f4499f690c4425477ff664c166da325d3acc3b5a8d4de3db072443d0"
-    },
-    {
-      "path": "Software Core/Licenses/Python-wheel-notices/Pygments-1-a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17.txt",
-      "bytes": 1331,
-      "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
     },
     {
       "path": "Software Core/Licenses/Python-wheel-notices/pyparsing-0-a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e.txt",
@@ -3745,11 +3765,6 @@
       "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
     },
     {
-      "path": "Software Core/Licenses/Python-wheel-notices/Werkzeug-0-3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b.txt",
-      "bytes": 1475,
-      "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
-    },
-    {
       "path": "Software Core/Licenses/Python-wheel-notices/wrapt-0-77d2a9159cffe12473f539a71a3e741f35117e61bfd005ebd60c3a1778e2c1f1.txt",
       "bytes": 1304,
       "sha256": "77d2a9159cffe12473f539a71a3e741f35117e61bfd005ebd60c3a1778e2c1f1"
@@ -3763,11 +3778,6 @@
       "path": "Software Core/Licenses/Renderer-original-notices-and-build-inputs.zip",
       "bytes": 64993,
       "sha256": "64f740fd881771dc02c7e9af0393a119563db493d10256cb9db15ecca9136848"
-    },
-    {
-      "path": "Software Core/Licenses/rSeqTU-package-notices.zip",
-      "bytes": 1914676,
-      "sha256": "56e641cc622551ae7438d4635012290da8fa8569dda2b8f6614fc1b898534a8a"
     },
     {
       "path": "Software Core/Licenses/Runtime-payload-notices/3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf.txt",
@@ -3785,28 +3795,39 @@
       "sha256": "9fdabba96fbc46af0ca018f86329f1e06e873b25801732001128d5afca265e36"
     },
     {
-      "path": "Software Core/Licenses/Runtime-payload-notices/d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646.txt",
-      "bytes": 15472,
-      "sha256": "d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646"
-    },
-    {
       "path": "Software Core/Licenses/Runtime-payload-notices/INDEX.json",
       "bytes": 4987,
       "sha256": "6d6f8084922697565cebcaab54f9d64ce73c68022907c213f911fb44afecd84a"
     },
     {
+      "path": "Software Core/Licenses/Runtime-payload-notices/d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646.txt",
+      "bytes": 15472,
+      "sha256": "d315e6cdedc07c478de6992027bfb66f220886c6216fd7e9885ced30c3703646"
+    },
+    {
       "path": "Software Core/Licenses/Ubuntu-original-notices.zip",
       "bytes": 1071802,
       "sha256": "0084e91cbfb3f325939435f787eb5c33b26b02bf6d7524e9e5dea0f47387c825"
+    },
+    {
+      "path": "Software Core/Licenses/conda-declared-license-index.json",
+      "bytes": 339686,
+      "sha256": "aa40fa98529dfb15aa50853fa3ff506c13137da97307adfb3e483570423d0c79"
+    },
+    {
+      "path": "Software Core/Licenses/python-wheel-notice-index.json",
+      "bytes": 79800,
+      "sha256": "f2eb874cb7acb3dd103c8e005f94018631580907a505e159e4880246d7374771"
+    },
+    {
+      "path": "Software Core/Licenses/rSeqTU-package-notices.zip",
+      "bytes": 1914676,
+      "sha256": "56e641cc622551ae7438d4635012290da8fa8569dda2b8f6614fc1b898534a8a"
     }
   ],
+  "source_release_tag": "portable-sources-20261227-73803abe14f3",
   "excluded": [
     "User Data/**",
-    "Software Sources/**",
-    "**/__pycache__/**",
-    "**/*.pyc",
-    "all user results/settings/downloaded databases/development caches"
-  ],
-  "source_delivery": "Separate matching-source hosting is not included in this Core-only asset.",
-  "transfer_revision": "512MiB retry parts; original whole ZIP and all member bytes unchanged"
+    "all user settings/results/downloaded databases/development files"
+  ]
 }

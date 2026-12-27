@@ -1,25 +1,37 @@
-# Verified local ZIP and patch updates
+# Portable software updates
 
-On the RNA processing screen, Portable's **Update from ZIP** button opens this updater after the app closes normally. Save any unsaved project first. Choose the existing Portable folder, a release/patch ZIP and its SHA-256 from the separately supplied release receipt. No network or package update is performed. Keep the source companion and license notices with the installation.
+**Update from GitHub** is beside **Update from ZIP** in the main module chooser and RNA-processing header. It uses:
+https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases
 
-The first patch accepts the exact managed release488 base only. Modified managed files are refused; user settings, cached last-result pointers, logs and unlisted custom files are preserved. A new payload never overwrites an untracked file. Full ZIPs also work for new installations by normal extraction, and can update only the base named in their update manifest. Do not merge/extract a patch over the application.
+1. Save your work and finish or stop analyses normally.
+2. Open **Update from GitHub**, then **Check GitHub**.
+3. Review the version, download size and required space. Choose **Download update**.
+4. Wait for all parts and release members to be verified. Cancellation before installation leaves installed software unchanged.
+5. Close the main application normally. Click **Install verified update**.
+6. Wait for verified completion, close the updater and reopen **Bacterial RNA Analysis.exe**.
 
-The updater requires a local NTFS drive. For exFAT, FAT32 or network storage, extract the complete release into a separate new folder instead of updating in place.
+The update includes the complete publisher-qualified Software Core, launcher and bundled scientific packages. It does not independently upgrade scientific libraries to untested upstream versions. If **Software Sources** is installed, its matching source release is also updated. Source archives remain optional for normal execution.
 
-Large runtime hashes take time. Close all Portable windows, workers and owned VMs normally first. The updater never kills processes. It verifies the archive, base files, staged changes, backups and final target. Changed files retain their access permissions. Backups and a durable journal are retained beside the installed folder; unchanged runtime images are not duplicated by a patch.
+The fixed project repository is contacted over HTTPS. Release-file SHA256 digests, installed base files, downloaded parts, joined archives and every member are verified. The existing journaled installer keeps verified backups and rollback. Only changed files are installed; unchanged images are not duplicated in rollback copies.
 
-## release488 bootstrap
+User Data, cached databases, saved settings and external results are never update payloads. Modified managed files stop an update. A new payload cannot overwrite untracked files. If a locally activated package generation would be incompatible with a new base runtime, the updater asks you to roll it back through **Package updates** first; it does not discard that generation.
 
-release488 predates the built-in button. Download the patch plus the separately supplied `Install-Update.ps1` bootstrap script and check both published hashes. Run the trusted bootstrap script with Windows PowerShell. Select the Portable folder and patch ZIP, then paste the separately published ZIP SHA-256. Do not run a script from an unrecognized sender. No administrator account is required for a user-writable Portable folder.
+No request is made until **Check GitHub** is clicked. No GitHub sign-in or Git installation is needed. If GitHub limits anonymous checks or the network fails, wait and retry; integrity checks are not bypassed. Older installations without update metadata need the complete current download.
 
-## Recovery or rollback
+## Offline ZIP updates and recovery
 
-Keep the installation closed if power fails during an update. Run the same trusted updater again: it restores an interrupted transaction before accepting another update. For explicit rollback, use Windows PowerShell with the recorded exact journal path:
+**Update from ZIP** remains available for publisher-supplied update ZIPs containing **UPDATE-MANIFEST.json**, with a separately published SHA256. A normal split Core download is for fresh extraction; do not manually merge patch contents over an installation.
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "Install-Update.ps1" -RecoverJournal "E:\Your Portable folder.update-TIMESTAMP-ID\update-journal.json"
-```
+Use a writable local NTFS folder. The installer refuses active app/analysis processes, uses the exclusive update lock and never kills an analysis. Backups/journals stay in **User Data/RuntimeData/updates**.
 
-Rollback checks all backups and refuses to overwrite a later edit. The journal and backups remain available. A failed preflight/staging leaves installed files unchanged; a failed commit attempts verified rollback. If recovery reports a conflicting edit, retain the folder and journal for support rather than deleting anything. The updater does not delete backup directories automatically.
+After interruption, keep the application closed. The trusted local updater restores an interrupted transaction before accepting another update. Explicit rollback uses the exact recorded journal:
 
-SHA-256 verifies the selected trusted download; a hash embedded inside an untrusted ZIP does not establish its publisher. The separate Package updates screen checks official managed-package versions and prepares compatible maintenance updates with activation/rollback. Scientific/model upgrades remain held for separate qualification. See Application/Documentation/Package Updates.html. This local ZIP updater itself makes no network request.
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "Software Core\Application\Tools\Updater\Install-Update.ps1" -RecoverJournal "FULL-PATH-TO-update-journal.json"
+
+Rollback verifies backups and refuses to overwrite later edits. Retain a conflicting journal/backup for support.
+
+## Publishing future updates
+
+Publish a normal, non-draft, non-prerelease Portable Core release as GitHub's latest release, with the matching source release available first. Keep the supplied **Portable-manifest.json** / **Sources-manifest.json**, exact SHA256 metadata and split parts. A source-code commit or GitHub's automatic source ZIP is not a runnable update.
+
+Tags are portable-YYYYMMDD-12hex and portable-sources-YYYYMMDD-12hex. The Core includes **Application/Runtime/portable-release.json** inside Software Core, recording package ID, tag and build time. It contains no credentials, private settings or downloaded databases.
