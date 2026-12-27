@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "kind": "Bacterial RNA Analysis matching-source split ZIP",
+  "release": "BRA-Portable-20261225-5203312bc48d",
+  "archive": "Bacterial-RNA-Analysis-Sources-20261225.zip",
+  "archive_bytes": 6665319370,
+  "archive_sha256": "b20e13f2f8cf5495fc12939538b961bfeaa2c6acbb14c5860881bad909ec4bdb",
+  "unpacked_bytes": 6668587678,
+  "parts": [
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.001",
+      "bytes": 536870912,
+      "sha256": "40b196025dd588923ad532ee9818c10e2781ccb074e9da827c66a2912cb2f521"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.002",
+      "bytes": 536870912,
+      "sha256": "0fe4c0eb552b4949f0bce353e5d486c05fdc43a490202efc3d98eee597f28774"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.003",
+      "bytes": 536870912,
+      "sha256": "7a204c237104c81131bbe1c458ac2b8b0b249ed6575879ca76758c3d47f86935"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.004",
+      "bytes": 536870912,
+      "sha256": "a8c0eff9e28430df7daa9fa7a221d107847f5a19271b4344e262d3d21413e6fd"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.005",
+      "bytes": 536870912,
+      "sha256": "123d481b91a1fd1041a3f8d585e584aa4fd88a156995a44e71eeecaec81f4271"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.006",
+      "bytes": 536870912,
+      "sha256": "546ce8944e770dba4bfddb38d3ed926aa77e0770d7e21853718c8060099a47d2"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.007",
+      "bytes": 536870912,
+      "sha256": "07b4dfce1982ac216c7c21b913ba8b37f4b62d87782185021d7542714fcfd4d2"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.008",
+      "bytes": 536870912,
+      "sha256": "d3d7bc960afa5d79ba7f90570221eedf16d7782753364063a697e9a6eedbdff1"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.009",
+      "bytes": 536870912,
+      "sha256": "be40fc3564d18ab6485680764cc91e86a99f8ab094782fbe938467e64b76961c"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.010",
+      "bytes": 536870912,
+      "sha256": "68a65984b3ef4e0b70a50bafbde07cb72d4783db5195832f38e227dd95144ba0"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.011",
+      "bytes": 536870912,
+      "sha256": "e82282b8730cb43832b066061920da72420cdc69db96bbb665d15755cef657da"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.012",
+      "bytes": 536870912,
+      "sha256": "48f04b802a6d7d26bbacea14b1d40c574700c94434c863b2386491e60cac184c"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Sources-20261225.zip.013",
+      "bytes": 222868426,
+      "sha256": "4211db403f0af7d1e5655154e5b7cd78a2bc85ae2387e64ecbba15dad9754dba"
+    }
+  ],
+  "members": [
+    {
+      "path": "Software Sources/Application-source-supplement.zip",
+      "bytes": 20807,
+      "sha256": "0d168a3d08e6ab10ae3bbc758081e65d05b66bb9ff62acb90571ba5ebac1b55e"
+    },
+    {
+      "path": "Software Sources/COMPANION-README.txt",
+      "bytes": 1017,
+      "sha256": "0bb514f819ed084c47ea8cd0604209e0d1044bb25a950639f49db6c426c104ca"
+    },
+    {
+      "path": "Software Sources/Matching Source/Bacterial-RNA-Analysis-Portable-20261211-Source-Supplement.zip",
+      "bytes": 122678410,
+      "sha256": "a07081fcdcd16cfbedbbf9ad32fd9fac805b9315841095cf5ad7d5fc8d750cf3"
+    },
+    {
+      "path": "Software Sources/Matching Source/index.html",
+      "bytes": 2638,
+      "sha256": "28dcf1fb049156165bec2f2e6aa06bee7a8e4e8d1e529666d48123e279fe9cd6"
+    },
+    {
+      "path": "Software Sources/Matching Source/SHA256SUMS.txt",
+      "bytes": 422,
+      "sha256": "db71c7b60f4702b1d74a46d830d247095b2a347c79d86a09300d4898cc1b1bc6"
+    },
+    {
+      "path": "Software Sources/Matching Source/source-release.json",
+      "bytes": 62224,
+      "sha256": "318775842a08208d2e3883e7efe52bea73c0fd447f56f574e30a52b57c55c54e"
+    },
+    {
+      "path": "Software Sources/Metadata-and-activation-source-supplement.zip",
+      "bytes": 749122,
+      "sha256": "9502f1632c0be6c4be78ebeba4ae75af7b3137a7bdad29bab6bdaa49804154f2"
+    },
+    {
+      "path": "Software Sources/OpDetect/COPYING-GPL-3.0.txt",
+      "bytes": 34674,
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+    },
+    {
+      "path": "Software Sources/OpDetect/UPSTREAM-README.md",
+      "bytes": 11215,
+      "sha256": "08d9179266d418689d15ca0236835ec5ff40e24d82bd67cb0109a39a38769954"
+    },
+    {
+      "path": "Software Sources/OpDetect/upstream-source.zip",
+      "bytes": 53380351,
+      "sha256": "43f93e62a61180e2bef2fd645c7eb46bb0ed4e2a6b3afd95255e2b9e69266107"
+    },
+    {
+      "path": "Software Sources/Original-build-inputs.zip",
+      "bytes": 11436280,
+      "sha256": "2e9b24586c927eb3b678410f5a01664e7753a68879996f7331d3400c43378505"
+    },
+    {
+      "path": "Software Sources/Polars-source-and-notice-supplement.zip",
+      "bytes": 8657543,
+      "sha256": "b86a4a9dac94d269fd6b13c98342e1a1921e2285be82deff1db20bac889a16cc"
+    },
+    {
+      "path": "Software Sources/PortableLauncher.cs",
+      "bytes": 3481,
+      "sha256": "41536570a6ac105f4a5491493999e5297455e501bf0813b7415362612db2e432"
+    },
+    {
+      "path": "Software Sources/Release-acceptance.json",
+      "bytes": 6891,
+      "sha256": "0a4930c0825e26f7b9a2be4aea354404f352db4ed43474cbc85cd05077778214"
+    },
+    {
+      "path": "Software Sources/retained-source-index.json",
+      "bytes": 437262,
+      "sha256": "798dd687e7cadd91aa211d31a027a1e52f4916f7b5e62eb2229c5a882f11e1ab"
+    },
+    {
+      "path": "Software Sources/rSeqTU/dependency-sources/Biostrings_2.74.1.tar.gz",
+      "bytes": 12823307,
+      "sha256": "b4dfa5fd8cb001f3433bf9440668a8b25011c8878bd9d2cfa09eae6bd9ccdecf"
+    },
+    {
+      "path": "Software Sources/rSeqTU/dependency-sources/data-source-lock.json",
+      "bytes": 831,
+      "sha256": "f93e672e971bb4fe06d81ff6d1a91ec6c28cd12ac67c71f17bfe6c4921723126"
+    },
+    {
+      "path": "Software Sources/rSeqTU/dependency-sources/data.table_1.18.2.1.tar.gz",
+      "bytes": 6023973,
+      "sha256": "7663893a84b3e22ff23efb4658bf7809ea4ff5551659cae96f264ae1a2b815a2"
+    },
+    {
+      "path": "Software Sources/rSeqTU/dependency-sources/GenomeInfoDbData_1.2.13.tar.gz",
+      "bytes": 12924272,
+      "sha256": "51a33c432e65261ef81a7c2039b17cbdf7a0b417376fdb7ada4d618566f7074e"
+    },
+    {
+      "path": "Software Sources/rSeqTU/dependency-sources/IRanges_2.40.1.tar.gz",
+      "bytes": 486989,
+      "sha256": "9ae03baf196f745f3361d00813b2b23018a48805c7c49ad98e091d7eac91c8fa"
+    },
+    {
+      "path": "Software Sources/rSeqTU/dependency-sources/source-lock.json",
+      "bytes": 2836,
+      "sha256": "f43acb39a94cf1a80bddfd0ca0a0c253373420f5984c2d51c8bcf98dd9d4f0d9"
+    },
+    {
+      "path": "Software Sources/rSeqTU/LICENSE-MIT.txt",
+      "bytes": 1072,
+      "sha256": "54170e275a325f009e8fede4760ce01a2b65141230f8fc446e1e005cc1e0c4d8"
+    },
+    {
+      "path": "Software Sources/rSeqTU/README.txt",
+      "bytes": 426,
+      "sha256": "2ac072261a721ac4dd746c83385301fe54e3fa26cf4b77bc300675577048fa7f"
+    },
+    {
+      "path": "Software Sources/rSeqTU/rSeqTU-0.1.0-retained-reference-source.zip",
+      "bytes": 17042,
+      "sha256": "b77ba056af0a1ec2cbfb89be35ac7a0fa09eaba2c9ebc84748fb066c10a7b807"
+    },
+    {
+      "path": "Software Sources/rSeqTU/SOURCE-IDENTITY.json",
+      "bytes": 2689,
+      "sha256": "9ea080c2d7c487ed77c799013aabcfff902d96a17f3594a928f3c5c7c21d47bc"
+    },
+    {
+      "path": "Software Sources/Source availability.html",
+      "bytes": 1680,
+      "sha256": "d96113fc6b6aeffb1fced651b47717ebd8b4dffdda0ebfb4eeb6ee4902886608"
+    },
+    {
+      "path": "Software Sources/source-availability.json",
+      "bytes": 897,
+      "sha256": "dacde5c46978a231f0e527443f325af0e32e2ab9ad8a9b346766c4c6b86e8a82"
+    },
+    {
+      "path": "Software Sources/Source-disposition.json",
+      "bytes": 18628,
+      "sha256": "31d4e933f1cb013901d7049c39a51662bbf6aee290d052a434a7e450a43be3e1"
+    },
+    {
+      "path": "Software Sources/Upstream/Bacterial-RNA-Analysis-v30-Source-Companion.zip",
+      "bytes": 6438800699,
+      "sha256": "45177ebb998daf7b767ae5a12f12c24f4e899f93913e3a17e783cf5dd6a83df3"
+    }
+  ],
+  "excluded": [
+    "User Data/**",
+    "**/__pycache__/**",
+    "**/*.pyc",
+    "all user results/settings/downloaded databases/development caches"
+  ],
+  "source_delivery": "Matching Software Sources directory, separately downloadable beside the same Core release.",
+  "matching_source_release_sha256": "318775842a08208d2e3883e7efe52bea73c0fd447f56f574e30a52b57c55c54e",
+  "core_release": "BRA-Portable-20261225-5203312bc48d",
+  "transfer_revision": "512MiB retry parts; original whole ZIP and all member bytes unchanged"
+}

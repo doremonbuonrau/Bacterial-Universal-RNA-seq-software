@@ -14,13 +14,33 @@
     },
     {
       "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.002",
-      "bytes": 1800000000,
-      "sha256": "c3ca14797660d81e407a1d20cc03145117a50416a241447ad55abfbecb5e2d5b"
+      "bytes": 536870912,
+      "sha256": "6677632d3501364ad7a098b578db85e542bb10c3af56ab2c66fbb667a7b52c1d"
     },
     {
       "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.003",
-      "bytes": 1266437803,
-      "sha256": "f66d23150c68feea3c15040aaa7c5c38d49afeae2ad2c897b5264aecc0b0a8ea"
+      "bytes": 536870912,
+      "sha256": "ebc3e2c22b1c13259d3fccd0120d448b5c9bf0b5555fedc61b9af40f05a1e8b9"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.004",
+      "bytes": 536870912,
+      "sha256": "9d981db32b45bba20bd3e8244526d5187f582675fa33fcc68e6b365b81279d54"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.005",
+      "bytes": 536870912,
+      "sha256": "59550f6221db36df67e655a1d27520641ff01212fa1840b863f44b368ab69517"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.006",
+      "bytes": 536870912,
+      "sha256": "c60b2a280687b8dd90ba9fd96eec6078d4f499640a90eec72c0f3aba23899f76"
+    },
+    {
+      "name": "Bacterial-RNA-Analysis-Portable-20261225.zip.007",
+      "bytes": 382083243,
+      "sha256": "252e2bd1a1fe59eba480c80bc07d26536e87f7ebae2b9cb56f7bf4670a2cae39"
     }
   ],
   "members": [
@@ -3787,5 +3807,6 @@
     "**/*.pyc",
     "all user results/settings/downloaded databases/development caches"
   ],
-  "source_delivery": "Separate matching-source hosting is not included in this Core-only asset."
+  "source_delivery": "Separate matching-source hosting is not included in this Core-only asset.",
+  "transfer_revision": "512MiB retry parts; original whole ZIP and all member bytes unchanged"
 }

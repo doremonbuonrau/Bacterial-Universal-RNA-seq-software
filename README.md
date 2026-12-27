@@ -8,11 +8,15 @@ Windows desktop software for bacterial RNA-seq processing, differential expressi
 
 Use [GitHub Releases](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases). **Code → Download ZIP** contains maintainable code and manuals, not the bundled scientific runtime.
 
-The 4.87 GB Core download is split into three parts to meet GitHub's per-asset size limit. Put all these files in one folder:
+The 4.87 GB Core download is split into seven parts to meet GitHub's per-asset size limit. Put all these files in one folder:
 
 - Bacterial-RNA-Analysis-Portable-20261225.zip.001
 - Bacterial-RNA-Analysis-Portable-20261225.zip.002
 - Bacterial-RNA-Analysis-Portable-20261225.zip.003
+- Bacterial-RNA-Analysis-Portable-20261225.zip.004
+- Bacterial-RNA-Analysis-Portable-20261225.zip.005
+- Bacterial-RNA-Analysis-Portable-20261225.zip.006
+- Bacterial-RNA-Analysis-Portable-20261225.zip.007
 - Portable-manifest.json
 - Join-Portable.ps1
 - Prepare-Portable.cmd
@@ -47,7 +51,7 @@ The manifest under **release/** records the exact download members and checksums
 
 The existing [LICENSE](LICENSE) is preserved. Third-party components retain their own terms/notices under **Software Core/Licenses**; the repository license does not replace those terms.
 
-The installed distribution has separate matching-source/build archives outside Software Core. That set is **not included in this Core-only upload**, and online hosting has not yet been completed. This repository and Core download should not be described as complete matching-source delivery for every bundled dependency. The download remains a draft until that separate source-delivery arrangement is settled.
+Matching-source/build material is provided as a [separate source download](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases/tag/portable-sources-20261225-5203312bc48d). Normal application use requires only the Core download. The source download has thirteen parts plus its Sources-manifest.json, Join-Sources.ps1 and Prepare-Sources.cmd helpers; extract it beside Software Core to restore Software Sources. Keep required source and notices available when redistributing, according to each component license. Both downloads are available from their linked GitHub Releases. The source set preserves the supplied source/build files and original component notices; no third-party component is relicensed.
 
 ## Validation scope
 
