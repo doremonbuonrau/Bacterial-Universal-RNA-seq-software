@@ -4,9 +4,13 @@ Windows desktop software for bacterial RNA-seq processing, differential expressi
 
 **Portable release: BRA-Portable-20261225-5203312bc48d**
 
+**First time here? Follow the numbered [download and setup guide](docs/GETTING_STARTED.md).**
+
+**Known startup issue:** a new extraction on a Windows account with older OpDetect/operon profiles can stop during legacy-settings migration. See the [validation note](docs/DOWNLOAD_VALIDATION.md) before relying on this release for a new installation. Download integrity is verified; separate-computer acceptance remains untested.
+
 ## Download the application
 
-Use [GitHub Releases](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases). **Code → Download ZIP** contains maintainable code and manuals, not the bundled scientific runtime.
+Use the [Portable Core release](https://github.com/doremonbuonrau/Bacterial-Universal-RNA-seq-software/releases/tag/portable-20261225-5203312bc48d). **Code → Download ZIP** contains maintainable code and manuals, not the bundled scientific runtime.
 
 The 4.87 GB Core download is split into seven parts to meet GitHub's per-asset size limit. Put all these files in one folder:
 
@@ -23,7 +27,7 @@ The 4.87 GB Core download is split into seven parts to meet GitHub's per-asset s
 
 Double-click **Prepare-Portable.cmd** to verify and join the parts. You can inspect the script first: it hashes and joins local files only, never downloads anything or starts the application. It refuses to overwrite a different existing ZIP.
 
-Extract the entire joined ZIP into a new writable folder. Allow roughly15GB for the parts, joined ZIP and extracted Core together, plus space for your own data/results. Keep **Bacterial RNA Analysis.exe** beside **Software Core**.
+Extract the entire joined ZIP into a new writable folder. Allow roughly 15 GB for the parts, joined ZIP and extracted Core together, plus space for your own data/results. Keep **Bacterial RNA Analysis.exe** beside **Software Core**.
 
 Start the EXE. The application creates its own **User Data** locally. No existing user's database, settings, logs, inputs or results are distributed.
 
